@@ -272,3 +272,42 @@ def test_interrupted_manifest_update_preserves_existing_archive(
     assert json.loads(manifest_path.read_text(encoding="utf-8"))["import_batch"] == (
         "2026-07-15"
     )
+
+
+def test_failed_manifest_restore_preserves_backup_for_manual_recovery(
+    tmp_path: Path, pptx_fixture: Path, monkeypatch: pytest.MonkeyPatch
+):
+    archive_root = tmp_path / "source-decks"
+    _, archived_path = archive_source(pptx_fixture, archive_root, "2026-07-15")
+    manifest_path = archived_path.parent / "source-manifest.json"
+    manifest_before = manifest_path.read_bytes()
+    real_replace = Path.replace
+    failed_backup_paths: list[Path] = []
+
+    def fail_manifest_publish_and_restore(
+        path: Path, target: Path
+    ) -> Path:
+        target = Path(target)
+        if (
+            path.name.startswith(".source-manifest.json.staged.")
+            and target == manifest_path
+        ):
+            raise OSError("manifest publish failed")
+        if (
+            path.name.startswith(".source-manifest.json.backup.")
+            and target == manifest_path
+        ):
+            failed_backup_paths.append(path)
+            raise OSError("manifest restore failed")
+        return real_replace(path, target)
+
+    monkeypatch.setattr(Path, "replace", fail_manifest_publish_and_restore)
+
+    with pytest.raises(RuntimeError, match="archive rollback failed") as error:
+        archive_source(pptx_fixture, archive_root, "2026-07-16")
+
+    assert len(failed_backup_paths) == 1
+    backup_path = failed_backup_paths[0]
+    assert str(backup_path) in str(error.value)
+    assert backup_path.exists()
+    assert backup_path.read_bytes() == manifest_before

@@ -101,6 +101,7 @@ def _path_exists(path: Path) -> bool:
 def _publish_staged_files(staged_files: list[tuple[Path, Path]]) -> None:
     backups: dict[Path, Path] = {}
     published: list[Path] = []
+    backups_to_preserve: set[Path] = set()
     try:
         for _, destination in staged_files:
             if _path_exists(destination):
@@ -128,12 +129,21 @@ def _publish_staged_files(staged_files: list[tuple[Path, Path]]) -> None:
                 backup.replace(destination)
             except BaseException as error:
                 rollback_error = rollback_error or error
+                backups_to_preserve.add(backup)
         if rollback_error is not None:
-            raise RuntimeError("archive rollback failed") from rollback_error
+            recovery_paths = ", ".join(
+                str(backup.parent.resolve() / backup.name)
+                for backup in sorted(backups_to_preserve)
+            )
+            message = "archive rollback failed"
+            if recovery_paths:
+                message += f"; backups preserved at: {recovery_paths}"
+            raise RuntimeError(message) from rollback_error
         raise
     finally:
         for backup in backups.values():
-            backup.unlink(missing_ok=True)
+            if backup not in backups_to_preserve:
+                backup.unlink(missing_ok=True)
 
 
 def _read_source_metadata(source: Path) -> tuple[int, str]:
