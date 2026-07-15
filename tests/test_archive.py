@@ -197,3 +197,78 @@ def test_interrupted_copy_leaves_no_partial_archive(
     assert sorted(path.name for path in archived_path.parent.iterdir()) == [
         "source-manifest.json"
     ]
+
+
+def test_archive_replaces_manifest_symlink_without_writing_outside_root(
+    tmp_path: Path, pptx_fixture: Path
+):
+    archive_root = tmp_path / "source-decks"
+    expected_hash = hashlib.sha256(pptx_fixture.read_bytes()).hexdigest()
+    destination_dir = archive_root / "quarterly-growth" / expected_hash[:12]
+    destination_dir.mkdir(parents=True)
+    outside = tmp_path / "outside.json"
+    outside.write_text("outside must remain unchanged", encoding="utf-8")
+    manifest_path = destination_dir / "source-manifest.json"
+    manifest_path.symlink_to(outside)
+
+    source, archived_path = archive_source(
+        pptx_fixture, archive_root, "2026-07-15"
+    )
+
+    assert outside.read_text(encoding="utf-8") == "outside must remain unchanged"
+    assert not manifest_path.is_symlink()
+    assert json.loads(manifest_path.read_text(encoding="utf-8")) == {
+        "deck_id": source.deck_id,
+        "title": source.title,
+        "filename": source.filename,
+        "sha256": source.sha256,
+        "import_batch": source.import_batch,
+        "slide_count": source.slide_count,
+    }
+    assert archived_path.read_bytes() == pptx_fixture.read_bytes()
+
+
+def test_interrupted_manifest_write_rolls_back_new_archive(
+    tmp_path: Path, pptx_fixture: Path, monkeypatch: pytest.MonkeyPatch
+):
+    archive_root = tmp_path / "source-decks"
+    expected_hash = hashlib.sha256(pptx_fixture.read_bytes()).hexdigest()
+    destination_dir = archive_root / "quarterly-growth" / expected_hash[:12]
+
+    def interrupt_manifest_write(path: Path, *args: object, **kwargs: object) -> int:
+        with path.open("w", encoding="utf-8") as manifest:
+            manifest.write('{"deck_id":')
+        raise OSError("manifest write interrupted")
+
+    monkeypatch.setattr(Path, "write_text", interrupt_manifest_write)
+
+    with pytest.raises(OSError, match="manifest write interrupted"):
+        archive_source(pptx_fixture, archive_root, "2026-07-15")
+
+    assert destination_dir.exists()
+    assert list(destination_dir.iterdir()) == []
+
+
+def test_interrupted_manifest_update_preserves_existing_archive(
+    tmp_path: Path, pptx_fixture: Path, monkeypatch: pytest.MonkeyPatch
+):
+    archive_root = tmp_path / "source-decks"
+    _, archived_path = archive_source(pptx_fixture, archive_root, "2026-07-15")
+    manifest_path = archived_path.parent / "source-manifest.json"
+    manifest_before = manifest_path.read_bytes()
+
+    def interrupt_manifest_write(path: Path, *args: object, **kwargs: object) -> int:
+        with path.open("w", encoding="utf-8") as manifest:
+            manifest.write('{"deck_id":')
+        raise OSError("manifest write interrupted")
+
+    monkeypatch.setattr(Path, "write_text", interrupt_manifest_write)
+
+    with pytest.raises(OSError, match="manifest write interrupted"):
+        archive_source(pptx_fixture, archive_root, "2026-07-16")
+
+    assert archived_path.read_bytes() == pptx_fixture.read_bytes()
+    assert manifest_path.read_bytes() == manifest_before
+    assert json.loads(manifest_path.read_text(encoding="utf-8"))["import_batch"] == (
+        "2026-07-15"
+    )

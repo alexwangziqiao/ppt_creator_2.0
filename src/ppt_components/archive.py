@@ -55,25 +55,85 @@ def _ensure_within_archive_root(path: Path, archive_root: Path) -> None:
         raise ValueError("deck_id resolves outside archive_root") from error
 
 
-def _copy_verified_atomic(source: Path, destination: Path, sha256: str) -> None:
-    if destination.exists() and _sha256(destination) == sha256:
-        return
-
+def _new_temporary_path(destination: Path, label: str) -> Path:
     temporary_file = tempfile.NamedTemporaryFile(
         dir=destination.parent,
-        prefix=f".{destination.name}.",
+        prefix=f".{destination.name}.{label}.",
         suffix=".tmp",
         delete=False,
     )
     temporary_path = Path(temporary_file.name)
     temporary_file.close()
+    return temporary_path
+
+
+def _stage_verified_copy(
+    source: Path, destination: Path, sha256: str
+) -> Path | None:
+    if destination.exists() and _sha256(destination) == sha256:
+        return None
+
+    temporary_path = _new_temporary_path(destination, "staged")
     try:
         shutil.copyfile(source, temporary_path)
         if _sha256(temporary_path) != sha256:
             raise ValueError("source changed while it was being archived")
-        temporary_path.replace(destination)
-    finally:
+        return temporary_path
+    except BaseException:
         temporary_path.unlink(missing_ok=True)
+        raise
+
+
+def _stage_manifest(destination: Path, contents: str) -> Path:
+    temporary_path = _new_temporary_path(destination, "staged")
+    try:
+        temporary_path.write_text(contents, encoding="utf-8")
+        return temporary_path
+    except BaseException:
+        temporary_path.unlink(missing_ok=True)
+        raise
+
+
+def _path_exists(path: Path) -> bool:
+    return path.exists() or path.is_symlink()
+
+
+def _publish_staged_files(staged_files: list[tuple[Path, Path]]) -> None:
+    backups: dict[Path, Path] = {}
+    published: list[Path] = []
+    try:
+        for _, destination in staged_files:
+            if _path_exists(destination):
+                backup = _new_temporary_path(destination, "backup")
+                try:
+                    destination.replace(backup)
+                except BaseException:
+                    backup.unlink(missing_ok=True)
+                    raise
+                backups[destination] = backup
+
+        for staged, destination in staged_files:
+            staged.replace(destination)
+            published.append(destination)
+    except BaseException:
+        rollback_error: BaseException | None = None
+        for destination in reversed(published):
+            try:
+                destination.unlink(missing_ok=True)
+            except BaseException as error:
+                rollback_error = rollback_error or error
+        for destination, backup in backups.items():
+            try:
+                destination.unlink(missing_ok=True)
+                backup.replace(destination)
+            except BaseException as error:
+                rollback_error = rollback_error or error
+        if rollback_error is not None:
+            raise RuntimeError("archive rollback failed") from rollback_error
+        raise
+    finally:
+        for backup in backups.values():
+            backup.unlink(missing_ok=True)
 
 
 def _read_source_metadata(source: Path) -> tuple[int, str]:
@@ -120,12 +180,27 @@ def archive_source(
     destination_dir = archive_root / resolved_deck_id / sha256[:12]
     archived_path = destination_dir / "original.pptx"
     _ensure_within_archive_root(archived_path, archive_root)
-    destination_dir.mkdir(parents=True, exist_ok=True)
-    _copy_verified_atomic(source, archived_path, sha256)
-
     manifest_path = destination_dir / "source-manifest.json"
-    manifest_path.write_text(
-        json.dumps(asdict(source_deck), ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    _ensure_within_archive_root(manifest_path.parent, archive_root)
+    destination_dir.mkdir(parents=True, exist_ok=True)
+
+    staged_paths: list[Path] = []
+    try:
+        staged_pptx = _stage_verified_copy(source, archived_path, sha256)
+        if staged_pptx is not None:
+            staged_paths.append(staged_pptx)
+        staged_manifest = _stage_manifest(
+            manifest_path,
+            json.dumps(asdict(source_deck), ensure_ascii=False, indent=2) + "\n",
+        )
+        staged_paths.append(staged_manifest)
+
+        staged_files: list[tuple[Path, Path]] = []
+        if staged_pptx is not None:
+            staged_files.append((staged_pptx, archived_path))
+        staged_files.append((staged_manifest, manifest_path))
+        _publish_staged_files(staged_files)
+    finally:
+        for staged_path in staged_paths:
+            staged_path.unlink(missing_ok=True)
     return source_deck, archived_path
