@@ -4,6 +4,8 @@ from pathlib import Path
 import subprocess
 import sys
 
+import pytest
+
 from ppt_components.archive import archive_source
 
 
@@ -108,3 +110,90 @@ def test_cli_exits_nonzero_for_missing_or_invalid_source(tmp_path: Path):
             text=True,
         )
         assert result.returncode != 0
+
+
+@pytest.mark.parametrize(
+    "unsafe_deck_id",
+    ["../../escaped", "..", "nested/deck", r"nested\deck"],
+)
+def test_archive_rejects_unsafe_deck_ids(
+    tmp_path: Path, pptx_fixture: Path, unsafe_deck_id: str
+):
+    archive_root = tmp_path / "level" / "source-decks"
+
+    with pytest.raises(ValueError, match="deck_id"):
+        archive_source(
+            pptx_fixture,
+            archive_root,
+            "2026-07-15",
+            deck_id=unsafe_deck_id,
+        )
+
+
+def test_archive_rejects_absolute_deck_id(tmp_path: Path, pptx_fixture: Path):
+    archive_root = tmp_path / "source-decks"
+
+    with pytest.raises(ValueError, match="deck_id"):
+        archive_source(
+            pptx_fixture,
+            archive_root,
+            "2026-07-15",
+            deck_id=str(tmp_path / "outside"),
+        )
+
+
+def test_archive_rejects_deck_path_resolving_outside_archive_root(
+    tmp_path: Path, pptx_fixture: Path
+):
+    archive_root = tmp_path / "source-decks"
+    archive_root.mkdir()
+    outside = tmp_path / "outside"
+    outside.mkdir()
+    (archive_root / "linked").symlink_to(outside, target_is_directory=True)
+
+    with pytest.raises(ValueError, match="deck_id"):
+        archive_source(
+            pptx_fixture,
+            archive_root,
+            "2026-07-15",
+            deck_id="linked",
+        )
+
+
+def test_archive_repairs_existing_copy_with_wrong_hash(
+    tmp_path: Path, pptx_fixture: Path
+):
+    _, archived_path = archive_source(
+        pptx_fixture, tmp_path / "source-decks", "2026-07-15"
+    )
+    archived_path.write_bytes(b"interrupted copy")
+
+    _, repaired_path = archive_source(
+        pptx_fixture, tmp_path / "source-decks", "2026-07-15"
+    )
+
+    assert repaired_path == archived_path
+    assert repaired_path.read_bytes() == pptx_fixture.read_bytes()
+
+
+def test_interrupted_copy_leaves_no_partial_archive(
+    tmp_path: Path, pptx_fixture: Path, monkeypatch: pytest.MonkeyPatch
+):
+    _, archived_path = archive_source(
+        pptx_fixture, tmp_path / "source-decks", "2026-07-15"
+    )
+    archived_path.unlink()
+
+    def interrupt_copy(source: Path, destination: Path) -> None:
+        Path(destination).write_bytes(b"partial")
+        raise OSError("copy interrupted")
+
+    monkeypatch.setattr("ppt_components.archive.shutil.copyfile", interrupt_copy)
+
+    with pytest.raises(OSError, match="copy interrupted"):
+        archive_source(pptx_fixture, tmp_path / "source-decks", "2026-07-15")
+
+    assert not archived_path.exists()
+    assert sorted(path.name for path in archived_path.parent.iterdir()) == [
+        "source-manifest.json"
+    ]
