@@ -1,0 +1,36 @@
+#!/usr/bin/env node
+
+function usage() {
+  console.error(
+    "Usage: node scripts/artifact_import_smoke.mjs <input.pptx> --expected-slides <count>",
+  );
+}
+
+async function main() {
+  const [input, flag, expectedText, ...extra] = process.argv.slice(2);
+  const expected = Number(expectedText);
+  if (
+    !input ||
+    flag !== "--expected-slides" ||
+    !Number.isInteger(expected) ||
+    expected < 0 ||
+    extra.length > 0
+  ) {
+    usage();
+    process.exitCode = 1;
+    return;
+  }
+
+  const { FileBlob, PresentationFile } = await import("@oai/artifact-tool");
+  const presentation = await PresentationFile.importPptx(
+    await FileBlob.load(input),
+  );
+  const slides = presentation.slides.items;
+  console.log(JSON.stringify({ slideCount: slides.length }));
+  if (slides.length !== expected) process.exitCode = 2;
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
