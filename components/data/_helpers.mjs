@@ -72,7 +72,7 @@ function validateImageSlot(slot = {}) {
   return { alt, prompt };
 }
 
-const NEUTRAL_IMAGE_SLOT_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240"><rect width="240" height="240" rx="120" fill="#EAF3FF"/><circle cx="120" cy="84" r="38" fill="#AFCBF2"/><path d="M52 202c8-44 31-66 68-66s60 22 68 66" fill="#7EADE8"/><rect x="72" y="207" width="96" height="25" rx="12" fill="#FFFFFF"/><text x="120" y="225" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#0048BF">图片槽</text></svg>`;
+const NEUTRAL_IMAGE_SLOT_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="slot-title slot-desc"><title id="slot-title">可替换人物图片槽</title><desc id="slot-desc">中性占位图，无真实人物</desc><rect width="240" height="240" rx="120" fill="#EAF3FF"/><circle cx="120" cy="84" r="38" fill="#AFCBF2"/><path d="M52 202c8-44 31-66 68-66s60 22 68 66" fill="#7EADE8"/><rect x="72" y="207" width="96" height="25" rx="12" fill="#FFFFFF"/><text x="120" y="225" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#0048BF">图片槽</text></svg>`;
 const NEUTRAL_IMAGE_SLOT_DATA_URL = `data:image/svg+xml;base64,${Buffer.from(NEUTRAL_IMAGE_SLOT_SVG, "utf8").toString("base64")}`;
 
 export function dataFactory(slide, componentId) {

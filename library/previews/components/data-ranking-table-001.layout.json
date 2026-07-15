@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/c9oaqy",
-    "id": "c9oaqy",
+    "aid": "sl/jv0hzn",
+    "id": "jv0hzn",
     "slide": 21,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/one9ov6d",
+      "aid": "sh/694netgb",
       "id": "1",
       "name": "component:data-ranking-table-001:title",
       "bbox": [
@@ -134,7 +134,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3m5svq5s",
+      "aid": "sh/twv69ofm",
       "id": "2",
       "name": "component:data-ranking-table-001:subtitle",
       "bbox": [
@@ -201,7 +201,7 @@
       "order": 3,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/jix83axw",
+      "aid": "tb/18ja9knm",
       "id": "3",
       "name": "component:data-ranking-table-001:table",
       "bbox": [
@@ -871,6 +871,75 @@
           ]
         }
       ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vyxobyxs",
+      "id": "4",
+      "name": "catalog-label:data-ranking-table-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "经营排行榜｜data-ranking-table-001",
+      "textPreview": "经营排行榜｜data-ranking-table-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "经营排行榜｜data-ranking-table-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "经营排行榜｜data-ranking-table-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "经营排行榜｜data-ranking-table-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

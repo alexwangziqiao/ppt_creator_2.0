@@ -694,20 +694,6 @@ async function exportPresentationPptx(presentation, outputPath) {
   return outputPath;
 }
 
-async function finalizeDataComponentPptx(input, output) {
-  await execFile("python3", [
-    "scripts/finalize_data_component_pptx.py",
-    "--input", input,
-    "--output", output,
-    "--require-slot",
-  ], {
-    cwd: path.resolve("."),
-    env: { ...process.env, PYTHONPATH: path.resolve("src") },
-    maxBuffer: 10 * 1024 * 1024,
-  });
-  return output;
-}
-
 function assertBoundsInsideSlide(layout, componentId) {
   const elements = Array.isArray(layout.elements) ? layout.elements : [];
   assert.ok(elements.length >= 2, `${componentId} must export at least two layout elements`);
@@ -1183,7 +1169,7 @@ test("data manifest fields have real hyphen-to-camelCase renderer contracts", as
   }
 });
 
-test("data unique field markers survive native layout chart table and PPTX export", async () => {
+test("data unique field markers survive native layout chart table and direct artifact-tool PPTX export", async () => {
   const { Presentation } = await loadArtifactTool();
   const manifest = await loadYamlFile("config/first-release.yaml");
   const records = manifest.components.filter((record) => DATA_AND_OPERATING_IDS.has(record.component_id));
@@ -1202,14 +1188,12 @@ test("data unique field markers survive native layout chart table and PPTX expor
   const temp = await mkdtemp(path.join(os.tmpdir(), "ppt-data-contract-"));
   try {
     const raw = path.join(temp, "raw.pptx");
-    const final = path.join(temp, "final.pptx");
     await exportPresentationPptx(presentation, raw);
-    await finalizeDataComponentPptx(raw, final);
-    const xmlEntries = (await zipEntries(final)).filter(
+    const xmlEntries = (await zipEntries(raw)).filter(
       (entry) => entry.endsWith(".xml") && !entry.startsWith("["),
     );
     const pptxEvidence = (await Promise.all(xmlEntries.map(async (entry) =>
-      (await readZipEntry(final, entry)).toString("utf8"),
+      (await readZipEntry(raw, entry)).toString("utf8"),
     ))).join("\n");
 
     for (const record of records) {
@@ -1217,7 +1201,7 @@ test("data unique field markers survive native layout chart table and PPTX expor
       for (const [field, marker] of Object.entries(testCase.fieldMarkers)) {
         assert.ok(memoryEvidence.includes(String(marker)), `${record.component_id}.${field} missing from native memory/layout evidence`);
         if (field !== "image-slot") {
-          assert.ok(pptxEvidence.includes(String(marker)), `${record.component_id}.${field} missing from finalized PPTX XML`);
+          assert.ok(pptxEvidence.includes(String(marker)), `${record.component_id}.${field} missing from artifact-tool PPTX XML`);
         }
       }
     }
@@ -1400,7 +1384,7 @@ test("data renderers reject empty, short, long, mismatched, and non-numeric arra
   }), /finite number/i);
 });
 
-test("data person score card uses an alt-text neutral slot and never embeds a portrait", async () => {
+test("data person score card uses a metadata-backed neutral slot and never embeds a portrait", async () => {
   const { Presentation } = await loadArtifactTool();
   const { renderPersonScoreCard } = await import("../components/data/performance-scorecard.mjs");
   const presentation = Presentation.create({ slideSize: TOKENS.slide });
@@ -1415,9 +1399,14 @@ test("data person score card uses an alt-text neutral slot and never embeds a po
   assert.equal(imageSlots[0].asset?.dataUrl, undefined);
   assert.equal(imageSlots[0].asset?.blob, undefined);
   assert.equal(imageSlots[0].asset?.uri, undefined);
+  const visibleLabels = layout.elements.filter(
+    (element) => element.name === "component:data-person-score-card-001:image-slot:label",
+  );
+  assert.equal(visibleLabels.length, 1);
+  assert.equal(visibleLabels[0].text, "图片槽");
 });
 
-test("data neutral image slot and accessibility metadata persist in the finalized PPTX package", async () => {
+test("data neutral image slot semantics survive direct artifact-tool PPTX export without OOXML mutation", async () => {
   const { FileBlob, Presentation, PresentationFile } = await loadArtifactTool();
   const { renderPersonScoreCard } = await import("../components/data/performance-scorecard.mjs");
   const temp = await mkdtemp(path.join(os.tmpdir(), "ppt-data-slot-"));
@@ -1428,29 +1417,31 @@ test("data neutral image slot and accessibility metadata persist in the finalize
       DATA_RENDERER_OPTION_CASES["data-person-score-card-001"].options,
     );
     const raw = path.join(temp, "raw.pptx");
-    const final = path.join(temp, "final.pptx");
     await exportPresentationPptx(presentation, raw);
-    await finalizeDataComponentPptx(raw, final);
 
-    const entries = await zipEntries(final);
+    const entries = await zipEntries(raw);
     const media = entries.filter((entry) => entry.startsWith("ppt/media/"));
     assert.ok(media.length >= 1, "the neutral image slot needs packaged media");
-    const slideXml = (await readZipEntry(final, "ppt/slides/slide1.xml")).toString("utf8");
-    const relsXml = (await readZipEntry(final, "ppt/slides/_rels/slide1.xml.rels")).toString("utf8");
+    const slideXml = (await readZipEntry(raw, "ppt/slides/slide1.xml")).toString("utf8");
+    const relsXml = (await readZipEntry(raw, "ppt/slides/_rels/slide1.xml.rels")).toString("utf8");
     assert.match(slideXml, /<p:pic>/u);
     assert.match(
       slideXml,
-      /<p:cNvPr\b(?=[^>]*name="component:data-person-score-card-001:image-slot")(?=[^>]*descr="[^"]*image-slot[^"]*")[^>]*>/u,
+      /<p:cNvPr\b(?=[^>]*name="component:data-person-score-card-001:image-slot")[^>]*>/u,
     );
+    assert.match(slideXml, /component:data-person-score-card-001:image-slot:label/u);
+    assert.match(slideXml, /图片槽/u);
     assert.match(relsXml, /relationships\/image/u);
     assert.ok(media.some((entry) => relsXml.includes(`/${entry}`)));
     const svgEntry = media.find((entry) => entry.endsWith(".svg"));
     assert.ok(svgEntry, "the fixed neutral slot must retain its editable-safe SVG source");
-    const svg = (await readZipEntry(final, svgEntry)).toString("utf8");
+    const svg = (await readZipEntry(raw, svgEntry)).toString("utf8");
     assert.match(svg, /<svg\b/u);
+    assert.match(svg, /<title\b[^>]*>可替换人物图片槽<\/title>/u);
+    assert.match(svg, /<desc\b[^>]*>中性占位图，无真实人物<\/desc>/u);
     assert.match(svg, /图片槽/u);
     assert.doesNotMatch(svg, /(?:href|xlink:href)="https?:\/\//u);
-    const imported = await PresentationFile.importPptx(await FileBlob.load(final));
+    const imported = await PresentationFile.importPptx(await FileBlob.load(raw));
     assert.equal(imported.slides.items.length, 1);
   } finally {
     await rm(temp, { recursive: true, force: true });

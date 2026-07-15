@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/xfdfyy",
-    "id": "xfdfyy",
+    "aid": "sl/7xv7f3",
+    "id": "7xv7f3",
     "slide": 3,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/szixsrmp",
+      "aid": "sh/v6d47u1g",
       "id": "1",
       "name": "component:frame-conclusion-strip-001:background",
       "bbox": [
@@ -81,7 +81,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ry9gzm54",
+      "aid": "sh/w7ml0fi1",
       "id": "2",
       "name": "component:frame-conclusion-strip-001:label",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qx0fqh4j",
+      "aid": "sh/x8vm9kjm",
       "id": "3",
       "name": "component:frame-conclusion-strip-001:text",
       "bbox": [
@@ -213,6 +213,75 @@
         }
       ],
       "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i94n2p07",
+      "id": "4",
+      "name": "catalog-label:frame-conclusion-strip-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "结论强调条｜frame-conclusion-strip-001",
+      "textPreview": "结论强调条｜frame-conclusion-strip-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "结论强调条｜frame-conclusion-strip-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "结论强调条｜frame-conclusion-strip-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "结论强调条｜frame-conclusion-strip-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

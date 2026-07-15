@@ -9,9 +9,14 @@ from html import escape
 import json
 import os
 from pathlib import Path
+import posixpath
+import shutil
 import sys
 import tempfile
 from typing import Any, Mapping
+import xml.etree.ElementTree as ET
+from zipfile import BadZipFile, ZipFile
+import zlib
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
@@ -19,6 +24,18 @@ from ppt_components.registry import difference_hash, structural_fingerprint
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PML_NS = "http://schemas.openxmlformats.org/presentationml/2006/main"
+DRAWING_NS = "http://schemas.openxmlformats.org/drawingml/2006/main"
+OFFICE_REL_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+PACKAGE_REL_NS = "http://schemas.openxmlformats.org/package/2006/relationships"
+PERSON_SLOT_ID = "data-person-score-card-001"
+PERSON_SLOT_NAME = f"component:{PERSON_SLOT_ID}:image-slot"
+PERSON_SLOT_ALT_TEXT = "可替换人物图片占位符"
+ARTIFACT_TOOL_LIMITATION = (
+    "artifact-tool 2.8.22 exporter limitation: PowerPoint p:cNvPr descr/alt text is not preserved; "
+    "image-slot semantics are carried by the embedded neutral SVG <title>/<desc>, the named "
+    "image-slot object, a visible native label, and registry alt_text."
+)
 
 
 def _load_json(path: Path, label: str) -> dict[str, Any]:
@@ -68,6 +85,185 @@ def _validate_release(release: Mapping[str, Any], version: str) -> None:
     duplicates = sorted({value for value in ids if ids.count(value) > 1})
     if duplicates:
         raise ValueError(f"duplicate release IDs: {', '.join(duplicates)}")
+
+
+def _relationship_target(source_entry: str, target: str) -> str:
+    if target.startswith("/"):
+        resolved = posixpath.normpath(target.lstrip("/"))
+    else:
+        resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source_entry), target))
+    if resolved == ".." or resolved.startswith("../"):
+        raise ValueError(f"relationship target escapes PPTX package: {target}")
+    return resolved
+
+
+def _xml(archive: ZipFile, entry: str, label: str) -> ET.Element:
+    try:
+        payload = archive.read(entry)
+    except KeyError as error:
+        raise ValueError(f"PPTX is missing {label}: {entry}") from error
+    try:
+        return ET.fromstring(payload)
+    except ET.ParseError as error:
+        raise ValueError(f"PPTX contains invalid {label}: {entry}") from error
+
+
+def _relationships(archive: ZipFile, entry: str) -> list[dict[str, str]]:
+    root = _xml(archive, entry, "relationship XML")
+    return [dict(node.attrib) for node in root.findall(f"{{{PACKAGE_REL_NS}}}Relationship")]
+
+
+def _presentation_slide_order(archive: ZipFile) -> list[str]:
+    presentation = _xml(archive, "ppt/presentation.xml", "presentation XML")
+    rels = {
+        relation.get("Id"): relation.get("Target")
+        for relation in _relationships(archive, "ppt/_rels/presentation.xml.rels")
+        if relation.get("Type", "").endswith("/slide")
+    }
+    result: list[str] = []
+    for index, node in enumerate(presentation.findall(f".//{{{PML_NS}}}sldId"), 1):
+        relationship_id = node.attrib.get(f"{{{OFFICE_REL_NS}}}id")
+        target = rels.get(relationship_id)
+        if not target:
+            raise ValueError(f"presentation slide {index} is missing its relationship target")
+        result.append(_relationship_target("ppt/presentation.xml", target))
+    return result
+
+
+def _slide_relationship_entry(slide_entry: str) -> str:
+    return posixpath.join(
+        posixpath.dirname(slide_entry),
+        "_rels",
+        f"{posixpath.basename(slide_entry)}.rels",
+    )
+
+
+def _package_text(root: ET.Element) -> str:
+    return "".join(root.itertext())
+
+
+def _assert_no_external_relationships(archive: ZipFile) -> None:
+    for entry in archive.namelist():
+        if not entry.endswith(".rels"):
+            continue
+        for relationship in _relationships(archive, entry):
+            if relationship.get("TargetMode", "").lower() == "external":
+                raise ValueError(f"PPTX contains an external relationship in {entry}")
+
+
+def _open_and_crc_check(path: Path, label: str) -> ZipFile:
+    try:
+        archive = ZipFile(path)
+    except (BadZipFile, OSError) as error:
+        raise ValueError(f"invalid {label} PPTX/ZIP package: {path}") from error
+    try:
+        bad_entry = archive.testzip()
+    except (BadZipFile, OSError, zlib.error) as error:
+        archive.close()
+        raise ValueError(f"invalid {label} PPTX/ZIP package or CRC: {path}") from error
+    if bad_entry:
+        archive.close()
+        raise ValueError(f"{label} PPTX failed CRC validation at {bad_entry}")
+    return archive
+
+
+def _audit_component_deck(path: Path, records: list[Mapping[str, Any]]) -> None:
+    archive = _open_and_crc_check(path, "editable component")
+    try:
+        _assert_no_external_relationships(archive)
+        slide_entries = _presentation_slide_order(archive)
+        notes_entries = [
+            entry for entry in archive.namelist()
+            if entry.startswith("ppt/notesSlides/notesSlide") and entry.endswith(".xml")
+        ]
+        if len(slide_entries) != len(records) or len(notes_entries) != len(records):
+            raise ValueError(
+                f"editable component PPTX must contain {len(records)} ordered slides and notes; "
+                f"found {len(slide_entries)}/{len(notes_entries)}"
+            )
+        person_slide_entry: str | None = None
+        person_relationships: list[dict[str, str]] = []
+        for index, (slide_entry, record) in enumerate(zip(slide_entries, records), 1):
+            slide = _xml(archive, slide_entry, f"slide {index}")
+            slide_text = _package_text(slide)
+            object_names = {
+                node.attrib.get("name", "")
+                for node in slide.findall(f".//{{{PML_NS}}}cNvPr")
+            }
+            component_id = str(record["component_id"])
+            expected_label_name = f"catalog-label:{component_id}"
+            expected_label_text = f"{record['name_zh']}｜{component_id}"
+            if expected_label_name not in object_names or expected_label_text not in slide_text:
+                raise ValueError(f"slide {index} is missing catalog label for component {component_id}")
+            relationships = _relationships(archive, _slide_relationship_entry(slide_entry))
+            notes_relationship = next(
+                (relationship for relationship in relationships if relationship.get("Type", "").endswith("/notesSlide")),
+                None,
+            )
+            if not notes_relationship or not notes_relationship.get("Target"):
+                raise ValueError(f"slide {index} is missing its notes relationship")
+            note_entry = _relationship_target(slide_entry, notes_relationship["Target"])
+            note_text = _package_text(_xml(archive, note_entry, f"slide {index} notes"))
+            provenance = _provenance(record)["label"]
+            expected_notes = (
+                f"组件ID：{component_id}",
+                f"中文名称：{record['name_zh']}",
+                provenance,
+                f"导入批次：{record['import_batch']}",
+                f"源文件SHA-256：{record['source_file_hash']}",
+                f"编辑能力：{record['editability']}",
+            )
+            for expected in expected_notes:
+                if expected not in note_text:
+                    raise ValueError(f"slide {index} notes/provenance are stale for {component_id}: missing {expected}")
+            if component_id == PERSON_SLOT_ID:
+                person_slide_entry = slide_entry
+                person_relationships = relationships
+                pictures = slide.findall(f".//{{{PML_NS}}}pic")
+                picture_names = {
+                    node.attrib.get("name", "")
+                    for picture in pictures
+                    for node in picture.findall(f".//{{{PML_NS}}}cNvPr")
+                }
+                if PERSON_SLOT_NAME not in picture_names:
+                    raise ValueError("person component is missing its named image-slot p:pic")
+                if f"{PERSON_SLOT_NAME}:label" not in object_names or "图片槽" not in slide_text:
+                    raise ValueError("person component is missing its visible native image-slot label")
+        if person_slide_entry is None:
+            raise ValueError("editable component PPTX is missing the person image-slot slide")
+        image_entries = [
+            _relationship_target(person_slide_entry, relationship["Target"])
+            for relationship in person_relationships
+            if relationship.get("Type", "").endswith("/image") and relationship.get("Target")
+        ]
+        svg_entry = next((entry for entry in image_entries if entry.endswith(".svg")), None)
+        if not svg_entry:
+            raise ValueError("person image-slot has no embedded neutral SVG media")
+        try:
+            svg = ET.fromstring(archive.read(svg_entry))
+        except (KeyError, ET.ParseError) as error:
+            raise ValueError("person image-slot neutral SVG is missing or invalid") from error
+        svg_title = next((node.text for node in svg.iter() if node.tag.endswith("}title")), None)
+        svg_description = next((node.text for node in svg.iter() if node.tag.endswith("}desc")), None)
+        if svg_title != "可替换人物图片槽" or svg_description != "中性占位图，无真实人物":
+            raise ValueError("person image-slot SVG must preserve fixed title/description semantics")
+    finally:
+        archive.close()
+
+
+def _audit_template_deck(path: Path, expected_slides: int) -> None:
+    archive = _open_and_crc_check(path, "page template")
+    try:
+        _assert_no_external_relationships(archive)
+        slide_entries = _presentation_slide_order(archive)
+        if len(slide_entries) != expected_slides:
+            raise ValueError(
+                f"page template PPTX must contain {expected_slides} ordered slides; found {len(slide_entries)}"
+            )
+        for index, entry in enumerate(slide_entries, 1):
+            _xml(archive, entry, f"template slide {index}")
+    finally:
+        archive.close()
 
 
 def _require_deck_manifests(library: Path) -> tuple[dict[str, Any], dict[str, Any]]:
@@ -127,8 +323,9 @@ def _relative_library_path(library: Path, value: str, label: str) -> tuple[str, 
 
 
 def _template_layout_path(library: Path, value: str, template_id: str, output_slide: int) -> tuple[str, Path]:
+    source: Path | None = None
     try:
-        return _relative_library_path(library, value, f"layout for {template_id}")
+        _, source = _relative_library_path(library, value, f"layout for {template_id}")
     except ValueError as original_error:
         candidates = [
             PROJECT_ROOT / "work" / "page-templates" / value,
@@ -136,8 +333,16 @@ def _template_layout_path(library: Path, value: str, template_id: str, output_sl
         ]
         for candidate in candidates:
             if candidate.is_file():
-                return f"work/page-templates/layout/slide-{output_slide:02}.layout.json", candidate
-        raise original_error
+                source = candidate
+                break
+        if source is None:
+            raise original_error
+    relative = Path("layouts") / "templates" / f"{template_id}.layout.json"
+    destination = library / relative
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if source.resolve() != destination.resolve():
+        shutil.copyfile(source, destination)
+    return relative.as_posix(), destination
 
 
 def _provenance(record: Mapping[str, Any]) -> dict[str, Any]:
@@ -188,6 +393,9 @@ def _build_record(
             "compatibility": source.get("compatibility") or "pending-validation",
         }
     )
+    if source.get("component_id") == PERSON_SLOT_ID:
+        result["alt_text"] = source.get("alt_text") or PERSON_SLOT_ALT_TEXT
+        result["compatibility_limitation"] = ARTIFACT_TOOL_LIMITATION
     return result
 
 
@@ -252,6 +460,8 @@ def build_catalog(config: Path, library: Path, version: str) -> dict[str, Any]:
     component_manifest, template_manifest = _require_deck_manifests(library)
     component_slides = _index_manifest_slides(component_manifest, "componentId", 28)
     template_slides = _index_manifest_slides(template_manifest, "templateId", 10)
+    _audit_component_deck(library / "editable-components.pptx", release["components"])
+    _audit_template_deck(library / "page-templates.pptx", 10)
 
     components: list[dict[str, Any]] = []
     for record in release["components"]:

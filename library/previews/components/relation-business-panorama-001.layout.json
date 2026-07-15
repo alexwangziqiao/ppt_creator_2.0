@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/gvgphh",
-    "id": "gvgphh",
+    "aid": "sl/nhsn4a",
+    "id": "nhsn4a",
     "slide": 11,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kbil4jq5",
+      "aid": "sh/mlwni1cn",
       "id": "1",
       "name": "component:relation-business-panorama-001:connector:1",
       "bbox": [
@@ -82,7 +82,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/japkve9k",
+      "aid": "sh/98nmdgbe",
       "id": "2",
       "name": "component:relation-business-panorama-001:connector:2",
       "bbox": [
@@ -100,7 +100,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y9g3298z",
+      "aid": "sh/8ne5kbut",
       "id": "3",
       "name": "component:relation-business-panorama-001:connector:3",
       "bbox": [
@@ -118,7 +118,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tgrm1orm",
+      "aid": "sh/zi547mtc",
       "id": "4",
       "name": "component:relation-business-panorama-001:connector:4",
       "bbox": [
@@ -136,7 +136,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8fil8jq1",
+      "aid": "sh/yhw3e1cr",
       "id": "5",
       "name": "component:relation-business-panorama-001:center",
       "bbox": [
@@ -234,7 +234,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7e94ze9g",
+      "aid": "sh/lknm9wb2",
       "id": "6",
       "name": "component:relation-business-panorama-001:node:1:title",
       "bbox": [
@@ -305,7 +305,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6d03698v",
+      "aid": "sh/kjelgruh",
       "id": "7",
       "name": "component:relation-business-panorama-001:node:1:items",
       "bbox": [
@@ -377,7 +377,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pk72pkri",
+      "aid": "sh/jep4jqtg",
       "id": "8",
       "name": "component:relation-business-panorama-001:node:2:title",
       "bbox": [
@@ -448,7 +448,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ojelwzqx",
+      "aid": "sh/idgnqlcv",
       "id": "9",
       "name": "component:relation-business-panorama-001:node:2:items",
       "bbox": [
@@ -520,7 +520,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ah8zadwn",
+      "aid": "sh/cbydozad",
       "id": "10",
       "name": "component:relation-business-panorama-001:node:3:title",
       "bbox": [
@@ -591,7 +591,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bihgjix8",
+      "aid": "sh/dc7ex4ry",
       "id": "11",
       "name": "component:relation-business-panorama-001:node:3:items",
       "bbox": [
@@ -663,7 +663,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/c3ahcnet",
+      "aid": "sh/q9gvmps7",
       "id": "12",
       "name": "component:relation-business-panorama-001:node:4:title",
       "bbox": [
@@ -734,7 +734,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x4jylsfe",
+      "aid": "sh/rapwvu9s",
       "id": "13",
       "name": "component:relation-business-panorama-001:node:4:items",
       "bbox": [
@@ -806,7 +806,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y5szexwz",
+      "aid": "sh/47edkfa1",
       "id": "14",
       "name": "component:relation-business-panorama-001:foundation",
       "bbox": [
@@ -872,6 +872,75 @@
       ],
       "fillColor": "#0048BF",
       "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p8netkrm",
+      "id": "15",
+      "name": "catalog-label:relation-business-panorama-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "业务实践全景图｜relation-business-panorama-001",
+      "textPreview": "业务实践全景图｜relation-business-panorama-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "业务实践全景图｜relation-business-panorama-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "业务实践全景图｜relation-business-panorama-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "业务实践全景图｜relation-business-panorama-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

@@ -11,13 +11,24 @@ import struct
 from typing import Any, Iterable, Mapping
 import zlib
 
-try:  # Pillow is bundled with the presentation runtime; stdlib remains the portable fallback.
-    from PIL import Image
-except ImportError:  # pragma: no cover - exercised by the dependency-free test environment
-    Image = None
-
 
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+
+
+def _structural_kind(element: Mapping[str, Any]) -> str:
+    raw_kind = str(element.get("kind") or element.get("type") or "unknown").strip().lower()
+    if raw_kind != "shape":
+        return raw_kind
+    geometry = str(element.get("geometry") or element.get("shapeType") or "").strip().lower()
+    name = str(element.get("name") or "").strip().lower()
+    text = element.get("text") or element.get("textPreview")
+    if isinstance(text, str) and text.strip():
+        return f"text:{geometry or 'shape'}"
+    if geometry == "line":
+        return "connector" if "connector" in name else "line"
+    if "arrow" in geometry or "arrow" in name:
+        return f"arrow:{geometry or 'named'}"
+    return geometry or "shape"
 
 
 def structural_fingerprint(
@@ -46,7 +57,7 @@ def structural_fingerprint(
     for index, element in enumerate(elements):
         if not isinstance(element, Mapping):
             raise ValueError(f"elements[{index}] must be an object")
-        kind = str(element.get("kind") or element.get("type") or "unknown").strip().lower()
+        kind = _structural_kind(element)
         bbox = element.get("bbox")
         if not isinstance(bbox, (list, tuple)) or len(bbox) != 4:
             raise ValueError(f"elements[{index}].bbox must contain four numbers")
@@ -70,7 +81,7 @@ def structural_fingerprint(
     count_label = ",".join(f"{kind}:{counts[kind]}" for kind in sorted(counts))
     canonical = json.dumps(normalized, ensure_ascii=False, separators=(",", ":"))
     digest = hashlib.sha256(canonical.encode("utf-8")).hexdigest()
-    return f"v1|{count_label}|sha256:{digest}"
+    return f"v2|{count_label}|sha256:{digest}"
 
 
 def _paeth(left: int, above: int, upper_left: int) -> int:
@@ -219,28 +230,14 @@ def _box_sample(
 
 
 def difference_hash(path: str | Path) -> str:
-    """Compute a true 64-bit difference hash from PNG pixels."""
+    """Compute a deterministic 64-bit dHash using the bundled stdlib decoder.
 
-    image_path = Path(path)
-    if Image is not None:
-        try:
-            with Image.open(image_path) as image:
-                if image.format != "PNG":
-                    raise ValueError("visual fingerprint input must be a PNG")
-                sampled_image = image.convert("RGB").resize((9, 8), Image.Resampling.BOX)
-                sampled_pixels = list(sampled_image.getdata())
-                sampled = [
-                    [
-                        (299 * red + 587 * green + 114 * blue) // 1000
-                        for red, green, blue in sampled_pixels[row * 9 : (row + 1) * 9]
-                    ]
-                    for row in range(8)
-                ]
-        except (OSError, SyntaxError) as error:
-            raise ValueError(f"invalid PNG: {image_path}") from error
-    else:
-        width, height, pixels = _decode_png(image_path)
-        sampled = _box_sample(pixels, width, height, 9, 8)
+    The decoder and integer box sampler are deliberately the only algorithmic
+    path, so optional imaging packages cannot change release fingerprints.
+    """
+
+    width, height, pixels = _decode_png(Path(path))
+    sampled = _box_sample(pixels, width, height, 9, 8)
     value = 0
     for row in sampled:
         for left, right in zip(row, row[1:]):

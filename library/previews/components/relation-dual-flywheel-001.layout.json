@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/f6hllt",
-    "id": "f6hllt",
+    "aid": "sl/kwaqzj",
+    "id": "kwaqzj",
     "slide": 9,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qtofexgr",
+      "aid": "sh/e94fyho7",
       "id": "1",
       "name": "component:relation-dual-flywheel-001:connector:bridge",
       "bbox": [
@@ -81,7 +81,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dwzy9szi",
+      "aid": "sh/1wfytcny",
       "id": "2",
       "name": "component:relation-dual-flywheel-001:connector:business:1",
       "bbox": [
@@ -99,7 +99,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cvqxgnyx",
+      "aid": "sh/0v6x0r6d",
       "id": "3",
       "name": "component:relation-dual-flywheel-001:connector:business:2",
       "bbox": [
@@ -117,7 +117,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zyhgb2h8",
+      "aid": "sh/r6dwn25w",
       "id": "4",
       "name": "component:relation-dual-flywheel-001:connector:business:3",
       "bbox": [
@@ -135,7 +135,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yx8zixgn",
+      "aid": "sh/q54fuxob",
       "id": "5",
       "name": "component:relation-dual-flywheel-001:connector:business:4",
       "bbox": [
@@ -153,7 +153,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l0zydcze",
+      "aid": "sh/d8vypcnm",
       "id": "6",
       "name": "component:relation-dual-flywheel-001:connector:capability:1",
       "bbox": [
@@ -171,7 +171,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0zqhk7yt",
+      "aid": "sh/s7mxw76h",
       "id": "7",
       "name": "component:relation-dual-flywheel-001:connector:capability:2",
       "bbox": [
@@ -189,7 +189,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nm1gfmhk",
+      "aid": "sh/32twj25k",
       "id": "8",
       "name": "component:relation-dual-flywheel-001:connector:capability:3",
       "bbox": [
@@ -207,7 +207,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m18zmhgz",
+      "aid": "sh/i1kfqxoz",
       "id": "9",
       "name": "component:relation-dual-flywheel-001:connector:capability:4",
       "bbox": [
@@ -225,7 +225,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/47a9wvm1",
+      "aid": "sh/sfq50rql",
       "id": "10",
       "name": "component:relation-dual-flywheel-001:node:business:1",
       "bbox": [
@@ -297,7 +297,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/58jq503m",
+      "aid": "sh/tgz6tcr6",
       "id": "11",
       "name": "component:relation-dual-flywheel-001:node:business:2",
       "bbox": [
@@ -369,7 +369,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i5srul4b",
+      "aid": "sh/6donyh8v",
       "id": "12",
       "name": "component:relation-dual-flywheel-001:node:business:3",
       "bbox": [
@@ -441,7 +441,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/36183qlw",
+      "aid": "sh/7ehorm90",
       "id": "13",
       "name": "component:relation-dual-flywheel-001:node:business:4",
       "bbox": [
@@ -513,7 +513,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sba90v2d",
+      "aid": "sh/kb65w7qp",
       "id": "14",
       "name": "component:relation-dual-flywheel-001:center:business",
       "bbox": [
@@ -584,7 +584,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dcjq903y",
+      "aid": "sh/5cf6pcra",
       "id": "15",
       "name": "component:relation-dual-flywheel-001:node:capability:1",
       "bbox": [
@@ -656,7 +656,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q9sry5k7",
+      "aid": "sh/i9onux8j",
       "id": "16",
       "name": "component:relation-dual-flywheel-001:node:capability:2",
       "bbox": [
@@ -728,7 +728,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ra187als",
+      "aid": "sh/jaxon294",
       "id": "17",
       "name": "component:relation-dual-flywheel-001:node:capability:3",
       "bbox": [
@@ -800,7 +800,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0zu94f29",
+      "aid": "sh/47ap8bqt",
       "id": "18",
       "name": "component:relation-dual-flywheel-001:node:capability:4",
       "bbox": [
@@ -872,7 +872,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/103qdk3u",
+      "aid": "sh/p8j61g7e",
       "id": "19",
       "name": "component:relation-dual-flywheel-001:center:capability",
       "bbox": [
@@ -943,7 +943,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pkfi1gr2",
+      "aid": "sh/dof6lwzi",
       "id": "20",
       "name": "component:relation-dual-flywheel-001:title",
       "bbox": [
@@ -1008,6 +1008,75 @@
         }
       ],
       "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c365crix",
+      "id": "21",
+      "name": "catalog-label:relation-dual-flywheel-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "双飞轮运营体系｜relation-dual-flywheel-001",
+      "textPreview": "双飞轮运营体系｜relation-dual-flywheel-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "双飞轮运营体系｜relation-dual-flywheel-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "双飞轮运营体系｜relation-dual-flywheel-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "双飞轮运营体系｜relation-dual-flywheel-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

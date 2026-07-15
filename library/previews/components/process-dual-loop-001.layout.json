@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/wj3mn9",
-    "id": "wj3mn9",
+    "aid": "sl/katp8p",
+    "id": "katp8p",
     "slide": 17,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q907qp4b",
+      "aid": "sh/upsjqtcf",
       "id": "1",
       "name": "component:process-dual-loop-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xcr6lk32",
+      "aid": "sh/hc3ilobq",
       "id": "2",
       "name": "component:process-dual-loop-001:connector:upper-loop",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cbipsfmh",
+      "aid": "sh/wra1s3u5",
       "id": "3",
       "name": "component:process-dual-loop-001:connector:lower-loop",
       "bbox": [
@@ -167,7 +167,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zetonul8",
+      "aid": "sh/7m10feto",
       "id": "4",
       "name": "component:process-dual-loop-001:connector:upper-arrow",
       "bbox": [
@@ -184,7 +184,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yd07up4n",
+      "aid": "sh/mlszm9c3",
       "id": "5",
       "name": "component:process-dual-loop-001:connector:lower-arrow",
       "bbox": [
@@ -202,7 +202,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lgb6p43y",
+      "aid": "sh/9ojihobu",
       "id": "6",
       "name": "component:process-dual-loop-001:upper-label",
       "bbox": [
@@ -271,7 +271,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kf2pwzmt",
+      "aid": "sh/8na1oju9",
       "id": "7",
       "name": "component:process-dual-loop-001:lower-label",
       "bbox": [
@@ -340,7 +340,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fipobqlo",
+      "aid": "sh/ril0rits",
       "id": "8",
       "name": "component:process-dual-loop-001:node:upper:1:circle",
       "bbox": [
@@ -358,7 +358,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ehgni54j",
+      "aid": "sh/qhcjydcn",
       "id": "9",
       "name": "component:process-dual-loop-001:upper:1:node-title:text",
       "bbox": [
@@ -427,7 +427,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wvi9gf2t",
+      "aid": "sh/0r61w36x",
       "id": "10",
       "name": "component:process-dual-loop-001:node:upper:2:circle",
       "bbox": [
@@ -445,7 +445,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hwbqpkje",
+      "aid": "sh/1cf2p8ni",
       "id": "11",
       "name": "component:process-dual-loop-001:upper:2:node-title:text",
       "bbox": [
@@ -514,7 +514,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u907e5kn",
+      "aid": "sh/ep4judor",
       "id": "12",
       "name": "component:process-dual-loop-001:node:upper:3:circle",
       "bbox": [
@@ -532,7 +532,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vu98na18",
+      "aid": "sh/fqdkny5c",
       "id": "13",
       "name": "component:process-dual-loop-001:upper:3:node-title:text",
       "bbox": [
@@ -601,7 +601,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4z29kf2p",
+      "aid": "sh/snm1s361",
       "id": "14",
       "name": "component:process-dual-loop-001:node:upper:4:circle",
       "bbox": [
@@ -619,7 +619,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/50bqtkja",
+      "aid": "sh/dov2l8n6",
       "id": "15",
       "name": "component:process-dual-loop-001:upper:4:node-title:text",
       "bbox": [
@@ -688,7 +688,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ixkripkz",
+      "aid": "sh/ql4jqtov",
       "id": "16",
       "name": "component:process-dual-loop-001:node:lower:1:circle",
       "bbox": [
@@ -706,7 +706,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jyt8ra1k",
+      "aid": "sh/rmd0jy5g",
       "id": "17",
       "name": "component:process-dual-loop-001:lower:1:node-title:text",
       "bbox": [
@@ -775,7 +775,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/k3yp8v2l",
+      "aid": "sh/4j21oj6p",
       "id": "18",
       "name": "component:process-dual-loop-001:node:lower:2:circle",
       "bbox": [
@@ -793,7 +793,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l47qh0j6",
+      "aid": "sh/5kvihona",
       "id": "19",
       "name": "component:process-dual-loop-001:lower:2:node-title:text",
       "bbox": [
@@ -862,7 +862,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/10z6lcvu",
+      "aid": "sh/lgnylkzy",
       "id": "20",
       "name": "component:process-dual-loop-001:node:lower:3:circle",
       "bbox": [
@@ -880,7 +880,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0zq5cru9",
+      "aid": "sh/kfuhsfyd",
       "id": "21",
       "name": "component:process-dual-loop-001:lower:3:node-title:text",
       "bbox": [
@@ -949,7 +949,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fyhojmd4",
+      "aid": "sh/jelgjah8",
       "id": "22",
       "name": "component:process-dual-loop-001:node:lower:4:circle",
       "bbox": [
@@ -967,7 +967,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ex8nahcj",
+      "aid": "sh/ydczq5gn",
       "id": "23",
       "name": "component:process-dual-loop-001:lower:4:node-title:text",
       "bbox": [
@@ -1031,6 +1031,75 @@
         }
       ],
       "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xc3yh0z2",
+      "id": "24",
+      "name": "catalog-label:process-dual-loop-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "双轨工作闭环｜process-dual-loop-001",
+      "textPreview": "双轨工作闭环｜process-dual-loop-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "双轨工作闭环｜process-dual-loop-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "双轨工作闭环｜process-dual-loop-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "双轨工作闭环｜process-dual-loop-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

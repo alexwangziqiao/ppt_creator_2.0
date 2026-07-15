@@ -157,6 +157,16 @@ export function renderPersonScoreCard(slide, options = {}) {
     position: { left: 140, top: 234, width: 190, height: 190 },
     geometry: "ellipse",
   });
+  f.addText("image-slot:label", {
+    text: "图片槽",
+    position: { left: 167, top: 426, width: 136, height: 26 },
+    geometry: "roundRect",
+    fill: colors.white,
+    fontSize: TOKENS.fontSizes.body,
+    color: colors.darkBlue,
+    bold: true,
+    insets: { top: 1, right: 4, bottom: 1, left: 4 },
+  });
   f.addText("name", {
     text: name,
     position: { left: 118, top: 454, width: 234, height: 48 },

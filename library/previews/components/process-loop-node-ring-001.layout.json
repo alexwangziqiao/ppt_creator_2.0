@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/tdpagz",
-    "id": "tdpagz",
+    "aid": "sl/jbe1ql",
+    "id": "jbe1ql",
     "slide": 18,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kzud8rm1",
+      "aid": "sh/zq5grmxk",
       "id": "1",
       "name": "component:process-loop-node-ring-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jylwf65g",
+      "aid": "sh/0reh0ry5",
       "id": "2",
       "name": "component:process-loop-node-ring-001:connector:ring",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ydcv614b",
+      "aid": "sh/1snytcfq",
       "id": "3",
       "name": "component:process-loop-node-ring-001:connector:1",
       "bbox": [
@@ -168,7 +168,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xcjedwnq",
+      "aid": "sh/qlcfuxg3",
       "id": "4",
       "name": "component:process-loop-node-ring-001:connector:2",
       "bbox": [
@@ -186,7 +186,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wbad4rm5",
+      "aid": "sh/rm5gn2xo",
       "id": "5",
       "name": "component:process-loop-node-ring-001:connector:3",
       "bbox": [
@@ -204,7 +204,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ba1cbm5k",
+      "aid": "sh/cnexw7y9",
       "id": "6",
       "name": "component:process-loop-node-ring-001:connector:4",
       "bbox": [
@@ -222,7 +222,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/a9sv2h4z",
+      "aid": "sh/donypcfu",
       "id": "7",
       "name": "component:process-loop-node-ring-001:center",
       "bbox": [
@@ -292,7 +292,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/98ju9cne",
+      "aid": "sh/ahgz61wn",
       "id": "8",
       "name": "component:process-loop-node-ring-001:node:1:card",
       "bbox": [
@@ -310,7 +310,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o7ad07mt",
+      "aid": "sh/bipgz6xs",
       "id": "9",
       "name": "component:process-loop-node-ring-001:node:1:node-title:text",
       "bbox": [
@@ -379,7 +379,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/61032lsv",
+      "aid": "sh/ry94byt8",
       "id": "10",
       "name": "component:process-loop-node-ring-001:node:2:card",
       "bbox": [
@@ -397,7 +397,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7294vq9g",
+      "aid": "sh/qx03itsn",
       "id": "11",
       "name": "component:process-loop-node-ring-001:node:2:node-title:text",
       "bbox": [
@@ -466,7 +466,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/832l4va1",
+      "aid": "sh/d0rmdoby",
       "id": "12",
       "name": "component:process-loop-node-ring-001:node:3:card",
       "bbox": [
@@ -484,7 +484,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t4bmx0rm",
+      "aid": "sh/szi5kjat",
       "id": "13",
       "name": "component:process-loop-node-ring-001:node:3:node-title:text",
       "bbox": [
@@ -553,7 +553,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yx03ylsz",
+      "aid": "sh/f294fyt4",
       "id": "14",
       "name": "component:process-loop-node-ring-001:node:4:card",
       "bbox": [
@@ -571,7 +571,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zy94rq94",
+      "aid": "sh/e10nmtsj",
       "id": "15",
       "name": "component:process-loop-node-ring-001:node:4:node-title:text",
       "bbox": [
@@ -635,6 +635,75 @@
         }
       ],
       "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/14bmh8ba",
+      "id": "16",
+      "name": "catalog-label:process-loop-node-ring-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "环形节点路径｜process-loop-node-ring-001",
+      "textPreview": "环形节点路径｜process-loop-node-ring-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "环形节点路径｜process-loop-node-ring-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "环形节点路径｜process-loop-node-ring-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "环形节点路径｜process-loop-node-ring-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

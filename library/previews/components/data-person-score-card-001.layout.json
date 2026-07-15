@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/ecrceb",
-    "id": "ecrceb",
+    "aid": "sl/ttzkm7",
+    "id": "ttzkm7",
     "slide": 22,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/65c7y1cb",
+      "aid": "sh/fa5gril8",
       "id": "1",
       "name": "component:data-person-score-card-001:title",
       "bbox": [
@@ -134,7 +134,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t8369gb2",
+      "aid": "sh/gbex0n2t",
       "id": "2",
       "name": "component:data-person-score-card-001:subtitle",
       "bbox": [
@@ -201,7 +201,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/87up0buh",
+      "aid": "sh/1cnyts3e",
       "id": "3",
       "name": "component:data-person-score-card-001:card",
       "bbox": [
@@ -219,7 +219,7 @@
       "order": 4,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/2dgr298r",
+      "aid": "im/rad87e9o",
       "id": "4",
       "name": "component:data-person-score-card-001:image-slot",
       "bbox": [
@@ -237,18 +237,89 @@
       },
       "prompt": "替换为通用人物图片",
       "asset": {
-        "assetId": "d99943f2-a2fd-4e0f-b6d0-f364f1bedaa0",
+        "assetId": "402e2a06-305a-44e9-a8d4-1df2fa4f6def",
         "contentType": "image/svg+xml",
         "prompt": "替换为通用人物图片",
-        "byteLength": 459
+        "byteLength": 625
       }
     },
     {
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u9c721cn",
+      "aid": "sh/r6lgnilc",
       "id": "5",
+      "name": "component:data-person-score-card-001:image-slot:label",
+      "bbox": [
+        167,
+        426,
+        136,
+        26
+      ],
+      "geometry": "roundRect",
+      "text": "图片槽",
+      "textPreview": "图片槽",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 4,
+          "bottom": 1,
+          "left": 4
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "图片槽"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "图片槽",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "图片槽",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s7uxwn2h",
+      "id": "6",
       "name": "component:data-person-score-card-001:name",
       "bbox": [
         118,
@@ -314,11 +385,11 @@
       "lineWidth": 0
     },
     {
-      "order": 6,
+      "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hcn6dgby",
-      "id": "6",
+      "aid": "sh/t8nyps32",
+      "id": "7",
       "name": "component:data-person-score-card-001:role",
       "bbox": [
         118,
@@ -381,11 +452,11 @@
       "lineWidth": 0
     },
     {
-      "order": 7,
+      "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gbup4bud",
-      "id": "7",
+      "aid": "sh/q1gz6xkv",
+      "id": "8",
       "name": "component:data-person-score-card-001:metric:1:card",
       "bbox": [
         406,
@@ -399,11 +470,11 @@
       "lineWidth": 2
     },
     {
-      "order": 8,
+      "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/be1ozmdo",
-      "id": "8",
+      "aid": "sh/b2pgz2lg",
+      "id": "9",
       "name": "component:data-person-score-card-001:metric:1:label",
       "bbox": [
         426,
@@ -469,11 +540,11 @@
       "lineWidth": 0
     },
     {
-      "order": 9,
+      "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/adsnqhc3",
-      "id": "9",
+      "aid": "sh/re10nadw",
+      "id": "10",
       "name": "component:data-person-score-card-001:metric:1:value",
       "bbox": [
         424,
@@ -539,11 +610,11 @@
       "lineWidth": 0
     },
     {
-      "order": 10,
+      "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/krmd8f29",
-      "id": "10",
+      "aid": "sh/qdsze5wr",
+      "id": "11",
       "name": "component:data-person-score-card-001:metric:1:unit",
       "bbox": [
         464,
@@ -609,11 +680,11 @@
       "lineWidth": 0
     },
     {
-      "order": 11,
+      "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lsvu1k3u",
-      "id": "11",
+      "aid": "sh/dg3ipkv2",
+      "id": "12",
       "name": "component:data-person-score-card-001:metric:2:card",
       "bbox": [
         656,
@@ -627,11 +698,11 @@
       "lineWidth": 2
     },
     {
-      "order": 12,
+      "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y5kv65k3",
-      "id": "12",
+      "aid": "sh/cfuhgfeh",
+      "id": "13",
       "name": "component:data-person-score-card-001:metric:2:label",
       "bbox": [
         676,
@@ -697,11 +768,11 @@
       "lineWidth": 0
     },
     {
-      "order": 13,
+      "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zqtczalo",
-      "id": "13",
+      "aid": "sh/zil0rud8",
+      "id": "14",
       "name": "component:data-person-score-card-001:metric:2:value",
       "bbox": [
         674,
@@ -767,11 +838,11 @@
       "lineWidth": 0
     },
     {
-      "order": 14,
+      "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8vmdcf25",
-      "id": "14",
+      "aid": "sh/ehcjipwn",
+      "id": "15",
       "name": "component:data-person-score-card-001:metric:2:unit",
       "bbox": [
         714,
@@ -837,11 +908,11 @@
       "lineWidth": 0
     },
     {
-      "order": 15,
+      "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/twve5k3q",
-      "id": "15",
+      "aid": "sh/143itkve",
+      "id": "16",
       "name": "component:data-person-score-card-001:metric:3:card",
       "bbox": [
         906,
@@ -855,11 +926,11 @@
       "lineWidth": 2
     },
     {
-      "order": 16,
+      "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mt4va5kf",
-      "id": "16",
+      "aid": "sh/03u1kfet",
+      "id": "17",
       "name": "component:data-person-score-card-001:metric:3:label",
       "bbox": [
         926,
@@ -925,11 +996,11 @@
       "lineWidth": 0
     },
     {
-      "order": 17,
+      "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7udc3al0",
-      "id": "17",
+      "aid": "sh/n650vud4",
+      "id": "18",
       "name": "component:data-person-score-card-001:metric:3:value",
       "bbox": [
         924,
@@ -995,11 +1066,11 @@
       "lineWidth": 0
     },
     {
-      "order": 18,
+      "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ozid0v21",
-      "id": "18",
+      "aid": "sh/m5cjmpwj",
+      "id": "19",
       "name": "component:data-person-score-card-001:metric:3:unit",
       "bbox": [
         964,
@@ -1063,6 +1134,75 @@
         }
       ],
       "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y1g3etgr",
+      "id": "20",
+      "name": "catalog-label:data-person-score-card-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "人员成绩卡｜data-person-score-card-001",
+      "textPreview": "人员成绩卡｜data-person-score-card-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "人员成绩卡｜data-person-score-card-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "人员成绩卡｜data-person-score-card-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "人员成绩卡｜data-person-score-card-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

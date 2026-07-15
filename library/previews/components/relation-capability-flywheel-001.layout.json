@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/ihf5e0",
-    "id": "ihf5e0",
+    "aid": "sl/zfryrg",
+    "id": "zfryrg",
     "slide": 7,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/50b650ji",
+      "aid": "sh/4b21cb21",
       "id": "1",
       "name": "component:relation-capability-flywheel-001:connector:1",
       "bbox": [
@@ -82,7 +82,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ixknu5kr",
+      "aid": "sh/3atk36lw",
       "id": "2",
       "name": "component:relation-capability-flywheel-001:connector:2",
       "bbox": [
@@ -100,7 +100,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jyto3q1c",
+      "aid": "sh/i9kjalkb",
       "id": "3",
       "name": "component:relation-capability-flywheel-001:connector:3",
       "bbox": [
@@ -118,7 +118,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/s3m50f29",
+      "aid": "sh/d0b2903y",
       "id": "4",
       "name": "component:relation-capability-flywheel-001:connector:4",
       "bbox": [
@@ -136,7 +136,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d4v69kju",
+      "aid": "sh/sz21gv2d",
       "id": "5",
       "name": "component:relation-capability-flywheel-001:center",
       "bbox": [
@@ -207,7 +207,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/61kny5k3",
+      "aid": "sh/rytk7qls",
       "id": "6",
       "name": "component:relation-capability-flywheel-001:node:1",
       "bbox": [
@@ -279,7 +279,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/r2to7a1o",
+      "aid": "sh/qdkjelk7",
       "id": "7",
       "name": "component:relation-capability-flywheel-001:node:2",
       "bbox": [
@@ -351,7 +351,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/87i5ob2p",
+      "aid": "sh/t4r2xw3e",
       "id": "8",
       "name": "component:relation-capability-flywheel-001:node:3",
       "bbox": [
@@ -423,7 +423,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/98rmxgja",
+      "aid": "sh/83i14rm9",
       "id": "9",
       "name": "component:relation-capability-flywheel-001:node:4",
       "bbox": [
@@ -490,6 +490,75 @@
       "fillColor": "#FFFFFF",
       "lineColor": "#197ED9",
       "lineWidth": 2
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qdsvid0r",
+      "id": "10",
+      "name": "catalog-label:relation-capability-flywheel-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "能力建设飞轮｜relation-capability-flywheel-001",
+      "textPreview": "能力建设飞轮｜relation-capability-flywheel-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "能力建设飞轮｜relation-capability-flywheel-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "能力建设飞轮｜relation-capability-flywheel-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "能力建设飞轮｜relation-capability-flywheel-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []

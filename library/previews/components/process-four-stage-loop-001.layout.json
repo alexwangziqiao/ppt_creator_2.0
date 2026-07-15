@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/8n0tcv",
-    "id": "8n0tcv",
+    "aid": "sl/sfx4c5",
+    "id": "sfx4c5",
     "slide": 15,
-    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/r2pgjixc",
+      "aid": "sh/tg72tg7y",
       "id": "1",
       "name": "component:process-four-stage-loop-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/s3yxsnex",
+      "aid": "sh/6tg3il87",
       "id": "2",
       "name": "component:process-four-stage-loop-001:connector:ring",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d47ylsvi",
+      "aid": "sh/rupkrqps",
       "id": "3",
       "name": "component:process-four-stage-loop-001:connector:1",
       "bbox": [
@@ -168,7 +168,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/idwfmdwv",
+      "aid": "sh/4rylgbq1",
       "id": "4",
       "name": "component:process-four-stage-loop-001:connector:2",
       "bbox": [
@@ -186,7 +186,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3e5gfix0",
+      "aid": "sh/5s72pg7m",
       "id": "5",
       "name": "component:process-four-stage-loop-001:connector:3",
       "bbox": [
@@ -204,7 +204,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4fexonel",
+      "aid": "sh/ipw3e18b",
       "id": "6",
       "name": "component:process-four-stage-loop-001:connector:4",
       "bbox": [
@@ -222,7 +222,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5g7yhsf6",
+      "aid": "sh/jqpkn6pw",
       "id": "7",
       "name": "component:process-four-stage-loop-001:center",
       "bbox": [
@@ -292,7 +292,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u9wfitwj",
+      "aid": "sh/onilsf6l",
       "id": "8",
       "name": "component:process-four-stage-loop-001:node:1:card",
       "bbox": [
@@ -310,7 +310,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/va5gbyx4",
+      "aid": "sh/porm1076",
       "id": "9",
       "name": "component:process-four-stage-loop-001:node:1:node-title:text",
       "bbox": [
@@ -379,7 +379,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7uxk7u9w",
+      "aid": "sh/1ojyx032",
       "id": "10",
       "name": "component:process-four-stage-loop-001:node:1:detail",
       "bbox": [
@@ -446,7 +446,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m943yp8b",
+      "aid": "sh/gnahovmh",
       "id": "11",
       "name": "component:process-four-stage-loop-001:node:2:card",
       "bbox": [
@@ -464,7 +464,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9wf294r2",
+      "aid": "sh/fm1gvqlw",
       "id": "12",
       "name": "component:process-four-stage-loop-001:node:2:node-title:text",
       "bbox": [
@@ -533,7 +533,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8v6l0zqh",
+      "aid": "sh/elsf2l4b",
       "id": "13",
       "name": "component:process-four-stage-loop-001:node:2:detail",
       "bbox": [
@@ -600,7 +600,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vyxkbe98",
+      "aid": "sh/tkjytg3q",
       "id": "14",
       "name": "component:process-four-stage-loop-001:node:3:card",
       "bbox": [
@@ -618,7 +618,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/uxo3298n",
+      "aid": "sh/sjax0bml",
       "id": "15",
       "name": "component:process-four-stage-loop-001:node:3:node-title:text",
       "bbox": [
@@ -687,7 +687,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h0fmd4ry",
+      "aid": "sh/rihgr650",
       "id": "16",
       "name": "component:process-four-stage-loop-001:node:3:detail",
       "bbox": [
@@ -754,7 +754,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wz6l4zqd",
+      "aid": "sh/6h8fy14f",
       "id": "17",
       "name": "component:process-four-stage-loop-001:node:4:card",
       "bbox": [
@@ -772,7 +772,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/b2tkza9o",
+      "aid": "sh/xg3y5k3a",
       "id": "18",
       "name": "component:process-four-stage-loop-001:node:4:node-title:text",
       "bbox": [
@@ -841,7 +841,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q1kjq5s3",
+      "aid": "sh/cfuhwfmp",
       "id": "19",
       "name": "component:process-four-stage-loop-001:node:4:detail",
       "bbox": [
@@ -903,6 +903,75 @@
         }
       ],
       "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wj218ju1",
+      "id": "20",
+      "name": "catalog-label:process-four-stage-loop-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "四阶段运营闭环｜process-four-stage-loop-001",
+      "textPreview": "四阶段运营闭环｜process-four-stage-loop-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "四阶段运营闭环｜process-four-stage-loop-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "四阶段运营闭环｜process-four-stage-loop-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "四阶段运营闭环｜process-four-stage-loop-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
     }
   ],
   "composeRuns": []
