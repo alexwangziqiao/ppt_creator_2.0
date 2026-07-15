@@ -26,7 +26,7 @@ function addWheelConnectors(f, prefix, center, colors, reverse = false) {
   }));
 }
 
-function addWheelNodes(f, prefix, center, items, colors, reverse = false) {
+function addWheelNodes(f, prefix, center, items, centerLabel, colors, reverse = false) {
   const { positions } = wheelGeometry(center, reverse);
   items.slice(0, 4).forEach((label, index) => f.addText(`node:${prefix}:${index + 1}`, {
     text: label,
@@ -40,7 +40,7 @@ function addWheelNodes(f, prefix, center, items, colors, reverse = false) {
     shadow: "shadow-sm",
   }));
   f.addText(`center:${prefix}`, {
-    text: prefix === "business" ? "业务增长" : "能力进化",
+    text: centerLabel,
     position: { left: center.left + 105, top: center.top + 46, width: 220, height: 150 },
     geometry: "ellipse",
     fill: reverse ? colors.cyan : colors.darkBlue,
@@ -54,8 +54,9 @@ export function renderDualFlywheel(slide, options = {}) {
   const componentId = "relation-dual-flywheel-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const leftItems = list(options.leftItems ?? options.items?.[0], ["发现机会", "制定策略", "精准执行", "衡量成效"]);
-  const rightItems = list(options.rightItems ?? options.items?.[1], ["沉淀数据", "复用资产", "优化产品", "提升能力"]);
+  const leftItems = list(options.leftNodes ?? options.leftItems ?? options.items?.[0], ["发现机会", "制定策略", "精准执行", "衡量成效"]);
+  const rightItems = list(options.rightNodes ?? options.rightItems ?? options.items?.[1], ["沉淀数据", "复用资产", "优化产品", "提升能力"]);
+  const centerLabels = list(options.centerLabels, ["业务增长", "能力进化"]);
 
   f.addShape("connector:bridge", {
     geometry: "leftRightArrow",
@@ -64,8 +65,8 @@ export function renderDualFlywheel(slide, options = {}) {
   });
   addWheelConnectors(f, "business", { left: 100, top: 220 }, colors, false);
   addWheelConnectors(f, "capability", { left: 700, top: 220 }, colors, true);
-  addWheelNodes(f, "business", { left: 100, top: 220 }, leftItems, colors, false);
-  addWheelNodes(f, "capability", { left: 700, top: 220 }, rightItems, colors, true);
+  addWheelNodes(f, "business", { left: 100, top: 220 }, leftItems, centerLabels[0] ?? "业务增长", colors, false);
+  addWheelNodes(f, "capability", { left: 700, top: 220 }, rightItems, centerLabels[1] ?? "能力进化", colors, true);
   f.addText("title", {
     text: options.title ?? "业务增长与能力进化相互驱动",
     position: { left: 250, top: 34, width: 780, height: 54 },
@@ -81,7 +82,8 @@ export function renderValueChain(slide, options = {}) {
   const componentId = "relation-value-chain-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const items = list(options.items ?? options.labels, ["识别需求", "形成洞察", "配置策略", "触达客户", "评估结果"]);
+  const items = list(options.stageLabels ?? options.items ?? options.labels, ["识别需求", "形成洞察", "配置策略", "触达客户", "评估结果"]);
+  const descriptions = list(options.descriptions, ["明确问题", "提炼机会", "形成方案", "协同执行", "复盘优化"]);
   const width = 190;
   const gap = 34;
   const start = 64;
@@ -106,7 +108,7 @@ export function renderValueChain(slide, options = {}) {
       bold: true,
     });
     f.addText(`node:${index + 1}:card`, {
-      text: label,
+      text: `${label}\n${descriptions[index] ?? ""}`,
       position: { left, top: 270, width, height: 146 },
       geometry: "roundRect",
       fill: colors.white,

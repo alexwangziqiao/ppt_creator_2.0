@@ -5,7 +5,10 @@ export function renderMultilayerFoundation(slide, options = {}) {
   const componentId = "relation-multilayer-foundation-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const layers = list(options.items ?? options.labels, ["业务场景", "数据产品", "分析能力", "数据与技术底座"]);
+  const layers = [
+    ...list(options.layerLabels ?? options.items ?? options.labels, ["业务场景", "数据产品", "分析能力"]).slice(0, 3),
+    options.foundationLabel ?? "数据与技术底座",
+  ];
   const widths = [760, 860, 960, 1080];
   const lefts = widths.map((width) => (TOKENS.slide.width - width) / 2);
 
@@ -37,7 +40,7 @@ export function renderCapabilityFlywheel(slide, options = {}) {
   const componentId = "relation-capability-flywheel-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const items = list(options.items ?? options.labels, ["洞察需求", "建设能力", "支撑经营", "复盘优化"]);
+  const items = list(options.nodeLabels ?? options.items ?? options.labels, ["洞察需求", "建设能力", "支撑经营", "复盘优化"]);
   const nodePositions = [
     { left: 530, top: 92, width: 220, height: 80 },
     { left: 870, top: 306, width: 220, height: 80 },
@@ -86,11 +89,20 @@ export function renderThreeLayerArchitecture(slide, options = {}) {
   const componentId = "relation-three-layer-architecture-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const layers = list(options.items, [
+  const nestedLayers = list(options.items, [
     { title: "业务应用层", items: ["客户经营", "风险管理", "运营决策"] },
     { title: "能力服务层", items: ["标签服务", "模型服务", "策略服务"] },
     { title: "数据基础层", items: ["数据资产", "指标体系", "技术平台"] },
   ]);
+  const layerLabels = list(options.layerLabels, nestedLayers.map((layer) => layer.title));
+  const rawItemLabels = list(options.itemLabels, nestedLayers.map((layer) => layer.items));
+  const itemLabels = Array.isArray(rawItemLabels[0])
+    ? rawItemLabels
+    : [rawItemLabels.slice(0, 3), rawItemLabels.slice(3, 6), rawItemLabels.slice(6, 9)];
+  const layers = nestedLayers.map((layer, index) => ({
+    title: layerLabels[index] ?? layer.title,
+    items: Array.isArray(itemLabels[index]) ? itemLabels[index] : layer.items,
+  }));
 
   f.addShape("connector:1", {
     geometry: "downArrow",

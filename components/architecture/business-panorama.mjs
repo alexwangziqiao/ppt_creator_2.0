@@ -12,9 +12,14 @@ export function renderBusinessPanorama(slide, options = {}) {
   const componentId = "relation-business-panorama-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const domains = list(options.items ?? options.labels, DEFAULT_DOMAINS).map((domain) =>
-    typeof domain === "string" ? { title: domain, items: ["能力一", "能力二", "能力三"] } : domain,
-  );
+  const inputDomains = list(options.items ?? options.labels, DEFAULT_DOMAINS);
+  const domainLabels = list(options.domainLabels, inputDomains.map((domain, index) =>
+    typeof domain === "string" ? domain : domain.title ?? `业务域${index + 1}`,
+  ));
+  const capabilityItems = list(options.capabilityItems, inputDomains.map((domain) =>
+    typeof domain === "string" ? ["能力一", "能力二", "能力三"] : domain.items,
+  ));
+  const domains = domainLabels.map((title, index) => ({ title, items: capabilityItems[index] }));
   const cardPositions = [
     { left: 82, top: 132, width: 342, height: 186 },
     { left: 856, top: 132, width: 342, height: 186 },
@@ -65,6 +70,15 @@ export function renderBusinessPanorama(slide, options = {}) {
       shadow: "shadow-sm",
     });
   });
+  f.addText("foundation", {
+    text: options.foundationLabel ?? "统一数据与技术能力底座",
+    position: { left: 260, top: 626, width: 760, height: 46 },
+    geometry: "roundRect",
+    fill: colors.darkBlue,
+    fontSize: TOKENS.fontSizes.body,
+    color: colors.white,
+    bold: true,
+  });
   f.addLogoSlot(options.logoSlot, colors);
   return f.finish();
 }
@@ -73,7 +87,7 @@ export function renderFourDomainFoundation(slide, options = {}) {
   const componentId = "relation-four-domain-foundation-001";
   const colors = palette(options.colors);
   const f = componentFactory(slide, componentId);
-  const domains = list(options.items ?? options.labels, ["客户域", "产品域", "渠道域", "管理域"]);
+  const domains = list(options.domainLabels ?? options.items ?? options.labels, ["客户域", "产品域", "渠道域", "管理域"]);
 
   f.addShape("connector:foundation", {
     geometry: "upArrow",

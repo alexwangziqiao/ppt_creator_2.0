@@ -49,23 +49,38 @@ function addTextShape(slide, {
 
 export function addTitleBar(slide, {
   title,
+  name = "primitive:title-bar",
   position = { left: 72, top: 48, width: 1136, height: 56 },
   fill = TOKENS.colors.primary,
   textColor = TOKENS.colors.white,
-  logoSlot = false,
 } = {}) {
-  const componentId = "frame-titlebar-blue-001";
-  const shapes = [];
-  shapes.push(addTextShape(slide, {
+  return addTextShape(slide, {
     geometry: "rect",
-    name: `component:${componentId}:bar`,
+    name,
     position,
     fill,
     text: title ?? "页面标题",
     fontSize: TOKENS.fontSizes.title,
     textColor,
     bold: true,
-  }));
+  });
+}
+
+export function renderTitleBar(slide, {
+  title,
+  position = { left: 72, top: 48, width: 1136, height: 56 },
+  fill = TOKENS.colors.primary,
+  textColor = TOKENS.colors.white,
+  logoSlot = false,
+} = {}) {
+  const componentId = "frame-titlebar-blue-001";
+  const shapes = [addTitleBar(slide, {
+    title,
+    name: `component:${componentId}:bar`,
+    position,
+    fill,
+    textColor,
+  })];
   shapes.push(slide.shapes.add({
     geometry: "rect",
     name: `component:${componentId}:accent`,
@@ -92,16 +107,15 @@ export function addTitleBar(slide, {
 
 export function addPill(slide, {
   text,
+  label,
+  name = "primitive:pill",
   position = { left: 72, top: 128, width: 176, height: 40 },
   fill = TOKENS.colors.lightBlue,
   textColor = TOKENS.colors.primary,
-  accent = TOKENS.colors.primary,
 } = {}) {
-  const componentId = "info-label-pill-001";
-  const shapes = [];
-  shapes.push(addTextShape(slide, {
+  return addTextShape(slide, {
     geometry: "roundRect",
-    name: `component:${componentId}:pill`,
+    name,
     position,
     fill,
     line: {
@@ -109,12 +123,30 @@ export function addPill(slide, {
       fill: TOKENS.colors.primary,
       width: TOKENS.lineWidths.hairline,
     },
-    text: text ?? "标签",
+    text: label ?? text ?? "标签",
     fontSize: TOKENS.fontSizes.body,
     textColor,
     bold: true,
     alignment: "center",
-  }));
+  });
+}
+
+export function renderLabelPill(slide, {
+  label,
+  text,
+  position = { left: 72, top: 128, width: 176, height: 40 },
+  fill = TOKENS.colors.lightBlue,
+  textColor = TOKENS.colors.primary,
+  accent = TOKENS.colors.primary,
+} = {}) {
+  const componentId = "info-label-pill-001";
+  const shapes = [addPill(slide, {
+    label: label ?? text,
+    name: `component:${componentId}:pill`,
+    position,
+    fill,
+    textColor,
+  })];
   shapes.push(slide.shapes.add({
     geometry: "ellipse",
     name: `component:${componentId}:dot`,
@@ -125,7 +157,7 @@ export function addPill(slide, {
   return rendererResult(componentId, shapes);
 }
 
-export function addSectionDivider(slide, {
+export function renderSectionDivider(slide, {
   sectionNumber = "01",
   title = "战略重点",
   subtitle = "围绕共同目标展开关键能力建设",
@@ -187,7 +219,7 @@ export function addSectionDivider(slide, {
   return rendererResult(componentId, shapes);
 }
 
-export function addConclusionStrip(slide, {
+export function renderConclusionStrip(slide, {
   label = "关键结论",
   text = "统一目标与协同机制，让能力建设持续转化为业务价值",
   position = { left: 72, top: 552, width: 1136, height: 96 },
@@ -225,8 +257,9 @@ export function addConclusionStrip(slide, {
   return rendererResult(componentId, shapes);
 }
 
-export function addNumberHighlight(slide, {
-  value = "98%",
+export function renderNumberHighlight(slide, {
+  value = "98",
+  unit = "%",
   label = "目标达成率",
   note = "示例数据，可直接替换",
   position = { left: 420, top: 180, width: 440, height: 300 },
@@ -252,12 +285,21 @@ export function addNumberHighlight(slide, {
   }));
   shapes.push(addTextShape(slide, {
     name: `component:${componentId}:value`,
-    position: { left: position.left + 42, top: position.top + 42, width: position.width - 80, height: 100 },
+    position: { left: position.left + 42, top: position.top + 42, width: position.width - 150, height: 100 },
     text: value,
     fontSize: 64,
     textColor: accent,
     bold: true,
     alignment: "center",
+  }));
+  shapes.push(addTextShape(slide, {
+    name: `component:${componentId}:unit`,
+    position: { left: position.left + position.width - 128, top: position.top + 66, width: 84, height: 58 },
+    text: unit,
+    fontSize: 30,
+    textColor: accent,
+    bold: true,
+    alignment: "left",
   }));
   shapes.push(addTextShape(slide, {
     name: `component:${componentId}:label`,

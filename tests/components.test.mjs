@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { createRequire } from "node:module";
 import path from "node:path";
 import test from "node:test";
 import { pathToFileURL } from "node:url";
@@ -29,11 +28,11 @@ const TEMPLATE_RECORDS = [
 ];
 
 const COMPONENT_RECORDS = [
-  ["frame-titlebar-blue-001", "蓝色标题栏", "frame", "components/shared/primitives.mjs", "addTitleBar", 3, "部门整体工作框架"],
-  ["frame-section-divider-001", "章节分隔页", "frame", "components/shared/primitives.mjs", "addSectionDivider", 3, "部门整体工作框架"],
-  ["frame-conclusion-strip-001", "结论强调条", "frame", "components/shared/primitives.mjs", "addConclusionStrip", 47, "营销大脑——全域运营，精准触达时机"],
-  ["info-number-highlight-001", "数字强调卡", "information", "components/shared/primitives.mjs", "addNumberHighlight", 15, "魔数师访问量与用户数据"],
-  ["info-label-pill-001", "信息标签胶囊", "information", "components/shared/primitives.mjs", "addPill", 3, "部门整体工作框架"],
+  ["frame-titlebar-blue-001", "蓝色标题栏", "frame", "components/shared/primitives.mjs", "renderTitleBar", 3, "部门整体工作框架"],
+  ["frame-section-divider-001", "章节分隔页", "frame", "components/shared/primitives.mjs", "renderSectionDivider", 3, "部门整体工作框架"],
+  ["frame-conclusion-strip-001", "结论强调条", "frame", "components/shared/primitives.mjs", "renderConclusionStrip", 47, "营销大脑——全域运营，精准触达时机"],
+  ["info-number-highlight-001", "数字强调卡", "information", "components/shared/primitives.mjs", "renderNumberHighlight", 15, "魔数师访问量与用户数据"],
+  ["info-label-pill-001", "信息标签胶囊", "information", "components/shared/primitives.mjs", "renderLabelPill", 3, "部门整体工作框架"],
   ["relation-multilayer-foundation-001", "多层能力底座", "architecture", "components/architecture/multilayer.mjs", "renderMultilayerFoundation", 3, "部门整体工作框架"],
   ["relation-capability-flywheel-001", "能力建设飞轮", "architecture", "components/architecture/multilayer.mjs", "renderCapabilityFlywheel", 3, "部门整体工作框架"],
   ["relation-three-layer-architecture-001", "三层能力架构", "architecture", "components/architecture/multilayer.mjs", "renderThreeLayerArchitecture", 3, "部门整体工作框架"],
@@ -298,6 +297,21 @@ test("every shared primitive explicitly assigns the approved typeface", () => {
   );
 });
 
+test("shared title and pill helpers preserve their Task 5 shape facade contract", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const slide = presentation.slides.add();
+  const title = addTitleBar(slide, { title: "兼容标题", name: "legacy:title" });
+  const pill = addPill(slide, { text: "兼容标签", name: "legacy:pill" });
+
+  assert.equal(title.name, "legacy:title");
+  assert.equal(pill.name, "legacy:pill");
+  assert.ok(title.text, "title helper must return the primary shape text facade");
+  assert.ok(pill.text, "pill helper must return the primary shape text facade");
+  assert.ok(title.position ?? title.frame, "title helper must expose shape geometry");
+  assert.ok(pill.position ?? pill.frame, "pill helper must expose shape geometry");
+});
+
 const ARCHITECTURE_AND_BASE_IDS = new Set([
   "frame-titlebar-blue-001",
   "frame-section-divider-001",
@@ -313,12 +327,86 @@ const ARCHITECTURE_AND_BASE_IDS = new Set([
   "relation-four-domain-foundation-001",
 ]);
 
+const MANIFEST_FIELD_OPTION_KEYS = Object.freeze({
+  title: "title",
+  "fill-color": "fill",
+  logo: "logoSlot",
+  "section-number": "sectionNumber",
+  "section-title": "title",
+  "conclusion-text": "text",
+  value: "value",
+  unit: "unit",
+  label: "label",
+  "accent-color": "accent",
+  "layer-labels": "layerLabels",
+  "foundation-label": "foundationLabel",
+  colors: "colors",
+  "node-labels": "nodeLabels",
+  "center-label": "centerLabel",
+  "item-labels": "itemLabels",
+  "left-nodes": "leftNodes",
+  "right-nodes": "rightNodes",
+  "center-labels": "centerLabels",
+  "stage-labels": "stageLabels",
+  descriptions: "descriptions",
+  "domain-labels": "domainLabels",
+  "capability-items": "capabilityItems",
+});
+
+const RENDERER_OPTION_CASES = {
+  "frame-titlebar-blue-001": {
+    options: { title: "合同标题甲", fill: "A10000", logoSlot: true },
+    expected: { title: { text: "合同标题甲" }, "fill-color": { fill: "#A10000" }, logo: { name: ":logo-slot" } },
+  },
+  "frame-section-divider-001": {
+    options: { sectionNumber: "S-02", title: "合同章节乙", fill: "A20000", logoSlot: true },
+    expected: { "section-number": { text: "S-02" }, "section-title": { text: "合同章节乙" }, "fill-color": { fill: "#A20000" }, logo: { name: ":logo-slot" } },
+  },
+  "frame-conclusion-strip-001": {
+    options: { text: "合同结论丙", fill: "A30000" },
+    expected: { "conclusion-text": { text: "合同结论丙" }, "fill-color": { fill: "#A30000" } },
+  },
+  "info-number-highlight-001": {
+    options: { value: "314", unit: "亿元", label: "合同指标丁", accent: "A40000" },
+    expected: { value: { text: "314" }, unit: { text: "亿元" }, label: { text: "合同指标丁" }, "accent-color": { fill: "#A40000" } },
+  },
+  "info-label-pill-001": {
+    options: { label: "合同标签戊", fill: "A50000" },
+    expected: { label: { text: "合同标签戊" }, "fill-color": { fill: "#A50000" } },
+  },
+  "relation-multilayer-foundation-001": {
+    options: { layerLabels: ["合同层一", "合同层二", "合同层三"], foundationLabel: "合同底座己", colors: { primary: "A60000" }, logoSlot: true },
+    expected: { "layer-labels": { text: ["合同层一", "合同层二", "合同层三"] }, "foundation-label": { text: "合同底座己" }, colors: { fill: "#A60000" }, logo: { name: ":logo-slot" } },
+  },
+  "relation-capability-flywheel-001": {
+    options: { nodeLabels: ["合同节点一", "合同节点二", "合同节点三", "合同节点四"], centerLabel: "合同中心庚", colors: { primary: "A70000" } },
+    expected: { "node-labels": { text: ["合同节点一", "合同节点二", "合同节点三", "合同节点四"] }, "center-label": { text: "合同中心庚" }, colors: { fill: "#A70000" } },
+  },
+  "relation-three-layer-architecture-001": {
+    options: { layerLabels: ["合同应用层", "合同服务层", "合同基础层"], itemLabels: ["甲一", "甲二", "甲三", "乙一", "乙二", "乙三", "丙一", "丙二", "丙三"], colors: { primary: "A80000" } },
+    expected: { "layer-labels": { text: ["合同应用层", "合同服务层", "合同基础层"] }, "item-labels": { text: ["甲一", "乙二", "丙三"] }, colors: { fill: "#A80000" } },
+  },
+  "relation-dual-flywheel-001": {
+    options: { leftNodes: ["左一", "左二", "左三", "左四"], rightNodes: ["右一", "右二", "右三", "右四"], centerLabels: ["左中心辛", "右中心辛"], colors: { primary: "A90000" } },
+    expected: { "left-nodes": { text: ["左一", "左四"] }, "right-nodes": { text: ["右一", "右四"] }, "center-labels": { text: ["左中心辛", "右中心辛"] }, colors: { fill: "#A90000" } },
+  },
+  "relation-value-chain-001": {
+    options: { stageLabels: ["阶段一", "阶段二", "阶段三", "阶段四", "阶段五"], descriptions: ["描述一", "描述二", "描述三", "描述四", "描述五"], colors: { primary: "AA0000" } },
+    expected: { "stage-labels": { text: ["阶段一", "阶段五"] }, descriptions: { text: ["描述一", "描述五"] }, colors: { fill: "#AA0000" } },
+  },
+  "relation-business-panorama-001": {
+    options: { domainLabels: ["合同域一", "合同域二", "合同域三", "合同域四"], capabilityItems: [["域一能一", "域一能二"], ["域二能一"], ["域三能一"], ["域四能一"]], foundationLabel: "合同全景底座壬", logoSlot: true },
+    expected: { "domain-labels": { text: ["合同域一", "合同域四"] }, "capability-items": { text: ["域一能二", "域四能一"] }, "foundation-label": { text: "合同全景底座壬" }, logo: { name: ":logo-slot" } },
+  },
+  "relation-four-domain-foundation-001": {
+    options: { domainLabels: ["甲域", "乙域", "丙域", "丁域"], foundationLabel: "合同四域底座癸", colors: { primary: "AB0000" } },
+    expected: { "domain-labels": { text: ["甲域", "丁域"] }, "foundation-label": { text: "合同四域底座癸" }, colors: { fill: "#AB0000" } },
+  },
+};
+
 async function loadArtifactTool() {
-  if (process.env.ARTIFACT_TOOL_MODULE) {
-    return import(pathToFileURL(path.resolve(process.env.ARTIFACT_TOOL_MODULE)).href);
-  }
-  const runtimeRequire = createRequire(path.resolve("work/page-templates/package.json"));
-  return import(pathToFileURL(runtimeRequire.resolve("@oai/artifact-tool")).href);
+  const { loadArtifactTool: loadResolvedArtifactTool } = await import("../scripts/resolve_artifact_tool.mjs");
+  return loadResolvedArtifactTool();
 }
 
 function assertBoundsInsideSlide(layout, componentId) {
@@ -333,6 +421,21 @@ function assertBoundsInsideSlide(layout, componentId) {
     assert.ok(top + height <= TOKENS.slide.height + 0.5, `${element.name} overflows vertically`);
     if (element.text) {
       assert.equal(element.resolvedTextStyle?.typeface, TOKENS.typeface, `${element.name} must use the approved typeface`);
+      const lines = element.textLayout?.lines ?? [];
+      assert.equal(lines.length, element.textLayout?.lineCount, `${element.name} must expose every rendered line`);
+      const fontSize = element.resolvedFontSize ?? element.resolvedTextStyle?.fontSize;
+      const insets = element.resolvedTextStyle?.insets ?? {};
+      const availableWidth = width - (insets.left ?? 0) - (insets.right ?? 0);
+      const availableHeight = height - (insets.top ?? 0) - (insets.bottom ?? 0);
+      const renderedHeight = lines.length * fontSize * 1.05;
+      assert.ok(renderedHeight <= availableHeight + 1, `${element.name} rendered lines overflow vertically`);
+      for (const line of lines) {
+        const estimatedWidth = [...line.text].reduce(
+          (sum, character) => sum + fontSize * (/\p{Script=Han}/u.test(character) ? 1 : /\s/u.test(character) ? 0.33 : 0.58),
+          0,
+        );
+        assert.ok(estimatedWidth <= availableWidth * 1.08 + 1, `${element.name} rendered line overflows horizontally`);
+      }
     }
   }
 }
@@ -400,4 +503,51 @@ test("architecture renderers honor labels, color overrides, and optional logo sl
   assert.ok(labels.every((label) => text.includes(label)));
   assert.ok(layout.elements.some((element) => element.fillColor === "#663399"));
   assert.ok(result.objectNames.includes("component:relation-business-panorama-001:logo-slot"));
+});
+
+test("all twelve renderers map every hyphenated manifest field to a tested camelCase option", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => ARCHITECTURE_AND_BASE_IDS.has(record.component_id));
+  assert.equal(Object.keys(RENDERER_OPTION_CASES).length, 12);
+
+  for (const record of records) {
+    const testCase = RENDERER_OPTION_CASES[record.component_id];
+    assert.ok(testCase, `missing option contract case for ${record.component_id}`);
+    assert.deepEqual(Object.keys(testCase.expected).sort(), [...record.replaceable_fields].sort());
+    for (const field of record.replaceable_fields) {
+      const optionKey = MANIFEST_FIELD_OPTION_KEYS[field];
+      assert.ok(optionKey, `manifest field ${field} has no explicit camelCase mapping`);
+      assert.ok(Object.hasOwn(testCase.options, optionKey), `${record.component_id}.${field} must set options.${optionKey}`);
+    }
+
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    const slide = presentation.slides.add();
+    const result = module[record.target_export](slide, testCase.options);
+    assert.equal(result.componentId, record.component_id);
+    const layout = JSON.parse(await (await slide.export({ format: "layout" })).text());
+    assertBoundsInsideSlide(layout, record.component_id);
+    const visibleText = layout.elements.map((element) => element.text ?? "").join("|");
+    for (const [field, expectation] of Object.entries(testCase.expected)) {
+      for (const textValue of [expectation.text].flat().filter(Boolean)) {
+        assert.ok(visibleText.includes(textValue), `${record.component_id}.${field} ignored ${textValue}`);
+      }
+      if (expectation.fill) {
+        assert.ok(layout.elements.some((element) => element.fillColor === expectation.fill), `${record.component_id}.${field} ignored ${expectation.fill}`);
+      }
+      if (expectation.name) {
+        assert.ok(result.objectNames.some((name) => name.includes(expectation.name)), `${record.component_id}.${field} ignored ${expectation.name}`);
+      }
+    }
+  }
+});
+
+test("artifact-tool resolver loads the bundled module without ignored work directories", async () => {
+  const { resolveArtifactToolModule } = await import("../scripts/resolve_artifact_tool.mjs");
+  const moduleUrl = await resolveArtifactToolModule({ workspaceHints: [] });
+  assert.match(moduleUrl, /artifact-tool/);
+  assert.ok(!moduleUrl.includes("/work/page-templates/"));
+  const module = await import(moduleUrl);
+  assert.equal(typeof module.Presentation?.create, "function");
 });
