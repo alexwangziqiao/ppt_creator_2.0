@@ -1,4 +1,5 @@
 from pathlib import Path
+import posixpath
 import re
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
@@ -9,10 +10,14 @@ _PRESENTATION_NS = (
 )
 _DRAWING_NS = "http://schemas.openxmlformats.org/drawingml/2006/main"
 _RELATIONSHIPS_NS = "http://schemas.openxmlformats.org/package/2006/relationships"
+_OFFICE_RELATIONSHIPS_NS = (
+    "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+)
 
 _P = f"{{{_PRESENTATION_NS}}}"
 _A = f"{{{_DRAWING_NS}}}"
 _R = f"{{{_RELATIONSHIPS_NS}}}"
+_OR = f"{{{_OFFICE_RELATIONSHIPS_NS}}}"
 
 
 def classify_editability(
@@ -32,6 +37,69 @@ def _slide_number(name: str) -> int:
     if match is None:
         raise ValueError(f"invalid slide part name: {name}")
     return int(match.group(1))
+
+
+def _ordered_slide_names(package: ZipFile) -> list[str]:
+    package_names = set(package.namelist())
+    required_parts = (
+        "ppt/presentation.xml",
+        "ppt/_rels/presentation.xml.rels",
+    )
+    for required_part in required_parts:
+        if required_part not in package_names:
+            raise ValueError(f"missing presentation part: {required_part}")
+
+    presentation = ET.fromstring(package.read(required_parts[0]))
+    relationships = ET.fromstring(package.read(required_parts[1]))
+    slide_targets: dict[str, str] = {}
+    for relationship in relationships.findall(f"{_R}Relationship"):
+        if not relationship.get("Type", "").casefold().endswith("/slide"):
+            continue
+        relationship_id = relationship.get("Id")
+        if not relationship_id:
+            raise ValueError("missing presentation relationship Id")
+        if relationship_id in slide_targets:
+            raise ValueError(
+                f"duplicate slide relationship Id: {relationship_id}"
+            )
+        slide_targets[relationship_id] = relationship.get("Target", "")
+
+    slide_names: list[str] = []
+    used_relationship_ids: set[str] = set()
+    used_slide_names: set[str] = set()
+    for slide_id in presentation.findall(f".//{_P}sldId"):
+        relationship_id = slide_id.get(f"{_OR}id")
+        if not relationship_id or relationship_id not in slide_targets:
+            raise ValueError(
+                f"missing presentation relationship: {relationship_id}"
+            )
+        if relationship_id in used_relationship_ids:
+            raise ValueError(
+                f"duplicate slide relationship: {relationship_id}"
+            )
+        used_relationship_ids.add(relationship_id)
+
+        target = slide_targets[relationship_id]
+        if target.startswith("/"):
+            target = target.lstrip("/")
+        else:
+            target = posixpath.join("ppt", target)
+        slide_name = posixpath.normpath(target)
+        if not re.fullmatch(r"ppt/slides/slide\d+\.xml", slide_name):
+            raise ValueError(
+                f"slide relationship target is outside ppt/slides: {target}"
+            )
+        if slide_name in used_slide_names:
+            raise ValueError(
+                f"duplicate slide relationship target: {slide_name}"
+            )
+        if slide_name not in package_names:
+            raise ValueError(
+                f"missing slide part for presentation relationship: {slide_name}"
+            )
+        used_slide_names.add(slide_name)
+        slide_names.append(slide_name)
+    return slide_names
 
 
 def _relationships(
@@ -123,22 +191,15 @@ def _bounds(slide: ET.Element) -> list[dict[str, int | str]]:
 
 def scan_deck(pptx: Path) -> dict[str, object]:
     with ZipFile(Path(pptx)) as package:
-        slide_names = sorted(
-            (
-                name
-                for name in package.namelist()
-                if re.fullmatch(r"ppt/slides/slide\d+\.xml", name)
-            ),
-            key=_slide_number,
-        )
+        slide_names = _ordered_slide_names(package)
 
         slides: list[dict[str, object]] = []
-        for slide_name in slide_names:
-            number = _slide_number(slide_name)
+        for number, slide_name in enumerate(slide_names, start=1):
+            part_number = _slide_number(slide_name)
             slide = ET.fromstring(package.read(slide_name))
             shape_count = len(list(slide.iter(f"{_P}sp")))
             picture_count = len(list(slide.iter(f"{_P}pic")))
-            parts, relationship_targets = _relationships(package, number)
+            parts, relationship_targets = _relationships(package, part_number)
             slides.append(
                 {
                     "number": number,

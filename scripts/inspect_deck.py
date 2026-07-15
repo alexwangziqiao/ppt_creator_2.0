@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 from dataclasses import asdict
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -31,6 +32,14 @@ def _load_source_deck(pptx: Path) -> SourceDeck:
     return SourceDeck(**manifest)
 
 
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as source:
+        for chunk in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 def _write_json(path: Path, value: object) -> None:
     path.write_text(
         json.dumps(value, ensure_ascii=False, indent=2) + "\n",
@@ -50,6 +59,8 @@ def main() -> int:
     try:
         selected_numbers = _parse_selected_slides(args.selected_slides)
         source_deck = _load_source_deck(args.pptx)
+        if _sha256(args.pptx) != source_deck.sha256:
+            raise ValueError("source manifest sha256 does not match the PPTX")
         inventory = scan_deck(args.pptx)
         if inventory["slide_count"] != source_deck.slide_count:
             raise ValueError(
