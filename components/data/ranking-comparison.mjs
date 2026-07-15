@@ -71,12 +71,15 @@ export function renderGroupedBar(slide, options = {}) {
   const f = dataFactory(slide, componentId);
   const categories = stringArray(options.categories, ["区域一", "区域二", "区域三"], "categories", 3);
   const series = stringArray(options.series, ["本期", "对比期"], "series", 2);
-  const rawValues = options.values ?? (options.current !== undefined || options.comparison !== undefined
-    ? [options.current, options.comparison]
-    : undefined);
+  let rawValues;
+  if (options.values !== undefined) {
+    rawValues = options.values;
+  } else if (Object.hasOwn(options, "current") || Object.hasOwn(options, "comparison")) {
+    rawValues = [options.current, options.comparison];
+  }
   const values = numberMatrix(rawValues, [[168, 234, 292], [117, 133, 114]], "values", 2, 3);
   const units = stringArray(options.units, ["户", "户", "户"], "units", 3);
-  const basis = options.comparisonBasis ?? "对比口径：同类区域";
+  const basis = options.comparisonBasis === undefined ? "对比口径：同类区域" : options.comparisonBasis;
   if (typeof basis !== "string" || basis.trim().length === 0) throw new Error("comparisonBasis must be a non-empty string");
 
   f.addHeading(options.title ?? "分组对比揭示不同区域的经营差异", `${basis}｜单位：${uniqueUnits(units)}`);

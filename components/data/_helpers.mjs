@@ -46,7 +46,7 @@ export function numberMatrix(value, defaults, label, rows, columns) {
 }
 
 export function uniqueUnits(units) {
-  return units.join(" / ");
+  return [...new Set(units)].join(" / ");
 }
 
 export function formatValue(value, unit) {
@@ -54,6 +54,9 @@ export function formatValue(value, unit) {
 }
 
 function validateImageSlot(slot = {}) {
+  if (slot === null || typeof slot !== "object" || Array.isArray(slot)) {
+    throw new Error("imageSlot must be a placeholder metadata object");
+  }
   const concreteKeys = ["blob", "dataUrl", "uri", "path", "src"];
   if (concreteKeys.some((key) => Object.hasOwn(slot, key))) {
     throw new Error("imageSlot must remain a placeholder and cannot include a concrete image source");
@@ -68,6 +71,9 @@ function validateImageSlot(slot = {}) {
   }
   return { alt, prompt };
 }
+
+const NEUTRAL_IMAGE_SLOT_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240"><rect width="240" height="240" rx="120" fill="#EAF3FF"/><circle cx="120" cy="84" r="38" fill="#AFCBF2"/><path d="M52 202c8-44 31-66 68-66s60 22 68 66" fill="#7EADE8"/><rect x="72" y="207" width="96" height="25" rx="12" fill="#FFFFFF"/><text x="120" y="225" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#0048BF">图片槽</text></svg>`;
+const NEUTRAL_IMAGE_SLOT_DATA_URL = `data:image/svg+xml;base64,${Buffer.from(NEUTRAL_IMAGE_SLOT_SVG, "utf8").toString("base64")}`;
 
 export function dataFactory(slide, componentId) {
   const objectNames = [];
@@ -158,6 +164,8 @@ export function dataFactory(slide, componentId) {
   function addImageSlot(role, slot, config) {
     const { alt, prompt } = validateImageSlot(slot);
     return track(role, slide.images.add({
+      dataUrl: NEUTRAL_IMAGE_SLOT_DATA_URL,
+      contentType: "image/svg+xml",
       prompt,
       alt,
       fit: "cover",
@@ -197,7 +205,10 @@ export function dataFactory(slide, componentId) {
 }
 
 export function chartTextStyle(color = TOKENS.colors.mutedText, fontSize = TOKENS.fontSizes.body) {
-  return { fill: hex(color), fontSize };
+  // artifact-tool chart font sizes are pixel-like and serialize at 0.75pt/px.
+  // Keep every chart label at or above the approved 16pt presentation minimum.
+  const exportSafeFontSize = Math.max(22, Math.ceil(fontSize * 4 / 3));
+  return { fill: hex(color), fontSize: exportSafeFontSize, typeface: TOKENS.typeface };
 }
 
 export function standardChartFrame() {

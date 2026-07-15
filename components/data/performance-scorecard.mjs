@@ -22,7 +22,7 @@ export function renderKpiRow(slide, options = {}) {
   const metrics = stringArray(options.metrics, KPI_METRICS, "metrics", 4);
   const values = numberArray(options.values, KPI_VALUES, "values", 4);
   const units = stringArray(options.units, KPI_UNITS, "units", 4);
-  const basis = options.comparisonBasis ?? "对比口径：上年同期";
+  const basis = options.comparisonBasis === undefined ? "对比口径：上年同期" : options.comparisonBasis;
   if (typeof basis !== "string" || basis.trim().length === 0) {
     throw new Error("comparisonBasis must be a non-empty string");
   }
@@ -140,8 +140,8 @@ export function renderPersonScoreCard(slide, options = {}) {
   const colors = palette(options.colors);
   const f = dataFactory(slide, componentId);
   const metrics = personMetrics(options.metrics);
-  const name = options.name ?? "示例员工";
-  const role = options.role ?? "客户经营岗位";
+  const name = options.name === undefined ? "示例员工" : options.name;
+  const role = options.role === undefined ? "客户经营岗位" : options.role;
   if (typeof name !== "string" || name.trim().length === 0) throw new Error("name must be a non-empty string");
   if (typeof role !== "string" || role.trim().length === 0) throw new Error("role must be a non-empty string");
 

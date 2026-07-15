@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { execFile as execFileCallback } from "node:child_process";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
+import { promisify } from "node:util";
 import test from "node:test";
 import { pathToFileURL } from "node:url";
 
@@ -13,6 +16,8 @@ import {
 } from "../components/shared/primitives.mjs";
 import { TOKENS } from "../components/shared/tokens.mjs";
 import { loadYamlFile, parseYamlText } from "./helpers/yaml.mjs";
+
+const execFile = promisify(execFileCallback);
 
 const TEMPLATE_RECORDS = [
   ["layout-multilayer-architecture-001", "多层能力架构", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 3, "部门整体工作框架"],
@@ -538,115 +543,169 @@ const PROCESS_RENDERER_OPTION_CASES = {
 const DATA_RENDERER_OPTION_CASES = {
   "data-kpi-row-001": {
     options: {
-      metrics: ["新增客户", "活跃客户", "触达次数", "转化客户"],
-      values: [1201, 2302, 3403, 4504],
-      units: ["户", "户", "次", "户"],
-      comparisonBasis: "合同口径：上年同期",
+      metrics: ["合同指标甲-9X", "合同指标乙-9X", "合同指标丙-9X", "合同指标丁-9X"],
+      values: [91201, 92302, 93403, 94504],
+      units: ["合同单位甲-9X", "合同单位乙-9X", "合同单位丙-9X", "合同单位丁-9X"],
+      comparisonBasis: "合同口径-9X：独立样本",
     },
-    markers: ["新增客户", "4504", "合同口径：上年同期"],
+    fieldMarkers: {
+      metrics: "合同指标甲-9X",
+      values: "91201",
+      units: "合同单位甲-9X",
+      "comparison-basis": "合同口径-9X：独立样本",
+    },
   },
   "data-year-over-year-001": {
     options: {
-      categories: ["客户规模", "访问次数", "业务转化"],
-      currentValues: [5101, 6202, 7303],
-      comparisonValues: [4101, 5202, 6303],
-      units: ["户", "次", "户"],
+      categories: ["合同类目甲-9X", "合同类目乙-9X", "合同类目丙-9X"],
+      currentValues: [95101, 96202, 97303],
+      comparisonValues: [94101, 95202, 96303],
+      units: ["合同量纲甲-9X", "合同量纲乙-9X", "合同量纲丙-9X"],
     },
-    markers: ["客户规模", "5101", "4101", "单位：户 / 次 / 户"],
+    fieldMarkers: {
+      categories: "合同类目甲-9X",
+      "current-values": "95101",
+      "comparison-values": "94101",
+      units: "合同量纲甲-9X",
+    },
   },
   "data-ranking-table-001": {
     options: {
-      rankLabels: ["甲", "乙", "丙", "丁", "戊"],
-      names: ["区域一", "区域二", "区域三", "区域四", "区域五"],
-      values: [8101, 8202, 8303, 8404, 8505],
-      units: ["户", "户", "户", "户", "户"],
+      rankLabels: ["合同名次甲-9X", "合同名次乙-9X", "合同名次丙-9X", "合同名次丁-9X", "合同名次戊-9X"],
+      names: ["合同团队甲-9X", "合同团队乙-9X", "合同团队丙-9X", "合同团队丁-9X", "合同团队戊-9X"],
+      values: [98101, 98202, 98303, 98404, 98505],
+      units: ["合同积分甲-9X", "合同积分乙-9X", "合同积分丙-9X", "合同积分丁-9X", "合同积分戊-9X"],
     },
-    markers: ["甲", "区域五", "8505 户"],
+    fieldMarkers: {
+      "rank-labels": "合同名次甲-9X",
+      names: "合同团队甲-9X",
+      values: "98101",
+      units: "合同积分甲-9X",
+    },
   },
   "data-person-score-card-001": {
     options: {
-      imageSlot: { alt: "合同人物图片占位符", prompt: "替换为通用人物图片" },
-      name: "示例员工",
-      role: "客户经营岗位",
+      imageSlot: { alt: "合同图片槽-9X", prompt: "合同中性图片槽-9X" },
+      name: "合同员工-9X",
+      role: "合同岗位-9X",
       metrics: [
-        { label: "服务客户", value: 9101, unit: "户" },
-        { label: "触达次数", value: 9202, unit: "次" },
-        { label: "转化客户", value: 9303, unit: "户" },
+        { label: "合同服务量-9X", value: 99101, unit: "合同人次-9X" },
+        { label: "合同触达量-9X", value: 99202, unit: "合同频次-9X" },
+        { label: "合同转化量-9X", value: 99303, unit: "合同客户-9X" },
       ],
     },
-    markers: ["合同人物图片占位符", "示例员工", "客户经营岗位", "9303"],
+    fieldMarkers: {
+      "image-slot": "合同图片槽-9X",
+      name: "合同员工-9X",
+      role: "合同岗位-9X",
+      metrics: "合同服务量-9X",
+    },
   },
   "data-dual-stacked-bar-001": {
     options: {
-      categories: ["第一阶段", "第二阶段", "第三阶段"],
-      series: ["基础目标", "进阶目标"],
-      values: [[1011, 1022, 1033], [2011, 2022, 2033]],
-      units: ["人", "人", "人"],
+      categories: ["合同阶段甲-9X", "合同阶段乙-9X", "合同阶段丙-9X"],
+      series: ["合同序列甲-9X", "合同序列乙-9X"],
+      values: [[101011, 101022, 101033], [102011, 102022, 102033]],
+      units: ["合同人数甲-9X", "合同人数乙-9X", "合同人数丙-9X"],
     },
-    markers: ["第一阶段", "基础目标", "2033", "单位：人"],
+    fieldMarkers: { categories: "合同阶段甲-9X", series: "合同序列甲-9X", values: "101011", units: "合同人数甲-9X" },
   },
   "data-three-year-target-001": {
     options: {
-      years: ["甲年", "乙年", "丙年"],
-      targetValues: [3011, 3022, 3033],
-      units: ["人", "人", "人"],
-      annotations: ["完成基础覆盖", "扩大骨干规模", "形成持续梯队"],
+      years: ["合同年度甲-9X", "合同年度乙-9X", "合同年度丙-9X"],
+      targetValues: [103011, 103022, 103033],
+      units: ["合同目标量甲-9X", "合同目标量乙-9X", "合同目标量丙-9X"],
+      annotations: ["合同注释甲-9X", "合同注释乙-9X", "合同注释丙-9X"],
     },
-    markers: ["甲年", "3033", "形成持续梯队", "单位：人"],
+    fieldMarkers: { years: "合同年度甲-9X", "target-values": "103011", units: "合同目标量甲-9X", annotations: "合同注释甲-9X" },
   },
   "data-ranking-chart-split-001": {
     options: {
       rankData: [
-        { name: "团队一", value: 4011 },
-        { name: "团队二", value: 4022 },
-        { name: "团队三", value: 4033 },
-        { name: "团队四", value: 4044 },
-        { name: "团队五", value: 4055 },
+        { name: "合同排行甲-9X", value: 104011 },
+        { name: "合同排行乙-9X", value: 104022 },
+        { name: "合同排行丙-9X", value: 104033 },
+        { name: "合同排行丁-9X", value: 104044 },
+        { name: "合同排行戊-9X", value: 104055 },
       ],
-      chartData: [5011, 5022, 5033, 5044, 5055],
-      categories: ["区域一", "区域二", "区域三", "区域四", "区域五"],
-      units: ["户", "户", "户", "户", "户"],
+      chartData: [105011, 105022, 105033, 105044, 105055],
+      categories: ["合同区域甲-9X", "合同区域乙-9X", "合同区域丙-9X", "合同区域丁-9X", "合同区域戊-9X"],
+      units: ["合同排行量甲-9X", "合同排行量乙-9X", "合同排行量丙-9X", "合同排行量丁-9X", "合同排行量戊-9X"],
     },
-    markers: ["团队一", "4055 户", "区域五", "5055"],
+    fieldMarkers: { "rank-data": "合同排行甲-9X", "chart-data": "105011", categories: "合同区域甲-9X", units: "合同排行量甲-9X" },
   },
   "data-grouped-bar-001": {
     options: {
-      categories: ["区域一", "区域二", "区域三"],
-      series: ["本期", "对比期"],
-      values: [[168, 234, 292], [117, 133, 114]],
-      units: ["户", "户", "户"],
+      categories: ["合同分组甲-9X", "合同分组乙-9X", "合同分组丙-9X"],
+      series: ["合同本期-9X", "合同对比-9X"],
+      values: [[106011, 106022, 106033], [107011, 107022, 107033]],
+      units: ["合同分组量甲-9X", "合同分组量乙-9X", "合同分组量丙-9X"],
     },
-    markers: ["区域一", "本期", "292", "对比期", "114", "单位：户"],
+    fieldMarkers: { categories: "合同分组甲-9X", series: "合同本期-9X", values: "106011", units: "合同分组量甲-9X" },
   },
   "data-detail-table-001": {
     options: {
-      columns: ["区域", "使用次数", "新增客户", "转化率"],
-      rows: ["区域一", "区域二", "区域三", "区域四", "区域五"],
+      columns: ["合同列甲-9X", "合同列乙-9X", "合同列丙-9X", "合同列丁-9X"],
+      rows: ["合同明细甲-9X", "合同明细乙-9X", "合同明细丙-9X", "合同明细丁-9X", "合同明细戊-9X"],
       values: [
-        [6101, 7101, 11],
-        [6202, 7202, 12],
-        [6303, 7303, 13],
-        [6404, 7404, 14],
-        [6505, 7505, 15],
+        [108011, 108012, 108013],
+        [108021, 108022, 108023],
+        [108031, 108032, 108033],
+        [108041, 108042, 108043],
+        [108051, 108052, 108053],
       ],
-      units: ["次", "户", "%"],
+      units: ["合同明细量甲-9X", "合同明细量乙-9X", "合同明细量丙-9X"],
     },
-    markers: ["使用次数", "区域五", "6505 次", "15 %"],
+    fieldMarkers: { columns: "合同列甲-9X", rows: "合同明细甲-9X", values: "108011", units: "合同明细量甲-9X" },
   },
   "data-dual-trend-001": {
     options: {
-      categories: ["一月", "二月", "三月", "四月", "五月", "六月"],
-      series: ["产品使用", "业务结果"],
-      values: [[1101, 1102, 1103, 1104, 1105, 1106], [2101, 2102, 2103, 2104, 2105, 2106]],
-      units: ["次", "次", "次", "次", "次", "次"],
+      categories: ["合同周期甲-9X", "合同周期乙-9X", "合同周期丙-9X", "合同周期丁-9X", "合同周期戊-9X", "合同周期己-9X"],
+      series: ["合同趋势甲-9X", "合同趋势乙-9X"],
+      values: [[109011, 109012, 109013, 109014, 109015, 109016], [110011, 110012, 110013, 110014, 110015, 110016]],
+      units: ["趋甲9X", "趋乙9X", "趋丙9X", "趋丁9X", "趋戊9X", "趋己9X"],
     },
-    markers: ["一月", "六月", "产品使用", "1106", "业务结果", "2106", "单位：次"],
+    fieldMarkers: { categories: "合同周期甲-9X", series: "合同趋势甲-9X", values: "109011", units: "趋甲9X" },
   },
 };
 
 async function loadArtifactTool() {
   const { loadArtifactTool: loadResolvedArtifactTool } = await import("../scripts/resolve_artifact_tool.mjs");
   return loadResolvedArtifactTool();
+}
+
+async function zipEntries(pptxPath) {
+  const { stdout } = await execFile("unzip", ["-Z1", pptxPath], { maxBuffer: 10 * 1024 * 1024 });
+  return stdout.trim().split(/\r?\n/u).filter(Boolean);
+}
+
+async function readZipEntry(pptxPath, entry) {
+  const { stdout } = await execFile("unzip", ["-p", pptxPath, entry], {
+    encoding: "buffer",
+    maxBuffer: 50 * 1024 * 1024,
+  });
+  return Buffer.from(stdout);
+}
+
+async function exportPresentationPptx(presentation, outputPath) {
+  const { PresentationFile } = await loadArtifactTool();
+  const pptx = await PresentationFile.exportPptx(presentation);
+  await pptx.save(outputPath);
+  return outputPath;
+}
+
+async function finalizeDataComponentPptx(input, output) {
+  await execFile("python3", [
+    "scripts/finalize_data_component_pptx.py",
+    "--input", input,
+    "--output", output,
+    "--require-slot",
+  ], {
+    cwd: path.resolve("."),
+    env: { ...process.env, PYTHONPATH: path.resolve("src") },
+    maxBuffer: 10 * 1024 * 1024,
+  });
+  return output;
 }
 
 function assertBoundsInsideSlide(layout, componentId) {
@@ -1083,8 +1142,9 @@ test("ten data manifest renderers create editable native previews at full slide 
     const serialized = JSON.stringify({ proto: presentation.toProto(), layout });
     assert.doesNotMatch(serialized, /南京银行|徐小锋|数据消费驱动业务增长/u);
     assert.ok(
-      layout.elements.filter((element) => element.kind === "image").every((element) => element.isPlaceholder === true),
-      `${record.component_id} must not embed a screenshot or portrait`,
+      layout.elements.filter((element) => element.kind === "image")
+        .every((element) => element.name.endsWith(":image-slot") && element.isPlaceholder !== true),
+      `${record.component_id} may only embed the fixed neutral image-slot asset`,
     );
   }
 });
@@ -1112,13 +1172,61 @@ test("data manifest fields have real hyphen-to-camelCase renderer contracts", as
       proto: presentation.toProto(),
       layout: JSON.parse(await (await slide.export({ format: "layout" })).text()),
     });
-    for (const marker of testCase.markers) {
-      assert.ok(serialized.includes(String(marker)), `${record.component_id} ignored ${marker}`);
+    assert.deepEqual(
+      Object.keys(testCase.fieldMarkers).sort(),
+      [...record.replaceable_fields].sort(),
+      `${record.component_id} needs one non-default marker per manifest field`,
+    );
+    for (const [field, marker] of Object.entries(testCase.fieldMarkers)) {
+      assert.ok(serialized.includes(String(marker)), `${record.component_id}.${field} ignored ${marker}`);
     }
   }
 });
 
-test("grouped bar accepts the approved two-series alias and preserves the comparison basis", async () => {
+test("data unique field markers survive native layout chart table and PPTX export", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => DATA_AND_OPERATING_IDS.has(record.component_id));
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const layouts = [];
+
+  for (const record of records) {
+    const testCase = DATA_RENDERER_OPTION_CASES[record.component_id];
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    const slide = presentation.slides.add();
+    module[record.target_export](slide, testCase.options);
+    layouts.push(JSON.parse(await (await slide.export({ format: "layout" })).text()));
+  }
+  const memoryEvidence = JSON.stringify({ proto: presentation.toProto(), layouts });
+
+  const temp = await mkdtemp(path.join(os.tmpdir(), "ppt-data-contract-"));
+  try {
+    const raw = path.join(temp, "raw.pptx");
+    const final = path.join(temp, "final.pptx");
+    await exportPresentationPptx(presentation, raw);
+    await finalizeDataComponentPptx(raw, final);
+    const xmlEntries = (await zipEntries(final)).filter(
+      (entry) => entry.endsWith(".xml") && !entry.startsWith("["),
+    );
+    const pptxEvidence = (await Promise.all(xmlEntries.map(async (entry) =>
+      (await readZipEntry(final, entry)).toString("utf8"),
+    ))).join("\n");
+
+    for (const record of records) {
+      const testCase = DATA_RENDERER_OPTION_CASES[record.component_id];
+      for (const [field, marker] of Object.entries(testCase.fieldMarkers)) {
+        assert.ok(memoryEvidence.includes(String(marker)), `${record.component_id}.${field} missing from native memory/layout evidence`);
+        if (field !== "image-slot") {
+          assert.ok(pptxEvidence.includes(String(marker)), `${record.component_id}.${field} missing from finalized PPTX XML`);
+        }
+      }
+    }
+  } finally {
+    await rm(temp, { recursive: true, force: true });
+  }
+});
+
+test("data grouped bar accepts the approved two-series alias and preserves the comparison basis", async () => {
   const { Presentation } = await loadArtifactTool();
   const { renderGroupedBar } = await import("../components/data/ranking-comparison.mjs");
   const presentation = Presentation.create({ slideSize: TOKENS.slide });
@@ -1292,7 +1400,7 @@ test("data renderers reject empty, short, long, mismatched, and non-numeric arra
   }), /finite number/i);
 });
 
-test("person score card uses an alt-text prompt slot and never embeds a portrait", async () => {
+test("data person score card uses an alt-text neutral slot and never embeds a portrait", async () => {
   const { Presentation } = await loadArtifactTool();
   const { renderPersonScoreCard } = await import("../components/data/performance-scorecard.mjs");
   const presentation = Presentation.create({ slideSize: TOKENS.slide });
@@ -1302,12 +1410,246 @@ test("person score card uses an alt-text prompt slot and never embeds a portrait
   const imageSlots = layout.elements.filter((element) => element.kind === "image");
   assert.equal(imageSlots.length, 1);
   assert.equal(imageSlots[0].name, "component:data-person-score-card-001:image-slot");
-  assert.equal(imageSlots[0].alt, "合同人物图片占位符");
-  assert.equal(imageSlots[0].isPlaceholder, true);
-  assert.equal(imageSlots[0].asset?.prompt, "替换为通用人物图片");
+  assert.equal(imageSlots[0].alt, "合同图片槽-9X");
+  assert.notEqual(imageSlots[0].isPlaceholder, true);
   assert.equal(imageSlots[0].asset?.dataUrl, undefined);
   assert.equal(imageSlots[0].asset?.blob, undefined);
   assert.equal(imageSlots[0].asset?.uri, undefined);
+});
+
+test("data neutral image slot and accessibility metadata persist in the finalized PPTX package", async () => {
+  const { FileBlob, Presentation, PresentationFile } = await loadArtifactTool();
+  const { renderPersonScoreCard } = await import("../components/data/performance-scorecard.mjs");
+  const temp = await mkdtemp(path.join(os.tmpdir(), "ppt-data-slot-"));
+  try {
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    renderPersonScoreCard(
+      presentation.slides.add(),
+      DATA_RENDERER_OPTION_CASES["data-person-score-card-001"].options,
+    );
+    const raw = path.join(temp, "raw.pptx");
+    const final = path.join(temp, "final.pptx");
+    await exportPresentationPptx(presentation, raw);
+    await finalizeDataComponentPptx(raw, final);
+
+    const entries = await zipEntries(final);
+    const media = entries.filter((entry) => entry.startsWith("ppt/media/"));
+    assert.ok(media.length >= 1, "the neutral image slot needs packaged media");
+    const slideXml = (await readZipEntry(final, "ppt/slides/slide1.xml")).toString("utf8");
+    const relsXml = (await readZipEntry(final, "ppt/slides/_rels/slide1.xml.rels")).toString("utf8");
+    assert.match(slideXml, /<p:pic>/u);
+    assert.match(
+      slideXml,
+      /<p:cNvPr\b(?=[^>]*name="component:data-person-score-card-001:image-slot")(?=[^>]*descr="[^"]*image-slot[^"]*")[^>]*>/u,
+    );
+    assert.match(relsXml, /relationships\/image/u);
+    assert.ok(media.some((entry) => relsXml.includes(`/${entry}`)));
+    const svgEntry = media.find((entry) => entry.endsWith(".svg"));
+    assert.ok(svgEntry, "the fixed neutral slot must retain its editable-safe SVG source");
+    const svg = (await readZipEntry(final, svgEntry)).toString("utf8");
+    assert.match(svg, /<svg\b/u);
+    assert.match(svg, /图片槽/u);
+    assert.doesNotMatch(svg, /(?:href|xlink:href)="https?:\/\//u);
+    const imported = await PresentationFile.importPptx(await FileBlob.load(final));
+    assert.equal(imported.slides.items.length, 1);
+  } finally {
+    await rm(temp, { recursive: true, force: true });
+  }
+});
+
+test("data chart axes legends and labels persist the approved typeface in PPTX XML", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const { renderYearOverYear } = await import("../components/data/performance-scorecard.mjs");
+  const temp = await mkdtemp(path.join(os.tmpdir(), "ppt-data-chart-font-"));
+  try {
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    renderYearOverYear(
+      presentation.slides.add(),
+      DATA_RENDERER_OPTION_CASES["data-year-over-year-001"].options,
+    );
+    const output = path.join(temp, "chart-font.pptx");
+    await exportPresentationPptx(presentation, output);
+    const chartEntry = (await zipEntries(output)).find((entry) => /\/charts\/chart\d+\.xml$/u.test(entry));
+    assert.ok(chartEntry, "native chart XML must exist");
+    const chartXml = (await readZipEntry(output, chartEntry)).toString("utf8");
+    const textRuns = chartXml.match(/<a:defRPr\b[\s\S]*?<\/a:defRPr>/gu) ?? [];
+    assert.ok(textRuns.length >= 4, "data labels, category axis, value axis, and legend need text properties");
+    for (const run of textRuns) {
+      const size = Number(/<a:defRPr\b[^>]*\bsz="(\d+)"/u.exec(run)?.[1]);
+      assert.ok(size >= 1600, `chart text must remain at least 16pt in PPTX XML, received ${size / 100}pt`);
+      assert.match(run, /<a:latin typeface="微软雅黑"\s*\/>/u);
+      assert.match(run, /<a:ea typeface="微软雅黑"\s*\/>/u);
+      assert.match(run, /<a:cs typeface="微软雅黑"\s*\/>/u);
+    }
+  } finally {
+    await rm(temp, { recursive: true, force: true });
+  }
+});
+
+test("data unit captions de-duplicate repeated units while preserving first-seen order", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const { renderYearOverYear } = await import("../components/data/performance-scorecard.mjs");
+  const { renderGroupedBar } = await import("../components/data/ranking-comparison.mjs");
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const repeated = presentation.slides.add();
+  renderYearOverYear(repeated, {
+    ...DATA_RENDERER_OPTION_CASES["data-year-over-year-001"].options,
+    units: ["合同同量-9X", "合同同量-9X", "合同同量-9X"],
+  });
+  const repeatedLayout = await (await repeated.export({ format: "layout" })).text();
+  assert.match(repeatedLayout, /单位：合同同量-9X/u);
+  assert.doesNotMatch(repeatedLayout, /合同同量-9X \/ 合同同量-9X/u);
+
+  const mixed = presentation.slides.add();
+  renderGroupedBar(mixed, {
+    ...DATA_RENDERER_OPTION_CASES["data-grouped-bar-001"].options,
+    units: ["合同量甲-9X", "合同量乙-9X", "合同量甲-9X"],
+  });
+  const mixedLayout = await (await mixed.export({ format: "layout" })).text();
+  assert.match(mixedLayout, /单位：合同量甲-9X \/ 合同量乙-9X/u);
+  assert.doesNotMatch(mixedLayout, /合同量乙-9X \/ 合同量甲-9X/u);
+});
+
+test("data validation exhaustively rejects every array and matrix boundary", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const modules = {
+    ...(await import("../components/data/performance-scorecard.mjs")),
+    ...(await import("../components/data/target-charts.mjs")),
+    ...(await import("../components/data/ranking-comparison.mjs")),
+    ...(await import("../components/data/detail-trend.mjs")),
+  };
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => DATA_AND_OPERATING_IDS.has(record.component_id));
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const arrayKinds = {
+    "data-kpi-row-001": { metrics: "string", values: "number", units: "string" },
+    "data-year-over-year-001": { categories: "string", currentValues: "number", comparisonValues: "number", units: "string" },
+    "data-ranking-table-001": { rankLabels: "string", names: "string", values: "number", units: "string" },
+    "data-person-score-card-001": { metrics: "metric" },
+    "data-dual-stacked-bar-001": { categories: "string", series: "string", values: "matrix", units: "string" },
+    "data-three-year-target-001": { years: "string", targetValues: "number", units: "string", annotations: "string" },
+    "data-ranking-chart-split-001": { rankData: "rank", chartData: "number", categories: "string", units: "string" },
+    "data-grouped-bar-001": { categories: "string", series: "string", values: "matrix", units: "string" },
+    "data-detail-table-001": { columns: "string", rows: "string", values: "matrix", units: "string" },
+    "data-dual-trend-001": { categories: "string", series: "string", values: "matrix", units: "string" },
+  };
+
+  function rejects(render, options, label) {
+    assert.throws(
+      () => render(presentation.slides.add(), options),
+      (error) => {
+        assert.ok(error instanceof Error, `${label} must throw Error`);
+        assert.match(error.message, /must|cannot|finite|exactly|non-empty|placeholder|source/i, label);
+        return true;
+      },
+      label,
+    );
+  }
+
+  for (const record of records) {
+    const render = modules[record.target_export];
+    const fixture = DATA_RENDERER_OPTION_CASES[record.component_id].options;
+    for (const [field, kind] of Object.entries(arrayKinds[record.component_id])) {
+      const valid = fixture[field];
+      for (const [caseName, invalid] of [
+        ["null", null],
+        ["non-array", { invalid: true }],
+        ["empty", []],
+        ["short", valid.slice(0, -1)],
+        ["long", [...valid, structuredClone(valid.at(-1))]],
+      ]) {
+        rejects(render, { ...fixture, [field]: invalid }, `${record.component_id}.${field}.${caseName}`);
+      }
+
+      if (kind === "string") {
+        for (const invalid of ["", null, 42]) {
+          const next = structuredClone(valid);
+          next[0] = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.invalid-string`);
+        }
+      } else if (kind === "number") {
+        for (const invalid of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY, "42"]) {
+          const next = structuredClone(valid);
+          next[0] = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.invalid-number`);
+        }
+      } else if (kind === "matrix") {
+        for (const invalid of [null, { invalid: true }, [], valid[0].slice(0, -1), [...valid[0], valid[0].at(-1)]]) {
+          const next = structuredClone(valid);
+          next[0] = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.invalid-row`);
+        }
+        for (const invalid of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY, "42"]) {
+          const next = structuredClone(valid);
+          next[0][0] = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.invalid-cell`);
+        }
+      } else if (kind === "metric") {
+        for (const invalid of [null, "metric", 42]) {
+          const next = structuredClone(valid);
+          next[0] = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.invalid-metric`);
+        }
+        for (const key of ["label", "unit"]) {
+          for (const invalid of ["", null, 42]) {
+            const next = structuredClone(valid);
+            next[0][key] = invalid;
+            rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.${key}`);
+          }
+        }
+        for (const invalid of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY, "42"]) {
+          const next = structuredClone(valid);
+          next[0].value = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.value`);
+        }
+      } else if (kind === "rank") {
+        for (const invalid of [null, "rank", 42]) {
+          const next = structuredClone(valid);
+          next[0] = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.invalid-rank`);
+        }
+        for (const invalid of ["", null, 42]) {
+          const next = structuredClone(valid);
+          next[0].name = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.name`);
+        }
+        for (const invalid of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY, "42"]) {
+          const next = structuredClone(valid);
+          next[0].value = invalid;
+          rejects(render, { ...fixture, [field]: next }, `${record.component_id}.${field}.value`);
+        }
+      }
+    }
+  }
+
+  const person = modules.renderPersonScoreCard;
+  const personFixture = DATA_RENDERER_OPTION_CASES["data-person-score-card-001"].options;
+  for (const sourceKey of ["blob", "dataUrl", "uri", "path", "src"]) {
+    rejects(person, {
+      ...personFixture,
+      imageSlot: { ...personFixture.imageSlot, [sourceKey]: "forbidden" },
+    }, `data-person-score-card-001.imageSlot.${sourceKey}`);
+  }
+  rejects(person, { ...personFixture, imageSlot: null }, "data-person-score-card-001.imageSlot.null");
+  rejects(person, { ...personFixture, name: null }, "data-person-score-card-001.name.null");
+  rejects(person, { ...personFixture, role: null }, "data-person-score-card-001.role.null");
+
+  const kpiFixture = DATA_RENDERER_OPTION_CASES["data-kpi-row-001"].options;
+  rejects(modules.renderKpiRow, { ...kpiFixture, comparisonBasis: null }, "data-kpi-row-001.comparisonBasis.null");
+
+  const groupedFixture = DATA_RENDERER_OPTION_CASES["data-grouped-bar-001"].options;
+  rejects(modules.renderGroupedBar, { ...groupedFixture, values: null }, "data-grouped-bar-001.values.explicit-null");
+  rejects(modules.renderGroupedBar, { ...groupedFixture, comparisonBasis: null }, "data-grouped-bar-001.comparisonBasis.null");
+  for (const alias of ["current", "comparison"]) {
+    const aliases = {
+      ...groupedFixture,
+      values: undefined,
+      current: [111, 222, 333],
+      comparison: [444, 555, 666],
+      [alias]: null,
+    };
+    rejects(modules.renderGroupedBar, aliases, `data-grouped-bar-001.${alias}.null`);
+  }
 });
 
 test("artifact-tool resolver loads the bundled module without ignored work directories", async () => {
