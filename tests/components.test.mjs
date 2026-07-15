@@ -327,6 +327,15 @@ const ARCHITECTURE_AND_BASE_IDS = new Set([
   "relation-four-domain-foundation-001",
 ]);
 
+const PROCESS_AND_EVOLUTION_IDS = new Set([
+  "evolution-four-stage-cards-001",
+  "evolution-progress-arrow-001",
+  "process-four-stage-loop-001",
+  "process-result-strip-001",
+  "process-dual-loop-001",
+  "process-loop-node-ring-001",
+]);
+
 const MANIFEST_FIELD_OPTION_KEYS = Object.freeze({
   title: "title",
   "fill-color": "fill",
@@ -351,6 +360,16 @@ const MANIFEST_FIELD_OPTION_KEYS = Object.freeze({
   descriptions: "descriptions",
   "domain-labels": "domainLabels",
   "capability-items": "capabilityItems",
+  "stage-titles": "stageTitles",
+  "stage-descriptions": "stageDescriptions",
+  "stage-icons": "stageIcons",
+  "progress-label": "progressLabel",
+  "node-details": "nodeDetails",
+  "result-labels": "resultLabels",
+  "result-values": "resultValues",
+  "upper-nodes": "upperNodes",
+  "lower-nodes": "lowerNodes",
+  "loop-labels": "loopLabels",
 });
 
 const RENDERER_OPTION_CASES = {
@@ -401,6 +420,85 @@ const RENDERER_OPTION_CASES = {
   "relation-four-domain-foundation-001": {
     options: { domainLabels: ["甲域", "乙域", "丙域", "丁域"], foundationLabel: "合同四域底座癸", colors: { primary: "AB0000" } },
     expected: { "domain-labels": { text: ["甲域", "丁域"] }, "foundation-label": { text: "合同四域底座癸" }, colors: { fill: "#AB0000" } },
+  },
+};
+
+const PROCESS_RENDERER_OPTION_CASES = {
+  "evolution-four-stage-cards-001": {
+    options: {
+      stageTitles: ["识别机会", "形成洞察", "配置策略", "持续优化"],
+      stageDescriptions: ["明确经营问题", "聚合多源信息", "匹配行动方案", "沉淀复盘经验"],
+      stageIcons: ["机", "察", "策", "优"],
+      colors: { primary: "B10000" },
+    },
+    expected: {
+      "stage-titles": { text: ["识别机会", "持续优化"] },
+      "stage-descriptions": { text: ["明确经营问题", "沉淀复盘经验"] },
+      "stage-icons": { text: ["机", "优"] },
+      colors: { fill: "#B10000" },
+    },
+  },
+  "evolution-progress-arrow-001": {
+    options: {
+      stageLabels: ["起步", "成长", "成熟", "跃迁"],
+      progressLabel: "能力逐级演进",
+      colors: { primary: "B20000" },
+    },
+    expected: {
+      "stage-labels": { text: ["起步", "跃迁"] },
+      "progress-label": { text: "能力逐级演进" },
+      colors: { fill: "#B20000" },
+    },
+  },
+  "process-four-stage-loop-001": {
+    options: {
+      stageLabels: ["感知", "分析", "决策", "执行"],
+      nodeDetails: ["捕捉信号", "形成判断", "选择动作", "精准触达"],
+      colors: { primary: "B30000" },
+    },
+    expected: {
+      "stage-labels": { text: ["感知", "执行"] },
+      "node-details": { text: ["捕捉信号", "精准触达"] },
+      colors: { fill: "#B30000" },
+    },
+  },
+  "process-result-strip-001": {
+    options: {
+      resultLabels: ["覆盖", "响应", "转化"],
+      resultValues: ["85%", "72%", "36%"],
+      colors: { primary: "B40000" },
+    },
+    expected: {
+      "result-labels": { text: ["覆盖", "转化"] },
+      "result-values": { text: ["85%", "36%"] },
+      colors: { fill: "#B40000" },
+    },
+  },
+  "process-dual-loop-001": {
+    options: {
+      upperNodes: ["感知", "分析", "决策", "执行"],
+      lowerNodes: ["反馈", "学习", "优化", "复盘"],
+      loopLabels: ["经营闭环", "能力闭环"],
+      colors: { primary: "B50000" },
+    },
+    expected: {
+      "upper-nodes": { text: ["感知", "执行"] },
+      "lower-nodes": { text: ["反馈", "复盘"] },
+      "loop-labels": { text: ["经营闭环", "能力闭环"] },
+      colors: { fill: "#B50000" },
+    },
+  },
+  "process-loop-node-ring-001": {
+    options: {
+      nodeLabels: ["规划", "执行", "评估", "改进"],
+      centerLabel: "持续运营",
+      colors: { primary: "B60000" },
+    },
+    expected: {
+      "node-labels": { text: ["规划", "改进"] },
+      "center-label": { text: "持续运营" },
+      colors: { fill: "#B60000" },
+    },
   },
 };
 
@@ -538,6 +636,137 @@ test("all twelve renderers map every hyphenated manifest field to a tested camel
       }
       if (expectation.name) {
         assert.ok(result.objectNames.some((name) => name.includes(expectation.name)), `${record.component_id}.${field} ignored ${expectation.name}`);
+      }
+    }
+  }
+});
+
+test("process renderers reject invalid stage counts and unsafe one-line headings", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const { renderFourStageCards } = await import("../components/evolution/four-stage.mjs");
+  const { renderDualLoop } = await import("../components/evolution/dual-loop.mjs");
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+
+  assert.throws(
+    () => renderFourStageCards(presentation.slides.add(), { stages: ["一", "二"] }),
+    /exactly 4/,
+  );
+  assert.throws(
+    () => renderFourStageCards(presentation.slides.add(), {
+      stageTitles: ["这是一段明显无法在阶段标题框中保持单行显示的超长标题", "二", "三", "四"],
+    }),
+    /single line/,
+  );
+  assert.throws(
+    () => renderFourStageCards(presentation.slides.add(), {
+      stageTitles: ["一", "二", "三", "四"],
+      titleFontSize: TOKENS.fontSizes.minimum - 1,
+    }),
+    /minimum font size/,
+  );
+  assert.throws(
+    () => renderDualLoop(presentation.slides.add(), {
+      upper: ["感知", "分析", "决策"],
+      lower: ["反馈", "学习", "优化", "复盘"],
+    }),
+    /upper.*exactly 4/,
+  );
+  assert.throws(
+    () => renderDualLoop(presentation.slides.add(), {
+      upper: ["感知", "分析", "决策", "执行"],
+      lower: ["反馈", "学习", "优化"],
+    }),
+    /lower.*exactly 4/,
+  );
+
+  const result = renderDualLoop(presentation.slides.add(), {
+    upper: ["感知", "分析", "决策", "执行"],
+    lower: ["反馈", "学习", "优化", "复盘"],
+  });
+  assert.equal(result.objectNames.filter((name) => name.includes(":node:")).length, 8);
+});
+
+test("six process and evolution manifest renderers create native previews with safe layout", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => PROCESS_AND_EVOLUTION_IDS.has(record.component_id));
+  assert.equal(records.length, 6);
+
+  const qaDir = path.resolve("work/qa/process-components");
+  await mkdir(qaDir, { recursive: true });
+  for (const record of records) {
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    assert.equal(typeof module[record.target_export], "function", `${record.target_module}#${record.target_export}`);
+
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    const slide = presentation.slides.add();
+    slide.background.fill = "#FFFFFF";
+    const result = module[record.target_export](slide, {});
+    assert.equal(result.componentId, record.component_id);
+    assert.ok(result.objectNames.length >= 2);
+    assert.equal(new Set(result.objectNames).size, result.objectNames.length);
+    assert.ok(result.objectNames.every((name) => name.startsWith(`component:${record.component_id}:`)));
+
+    const png = await presentation.export({ slide, format: "png", scale: 1 });
+    await writeFile(path.join(qaDir, `${record.component_id}.png`), new Uint8Array(await png.arrayBuffer()));
+    const layoutText = await (await slide.export({ format: "layout" })).text();
+    await writeFile(path.join(qaDir, `${record.component_id}.layout.json`), layoutText, "utf8");
+    const layout = JSON.parse(layoutText);
+    assertBoundsInsideSlide(layout, record.component_id);
+    assert.deepEqual(
+      layout.elements.map((element) => element.name).sort(),
+      [...result.objectNames].sort(),
+      `${record.component_id} must name and return every native object`,
+    );
+
+    const connectors = layout.elements.filter((element) => element.name.includes(":connector:"));
+    const nodes = layout.elements.filter((element) => element.name.includes(":node:"));
+    if (connectors.length && nodes.length) {
+      assert.ok(
+        Math.max(...connectors.map((element) => element.order)) < Math.min(...nodes.map((element) => element.order)),
+        `${record.component_id} connectors must be authored before nodes`,
+      );
+    }
+    const componentTitle = layout.elements.find((element) => element.name.endsWith(":title"));
+    assert.equal(componentTitle?.textLayout?.lineCount, 1, `${record.component_id} title must remain on one line`);
+    assert.ok(componentTitle?.resolvedFontSize >= TOKENS.fontSizes.minimum, `${record.component_id} title fell below the minimum font size`);
+    for (const title of layout.elements.filter((element) => element.name.includes(":stage-title:") || element.name.includes(":node-title:"))) {
+      assert.equal(title.textLayout?.lineCount, 1, `${title.name} must remain on one line`);
+      assert.ok(title.resolvedFontSize >= TOKENS.fontSizes.minimum, `${title.name} fell below the minimum font size`);
+    }
+  }
+});
+
+test("process manifest fields have real hyphen-to-camelCase renderer contracts", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => PROCESS_AND_EVOLUTION_IDS.has(record.component_id));
+  assert.equal(Object.keys(PROCESS_RENDERER_OPTION_CASES).length, 6);
+
+  for (const record of records) {
+    const testCase = PROCESS_RENDERER_OPTION_CASES[record.component_id];
+    assert.ok(testCase, `missing process option contract case for ${record.component_id}`);
+    assert.deepEqual(Object.keys(testCase.expected).sort(), [...record.replaceable_fields].sort());
+    for (const field of record.replaceable_fields) {
+      const optionKey = MANIFEST_FIELD_OPTION_KEYS[field];
+      assert.ok(optionKey, `manifest field ${field} has no explicit camelCase mapping`);
+      assert.ok(Object.hasOwn(testCase.options, optionKey), `${record.component_id}.${field} must set options.${optionKey}`);
+    }
+
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    const slide = presentation.slides.add();
+    const result = module[record.target_export](slide, testCase.options);
+    assert.equal(result.componentId, record.component_id);
+    const layout = JSON.parse(await (await slide.export({ format: "layout" })).text());
+    assertBoundsInsideSlide(layout, record.component_id);
+    const visibleText = layout.elements.map((element) => element.text ?? "").join("|");
+    for (const [field, expectation] of Object.entries(testCase.expected)) {
+      for (const textValue of [expectation.text].flat().filter(Boolean)) {
+        assert.ok(visibleText.includes(textValue), `${record.component_id}.${field} ignored ${textValue}`);
+      }
+      if (expectation.fill) {
+        assert.ok(layout.elements.some((element) => element.fillColor === expectation.fill), `${record.component_id}.${field} ignored ${expectation.fill}`);
       }
     }
   }
