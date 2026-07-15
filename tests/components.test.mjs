@@ -670,8 +670,29 @@ test("process renderers reject invalid stage counts and unsafe one-line headings
 
   const fiveStages = ["一", "二", "三", "四", "五"];
   assertRejectsCounts(renderFourStageCards, "stageTitles", fiveStages, [2, 3, 5], 4);
+  assertRejectsCounts(
+    renderFourStageCards,
+    "stageDescriptions",
+    ["说明一", "说明二", "说明三", "说明四", "说明五"],
+    [3, 5],
+    4,
+  );
+  assertRejectsCounts(
+    renderFourStageCards,
+    "stageIcons",
+    ["一", "二", "三", "四", "五"],
+    [3, 5],
+    4,
+  );
   assertRejectsCounts(renderProgressArrow, "stageLabels", fiveStages, [2, 3, 5], 4);
   assertRejectsCounts(renderFourStageLoop, "stageLabels", fiveStages, [2, 3, 5], 4);
+  assertRejectsCounts(
+    renderFourStageLoop,
+    "nodeDetails",
+    ["详情一", "详情二", "详情三", "详情四", "详情五"],
+    [3, 5],
+    4,
+  );
   assertRejectsCounts(renderLoopNodeRing, "nodeLabels", fiveStages, [2, 3, 5], 4);
 
   const validUpper = ["感知", "分析", "决策", "执行"];
