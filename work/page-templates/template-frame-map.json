@@ -1,0 +1,119 @@
+{
+  "version": "0.1.0",
+  "outputSlides": [
+    {
+      "outputSlide": 1,
+      "sourceSlide": 3,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "architecture map",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/lobml0ne","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"delete","sourceElementId":"sh/yl0nql4n","reason":"remove the empty slide-number placeholder"}
+      ]
+    },
+    {
+      "outputSlide": 2,
+      "sourceSlide": 13,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "dual flywheel map",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/0f6hcba9","reason":"replace the source title with the generic template name"},
+        {"action":"rewrite","sourceElementId":"sh/h8zidwji","reason":"replace the source bank name with a neutral example"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/hgzapcr6","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 3,
+      "sourceSlide": 27,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "business panorama map",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/w7uxoryp","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/4vyxknqp","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 4,
+      "sourceSlide": 29,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "timeline evolution map",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/kvutgny1","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"keep","sourceElementId":"sl/i5o3q10v","reason":"preserve screenshot-like references as declared visual-reference objects"}
+      ]
+    },
+    {
+      "outputSlide": 5,
+      "sourceSlide": 47,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "operating-loop proof",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/kn2x0fmx","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/atcnytkf","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 6,
+      "sourceSlide": 76,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "dual-loop mechanism map",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/ojipwbe5","reason":"replace the source title with the generic template name"},
+        {"action":"rewrite","sourceElementId":"sh/xwnep0r6","reason":"replace the source bank name with a neutral example"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/m1wv2xgv","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 7,
+      "sourceSlide": 15,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "performance scorecard proof",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/wv298f61","reason":"replace the source title with the generic template name"},
+        {"action":"replace","sourceElementIds":["im/jiho3i1w","im/snqp07id","im/doz69cjy","im/6l87yx0n"],"reason":"replace source portraits with neutral native image slots"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/vaxsvy10","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 8,
+      "sourceSlide": 18,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "dual chart target proof",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/1or2tsjm","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/y5wne50z","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 9,
+      "sourceSlide": 25,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "ranking comparison analysis",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/58bydsra","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"keep","sourceElementId":"im/kfe9oz25","reason":"preserve the mobile screenshot as a declared visual-reference object"},
+        {"action":"replace","sourceElementId":"sl/69wfm9o7","reason":"replace source business values with example data while preserving layout"}
+      ]
+    },
+    {
+      "outputSlide": 10,
+      "sourceSlide": 71,
+      "reuseMode": "duplicate-slide",
+      "narrativeRole": "detail table and trend analysis",
+      "editTargets": [
+        {"action":"rewrite","sourceElementId":"sh/29wr6xcb","reason":"replace the source title with the generic template name"},
+        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
+        {"action":"replace","sourceElementId":"sl/9kvil8fy","reason":"replace source business values and branch names with example data"}
+      ]
+    }
+  ]
+}

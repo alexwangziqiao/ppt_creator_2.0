@@ -1,0 +1,126 @@
+{
+  "sourceSlides": [
+    3,
+    13,
+    27,
+    29,
+    47,
+    76,
+    15,
+    18,
+    25,
+    71
+  ],
+  "slideCount": 10,
+  "remainingBrandMatches": [],
+  "emptyPlaceholderCount": 0,
+  "topRightSourceLogoCount": 0,
+  "visualReferenceSlides": [
+    4,
+    9
+  ],
+  "provenanceInSpeakerNotes": true,
+  "output": "library/page-templates.pptx",
+  "slides": [
+    {
+      "outputSlide": 1,
+      "templateId": "layout-multilayer-architecture-001",
+      "genericTitle": "多层能力架构",
+      "sourceSlide": 3,
+      "sourceSlideTitle": "部门整体工作框架",
+      "previewPath": "library/previews/templates/slide-01.png",
+      "layoutPath": "work/page-templates/layout/slide-01.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 2,
+      "templateId": "layout-dual-flywheel-system-001",
+      "genericTitle": "双飞轮运营体系",
+      "sourceSlide": 13,
+      "sourceSlideTitle": "全面打造数字化产品运营体系",
+      "previewPath": "library/previews/templates/slide-02.png",
+      "layoutPath": "work/page-templates/layout/slide-02.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 3,
+      "templateId": "layout-business-panorama-001",
+      "genericTitle": "业务全景地图",
+      "sourceSlide": 27,
+      "sourceSlideTitle": "数字化产品赋能业务实践全景图",
+      "previewPath": "library/previews/templates/slide-03.png",
+      "layoutPath": "work/page-templates/layout/slide-03.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 4,
+      "templateId": "layout-four-stage-evolution-001",
+      "genericTitle": "四阶段演进路径",
+      "sourceSlide": 29,
+      "sourceSlideTitle": "零售客户画像产品形态的演变进程",
+      "previewPath": "library/previews/templates/slide-04.png",
+      "layoutPath": "work/page-templates/layout/slide-04.layout.json",
+      "editability": "mixed-with-visual-reference"
+    },
+    {
+      "outputSlide": 5,
+      "templateId": "layout-multistage-operating-loop-001",
+      "genericTitle": "多阶段运营闭环",
+      "sourceSlide": 47,
+      "sourceSlideTitle": "营销大脑——全域运营，精准触达时机",
+      "previewPath": "library/previews/templates/slide-05.png",
+      "layoutPath": "work/page-templates/layout/slide-05.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 6,
+      "templateId": "layout-dual-loop-mechanism-001",
+      "genericTitle": "双轨闭环机制",
+      "sourceSlide": 76,
+      "sourceSlideTitle": "三类工作机制全面保障全行数据消费",
+      "previewPath": "library/previews/templates/slide-06.png",
+      "layoutPath": "work/page-templates/layout/slide-06.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 7,
+      "templateId": "layout-performance-scorecard-001",
+      "genericTitle": "综合经营成绩页",
+      "sourceSlide": 15,
+      "sourceSlideTitle": "魔数师访问量与用户数据",
+      "previewPath": "library/previews/templates/slide-07.png",
+      "layoutPath": "work/page-templates/layout/slide-07.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 8,
+      "templateId": "layout-dual-target-charts-001",
+      "genericTitle": "双图表目标页",
+      "sourceSlide": 18,
+      "sourceSlideTitle": "“数据先锋”培养计划",
+      "previewPath": "library/previews/templates/slide-08.png",
+      "layoutPath": "work/page-templates/layout/slide-08.layout.json",
+      "editability": "native-editable"
+    },
+    {
+      "outputSlide": 9,
+      "templateId": "layout-ranking-group-comparison-001",
+      "genericTitle": "排行榜与分组对比",
+      "sourceSlide": 25,
+      "sourceSlideTitle": "数字化产品与人才匹配",
+      "previewPath": "library/previews/templates/slide-09.png",
+      "layoutPath": "work/page-templates/layout/slide-09.layout.json",
+      "editability": "mixed-with-visual-reference"
+    },
+    {
+      "outputSlide": 10,
+      "templateId": "layout-detail-trend-001",
+      "genericTitle": "明细表与趋势曲线",
+      "sourceSlide": 71,
+      "sourceSlideTitle": "产品使用次数和业务结果关联分析",
+      "previewPath": "library/previews/templates/slide-10.png",
+      "layoutPath": "work/page-templates/layout/slide-10.layout.json",
+      "editability": "native-editable"
+    }
+  ]
+}

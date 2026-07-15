@@ -1,0 +1,4801 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/azb01u",
+    "id": "azb01u",
+    "slide": 7,
+    "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
+    "layoutName": "仅标题",
+    "layoutType": "titleOnly",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster4.xml",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "Office 主题​​",
+    "colors": {
+      "accent1": "#4472C4",
+      "accent2": "#ED7D31",
+      "accent3": "#A5A5A5",
+      "accent4": "#FFC000",
+      "accent5": "#5B9BD5",
+      "accent6": "#70AD47",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#44546A",
+      "lt2": "#E7E6E6",
+      "hlink": "#0563C1",
+      "folHlink": "#954F72"
+    },
+    "fontScheme": {
+      "name": "Office",
+      "majorFont": {
+        "latinTypeface": "Arial",
+        "eastAsianTypeface": "DejaVu Sans",
+        "complexScriptTypeface": "DejaVu Sans"
+      },
+      "minorFont": {
+        "latinTypeface": "Arial",
+        "eastAsianTypeface": "DejaVu Sans",
+        "complexScriptTypeface": "DejaVu Sans"
+      }
+    },
+    "typefaces": [
+      "Arial",
+      "Calibri",
+      "Calibri Light",
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout5.xml",
+      "name": "仅标题",
+      "type": "titleOnly",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster4.xml",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "layout",
+          "aid": "template/layout//ppt/slideLayouts/slideLayout5.xml/42",
+          "id": "42",
+          "name": "PlaceHolder 1",
+          "bbox": [
+            63.99,
+            28.72,
+            1151.96,
+            120.19
+          ],
+          "geometry": "rect",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "autoFit": "resizeShapeToFitText",
+            "insets": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          "lineWidth": 0
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "layout",
+          "aid": "template/layout//ppt/slideLayouts/slideLayout5.xml/3",
+          "id": "3",
+          "name": "PlaceHolder 2",
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": "<#>",
+          "textPreview": "<#>",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "<#>",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "<#>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster4.xml",
+      "type": "master",
+      "backgroundColor": "#FFFFFF",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster4.xml/37",
+          "id": "37",
+          "name": "PlaceHolder 1",
+          "bbox": [
+            59.34,
+            -32.31,
+            1139.19,
+            107.98
+          ],
+          "geometry": "rect",
+          "text": "Click to edit Master title style",
+          "textPreview": "Click to edit Master title style",
+          "resolvedTextStyle": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "autoFit": "none",
+            "insets": {
+              "top": 4.72,
+              "right": 9.45,
+              "bottom": 4.72,
+              "left": 9.45
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "indent": 0,
+              "lineSpacingPercent": 90000,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style",
+                  "fontSize": 32,
+                  "typeface": "Calibri Light",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 0
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster4.xml/39",
+          "id": "39",
+          "name": "Freeform 5",
+          "bbox": [
+            0,
+            27.48,
+            41.95,
+            48.19
+          ],
+          "geometry": "custom",
+          "resolvedTextStyle": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "autoFit": "none",
+            "insets": {
+              "top": 2.38,
+              "right": 4.8,
+              "bottom": 2.38,
+              "left": 4.8
+            }
+          },
+          "lineWidth": 0
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster4.xml/40",
+          "id": "40",
+          "name": "PlaceHolder 2",
+          "bbox": [
+            912.15,
+            695.55,
+            298.62,
+            49.97
+          ],
+          "geometry": "rect",
+          "resolvedTextStyle": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "autoFit": "none",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "lineWidth": 0
+        },
+        {
+          "order": 4,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster4.xml/41",
+          "id": "41",
+          "name": "PlaceHolder 3",
+          "bbox": [
+            63.99,
+            168.45,
+            1151.96,
+            417.56
+          ],
+          "geometry": "rect",
+          "text": "Click to edit the outline text format\nSecond Outline Level\nThird Outline Level\nFourth Outline Level\nFifth Outline Level\nSixth Outline Level\nSeventh Outline Level",
+          "textPreview": "Click to edit the outline text format | Second Outline Level | Third Outline Level | Fourth Outline Level | Fifth Outline Level | Sixth O...",
+          "resolvedTextStyle": {
+            "anchor": 1,
+            "verticalAlignment": "top",
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit the outline text format",
+              "bulletCharacter": "",
+              "marginLeft": 432000,
+              "indent": -324000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 1417,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit the outline text format",
+                  "fontSize": 37.33,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second Outline Level",
+              "bulletCharacter": "",
+              "marginLeft": 864000,
+              "indent": -324000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 1134,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second Outline Level",
+                  "fontSize": 26.67,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third Outline Level",
+              "bulletCharacter": "",
+              "marginLeft": 1296000,
+              "indent": -288000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 850,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third Outline Level",
+                  "fontSize": 24,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth Outline Level",
+              "bulletCharacter": "",
+              "marginLeft": 1728000,
+              "indent": -216000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 567,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth Outline Level",
+                  "fontSize": 24,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth Outline Level",
+              "bulletCharacter": "",
+              "marginLeft": 2160000,
+              "indent": -216000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 283,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth Outline Level",
+                  "fontSize": 26.67,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            },
+            {
+              "index": 6,
+              "text": "Sixth Outline Level",
+              "bulletCharacter": "",
+              "marginLeft": 2592000,
+              "indent": -216000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 283,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Sixth Outline Level",
+                  "fontSize": 26.67,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            },
+            {
+              "index": 7,
+              "text": "Seventh Outline Level",
+              "bulletCharacter": "",
+              "marginLeft": 3024000,
+              "indent": -216000,
+              "lineSpacingPercent": 90000,
+              "spaceBefore": 283,
+              "resolvedTextStyle": {
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Seventh Outline Level",
+                  "fontSize": 26.67,
+                  "typeface": "Calibri",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 0
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bu18jixk",
+      "id": "975",
+      "name": "矩形 2",
+      "bbox": [
+        697.06,
+        152.39,
+        550.79,
+        534.8
+      ],
+      "geometry": "rect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 2
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cvapcne5",
+      "id": "976",
+      "name": "文本框 10",
+      "bbox": [
+        18.26,
+        73.47,
+        1206.24,
+        73.45
+      ],
+      "geometry": "rect",
+      "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+      "textPreview": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5"
+          },
+          {
+            "index": 2,
+            "text": "717人。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+              "fontSize": 26.67,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xwjqlsvq",
+      "id": "977",
+      "name": "PlaceHolder 1",
+      "bbox": [
+        59.34,
+        25.4,
+        1139.15,
+        50.23
+      ],
+      "geometry": "rect",
+      "text": "综合经营成绩页",
+      "textPreview": "综合经营成绩页",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Calibri Light",
+        "color": "dk1",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "综合经营成绩页"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "综合经营成绩页",
+          "indent": 0,
+          "lineSpacingPercent": 90000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "综合经营成绩页",
+              "fontSize": 32,
+              "typeface": "微软雅黑",
+              "color": "dk1",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/tkfy9kn6",
+      "id": "1049",
+      "name": "表格 116",
+      "bbox": [
+        37,
+        517.61,
+        302.32,
+        170.08
+      ],
+      "text": "部室名称 | 使用次数\n零售信贷与信用卡部 | 26861\n零售金融部 | 21712\n财富管理与私人银行部 | 18316\n运营总中心 | 16686\n网络金融部 | 10041",
+      "textPreview": "部室名称 | 使用次数 | 零售信贷与信用卡部 | 26861 | 零售金融部 | 21712 | 财富管理与私人银行部 | 18316 | 运营总中心 | 16686 | 网络金融部 | 10041",
+      "rows": 6,
+      "cols": 2,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            37,
+            517.61,
+            171.25,
+            28.35
+          ],
+          "text": "部室名称",
+          "textPreview": "部室名称",
+          "fillColor": "accent1",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "部室名称",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "部室名称",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            208.25,
+            517.61,
+            131.07,
+            28.35
+          ],
+          "text": "使用次数",
+          "textPreview": "使用次数",
+          "fillColor": "accent1",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "使用次数",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "使用次数",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            37,
+            545.95,
+            171.25,
+            28.35
+          ],
+          "text": "零售信贷与信用卡部",
+          "textPreview": "零售信贷与信用卡部",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "零售信贷与信用卡部",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "零售信贷与信用卡部",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            208.25,
+            545.95,
+            131.07,
+            28.35
+          ],
+          "text": "26861",
+          "textPreview": "26861",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "26861",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "26861",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            37,
+            574.3,
+            171.25,
+            28.35
+          ],
+          "text": "零售金融部",
+          "textPreview": "零售金融部",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "零售金融部",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "零售金融部",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            208.25,
+            574.3,
+            131.07,
+            28.35
+          ],
+          "text": "21712",
+          "textPreview": "21712",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "21712",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "21712",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            37,
+            602.65,
+            171.25,
+            28.35
+          ],
+          "text": "财富管理与私人银行部",
+          "textPreview": "财富管理与私人银行部",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "财富管理与私人银行部",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "财富管理与私人银行部",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            208.25,
+            602.65,
+            131.07,
+            28.35
+          ],
+          "text": "18316",
+          "textPreview": "18316",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "18316",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "18316",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            37,
+            630.99,
+            171.25,
+            28.35
+          ],
+          "text": "运营总中心",
+          "textPreview": "运营总中心",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "运营总中心",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "运营总中心",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            208.25,
+            630.99,
+            131.07,
+            28.35
+          ],
+          "text": "16686",
+          "textPreview": "16686",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "16686",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "16686",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 6,
+          "column": 1,
+          "bbox": [
+            37,
+            659.34,
+            171.25,
+            28.35
+          ],
+          "text": "网络金融部",
+          "textPreview": "网络金融部",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "网络金融部",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "网络金融部",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 6,
+          "column": 2,
+          "bbox": [
+            208.25,
+            659.34,
+            131.07,
+            28.35
+          ],
+          "text": "10041",
+          "textPreview": "10041",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "10041",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "10041",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/3e10zep8",
+      "id": "1050",
+      "name": "表格 6",
+      "bbox": [
+        368.35,
+        517.34,
+        302.36,
+        170.08
+      ],
+      "text": "分行名称 | 使用次数\n南京分行 | 114430\n泰州分行 | 33780\n杭州分行 | 31244\n盐城分行 | 31072\n上海分行 | 29602",
+      "textPreview": "分行名称 | 使用次数 | 南京分行 | 114430 | 泰州分行 | 33780 | 杭州分行 | 31244 | 盐城分行 | 31072 | 上海分行 | 29602",
+      "rows": 6,
+      "cols": 2,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            368.35,
+            517.34,
+            151.18,
+            28.35
+          ],
+          "text": "分行名称",
+          "textPreview": "分行名称",
+          "fillColor": "accent1",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "分行名称",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "分行名称",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            519.53,
+            517.34,
+            151.18,
+            28.35
+          ],
+          "text": "使用次数",
+          "textPreview": "使用次数",
+          "fillColor": "accent1",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "使用次数",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "使用次数",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            368.35,
+            545.69,
+            151.18,
+            28.35
+          ],
+          "text": "南京分行",
+          "textPreview": "南京分行",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "南京分行",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "南京分行",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            519.53,
+            545.69,
+            151.18,
+            28.35
+          ],
+          "text": "114430",
+          "textPreview": "114430",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "114430",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "114430",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            368.35,
+            574.03,
+            151.18,
+            28.35
+          ],
+          "text": "泰州分行",
+          "textPreview": "泰州分行",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "泰州分行",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "泰州分行",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            519.53,
+            574.03,
+            151.18,
+            28.35
+          ],
+          "text": "33780",
+          "textPreview": "33780",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "33780",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "33780",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            368.35,
+            602.38,
+            151.18,
+            28.35
+          ],
+          "text": "杭州分行",
+          "textPreview": "杭州分行",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "杭州分行",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "杭州分行",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            519.53,
+            602.38,
+            151.18,
+            28.35
+          ],
+          "text": "31244",
+          "textPreview": "31244",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "31244",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "31244",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            368.35,
+            630.73,
+            151.18,
+            28.35
+          ],
+          "text": "盐城分行",
+          "textPreview": "盐城分行",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "盐城分行",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "盐城分行",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            519.53,
+            630.73,
+            151.18,
+            28.35
+          ],
+          "text": "31072",
+          "textPreview": "31072",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "31072",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "31072",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 6,
+          "column": 1,
+          "bbox": [
+            368.35,
+            659.07,
+            151.18,
+            28.35
+          ],
+          "text": "上海分行",
+          "textPreview": "上海分行",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "上海分行",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "上海分行",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 6,
+          "column": 2,
+          "bbox": [
+            519.53,
+            659.07,
+            151.18,
+            28.35
+          ],
+          "text": "29602",
+          "textPreview": "29602",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "29602",
+              "lineSpacingPercent": 100000,
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "29602",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "dk1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk7q1svy",
+      "id": "982",
+      "name": "文本框 120",
+      "bbox": [
+        78.39,
+        472.21,
+        151.14,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "标杆总行部室",
+      "textPreview": "标杆总行部室",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "标杆总行部室"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "标杆总行部室",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "标杆总行部室",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#006FFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/adwzqx87",
+      "id": "1051",
+      "name": "图形 118",
+      "bbox": [
+        43.8,
+        470.93,
+        36.74,
+        41.54
+      ],
+      "rotation": 334.06,
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image69.png",
+        "contentType": "image/png",
+        "byteLength": 6369
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image69.png",
+        "contentType": "image/png",
+        "byteLength": 6369
+      }
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jmp832d4",
+      "id": "984",
+      "name": "文本框 7",
+      "bbox": [
+        390.65,
+        471.95,
+        151.14,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "标杆分行",
+      "textPreview": "标杆分行",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "标杆分行"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "标杆分行",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "标杆分行",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#006FFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/x0nylc7y",
+      "id": "1052",
+      "name": "图形 8",
+      "bbox": [
+        377.23,
+        470.66,
+        36.74,
+        41.54
+      ],
+      "rotation": 334.06,
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image69.png",
+        "contentType": "image/png",
+        "byteLength": 6369
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image69.png",
+        "contentType": "image/png",
+        "byteLength": 6369
+      }
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4ni9wnu9",
+      "id": "987",
+      "name": "矩形: 圆角 8",
+      "bbox": [
+        41.23,
+        154.36,
+        634.92,
+        301.87
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.1
+        }
+      },
+      "lineWidth": 1.32
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zq58rydk",
+      "id": "988",
+      "name": "圆角矩形 79",
+      "bbox": [
+        239.92,
+        152.39,
+        241.85,
+        7.52
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 0.6,
+          "right": 9.45,
+          "bottom": 0.6,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.34
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ypw7itwz",
+      "id": "989",
+      "name": "文本框 33",
+      "bbox": [
+        138.41,
+        296.09,
+        98.23,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "207685",
+      "textPreview": "207685",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "207685"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "207685",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "207685",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ojqxcv6l",
+      "id": "990",
+      "name": "文本框 34",
+      "bbox": [
+        138.41,
+        350.97,
+        98.23,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "2493",
+      "textPreview": "2493",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2493"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2493",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2493",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pkje5076",
+      "id": "991",
+      "name": "文本框 35",
+      "bbox": [
+        352.67,
+        296.09,
+        98.23,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "455941",
+      "textPreview": "455941",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "455941"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "455941",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "455941",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2h8fa5ov",
+      "id": "992",
+      "name": "文本框 36",
+      "bbox": [
+        352.74,
+        350.97,
+        98.23,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "4876",
+      "textPreview": "4876",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "4876"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "4876",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "4876",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ihw3ap0",
+      "id": "993",
+      "name": "直接箭头连接符 21",
+      "bbox": [
+        243.78,
+        314.23,
+        105.86,
+        0.04
+      ],
+      "rotation": 0,
+      "geometry": "straightConnector1",
+      "lineColor": "#000000",
+      "lineWidth": 1.32
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvqx8v6p",
+      "id": "994",
+      "name": "直接箭头连接符 22",
+      "bbox": [
+        244.38,
+        369.03,
+        105.86,
+        0.04
+      ],
+      "rotation": 0,
+      "geometry": "straightConnector1",
+      "lineColor": "#000000",
+      "lineWidth": 1.32
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1wze107a",
+      "id": "995",
+      "name": "文本框 39",
+      "bbox": [
+        235.92,
+        277.49,
+        109.57,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "+98.0%",
+      "textPreview": "+98.0%",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+98.0%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "+98.0%",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "+98.0%",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FF0000",
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ut8f6l8j",
+      "id": "996",
+      "name": "文本框 40",
+      "bbox": [
+        235.92,
+        332.67,
+        109.57,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "+78.4%",
+      "textPreview": "+78.4%",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+78.4%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "+78.4%",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "+78.4%",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FF0000",
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fuhwzqp4",
+      "id": "997",
+      "name": "文本框 41",
+      "bbox": [
+        264.76,
+        234.37,
+        60.13,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "VS",
+      "textPreview": "VS",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "VS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "VS",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "VS",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FF0000",
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0ruxkz6t",
+      "id": "998",
+      "name": "紫荆的职场Point17",
+      "bbox": [
+        144.08,
+        233.73,
+        86.89,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "1659",
+      "textPreview": "1659",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1659"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1659",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "1659",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.34
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lc3ydk7e",
+      "id": "999",
+      "name": "紫荆的职场Point17",
+      "bbox": [
+        358.71,
+        233.73,
+        86.89,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "2023",
+      "textPreview": "2023",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2023"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2023",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2023",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.34
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nq1ozepg",
+      "id": "1000",
+      "name": "紫荆的职场Point13-4",
+      "bbox": [
+        69.54,
+        296.09,
+        68.67,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "访问量",
+      "textPreview": "访问量",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "访问量"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "访问量",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "访问量",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2ps7q9ov",
+      "id": "1001",
+      "name": "紫荆的职场Point13-4",
+      "bbox": [
+        70.3,
+        351.38,
+        68.67,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "用户数",
+      "textPreview": "用户数",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "用户数"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "用户数",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "用户数",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ps361476",
+      "id": "1002",
+      "name": "文本框 68",
+      "bbox": [
+        557.67,
+        296.09,
+        98.23,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "550418",
+      "textPreview": "550418",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "550418"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "550418",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "550418",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orapsz61",
+      "id": "1003",
+      "name": "文本框 69",
+      "bbox": [
+        557.78,
+        350.97,
+        98.23,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "7358",
+      "textPreview": "7358",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "7358"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "7358",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "7358",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fm1ovup4",
+      "id": "1004",
+      "name": "直接箭头连接符 21",
+      "bbox": [
+        448.78,
+        314.23,
+        105.86,
+        0.04
+      ],
+      "rotation": 0,
+      "geometry": "straightConnector1",
+      "lineColor": "#000000",
+      "lineWidth": 1.32
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/els7mpoj",
+      "id": "1005",
+      "name": "直接箭头连接符 22",
+      "bbox": [
+        449.42,
+        369.03,
+        105.86,
+        0.04
+      ],
+      "rotation": 0,
+      "geometry": "straightConnector1",
+      "lineColor": "#000000",
+      "lineWidth": 1.32
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1oj6x47a",
+      "id": "1006",
+      "name": "文本框 72",
+      "bbox": [
+        440.92,
+        277.49,
+        109.57,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "+17.0%",
+      "textPreview": "+17.0%",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+17.0%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "+17.0%",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "+17.0%",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FF0000",
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0napoz6p",
+      "id": "1007",
+      "name": "文本框 73",
+      "bbox": [
+        440.92,
+        332.67,
+        109.57,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "+41.7%",
+      "textPreview": "+41.7%",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+41.7%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "+41.7%",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "+41.7%",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FF0000",
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ryhorap8",
+      "id": "1008",
+      "name": "文本框 74",
+      "bbox": [
+        469.8,
+        234.37,
+        60.13,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "VS",
+      "textPreview": "VS",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "VS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "VS",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "VS",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FF0000",
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qx8nipon",
+      "id": "1009",
+      "name": "紫荆的职场Point17",
+      "bbox": [
+        563.72,
+        233.73,
+        86.89,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "2024",
+      "textPreview": "2024",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2024"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2024",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2024",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.34
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g36lsbml",
+      "id": "1010",
+      "name": "文本框 78",
+      "bbox": [
+        184.18,
+        169.29,
+        353.35,
+        38.29
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "全行示例平台使用情况",
+      "textPreview": "全行示例平台使用情况",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "全行示例平台使用情况"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全行示例平台使用情况",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全行示例平台使用情况",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#000000",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h4fm1gn6",
+      "id": "1011",
+      "name": "文本框 16",
+      "bbox": [
+        75.29,
+        401.91,
+        101.78,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "北极星指标",
+      "textPreview": "北极星指标",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "北极星指标"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "北极星指标",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "北极星指标",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#262626",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u143ql4f",
+      "id": "1012",
+      "name": "文本框 17",
+      "bbox": [
+        198.24,
+        401.5,
+        226.92,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "分行部室覆盖度82%",
+      "textPreview": "分行部室覆盖度82%",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "分行部室覆盖度82%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "分行部室覆盖度82%",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "分行部室覆盖度82%",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v2x4zq50",
+      "id": "1013",
+      "name": "文本框 18",
+      "bbox": [
+        435.1,
+        401.91,
+        188.94,
+        35.07
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "支行活跃度82%",
+      "textPreview": "支行活跃度82%",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "支行活跃度82%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "支行活跃度82%",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "支行活跃度82%",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5sfm50n2",
+      "id": "1015",
+      "name": "图形 42",
+      "bbox": [
+        899.83,
+        163.09,
+        31.14,
+        35.04
+      ],
+      "rotation": 335.11,
+      "geometry": "custom",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineWidth": 0
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5o3ul4b",
+      "id": "1016",
+      "name": "矩形 9",
+      "bbox": [
+        931.69,
+        160.71,
+        120.91,
+        35.49
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "用户故事",
+      "textPreview": "用户故事",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "用户故事"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "用户故事",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "用户故事",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#006EFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineWidth": 1.32
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lwvmtwny",
+      "id": "1019",
+      "name": "文本框 14",
+      "bbox": [
+        1110.65,
+        497.42,
+        81.64,
+        53.13
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "示例支行\n行长助理",
+      "textPreview": "示例支行 | 行长助理",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例支行"
+          },
+          {
+            "index": 2,
+            "text": "行长助理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例支行",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例支行",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "行长助理",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "行长助理",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1sn2hsfm",
+      "id": "1020",
+      "name": "矩形: 圆角 146",
+      "bbox": [
+        987.4,
+        471.95,
+        234.29,
+        199.86
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0re1ony1",
+      "id": "1021",
+      "name": "矩形: 圆角 74",
+      "bbox": [
+        1106.31,
+        455.09,
+        90.67,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "叶淑臣",
+      "textPreview": "叶淑臣",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "叶淑臣"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "叶淑臣",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "叶淑臣",
+              "fontSize": 18.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 1.32
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zq5kfixg",
+      "id": "1022",
+      "name": "圆角矩形标注 20",
+      "bbox": [
+        1005.24,
+        565.98,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "21年使用示例平台731次，创建模板25个",
+      "textPreview": "21年使用示例平台731次，创建模板25个",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "21年使用示例平台731次，创"
+          },
+          {
+            "index": 2,
+            "text": "建模板25个"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "21年使用示例平台731次，创建模板25个",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "21年使用示例平台731次，创建模板25个",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#404040"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epcjmdgv",
+      "id": "1023",
+      "name": "圆角矩形标注 21",
+      "bbox": [
+        1004.86,
+        617.84,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "“挖掘高潜客户精准营销”",
+      "textPreview": "“挖掘高潜客户精准营销”",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "“挖掘高潜客户精准营销”"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "“挖掘高潜客户精准营销”",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "“",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 2,
+              "text": "挖掘",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 3,
+              "text": "高潜客户",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#C00000",
+              "bold": true
+            },
+            {
+              "index": 4,
+              "text": "精准营销”",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mtwjqxg7",
+      "id": "1027",
+      "name": "文本框 59",
+      "bbox": [
+        1110.65,
+        256.37,
+        81.64,
+        53.1
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "淮安分行零售金融部\n总经理助理",
+      "textPreview": "淮安分行零售金融部 | 总经理助理",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "淮安分行零售金融部"
+          },
+          {
+            "index": 2,
+            "text": "总经理助理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "淮安分行零售金融部",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "淮安分行零售金融部",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "总经理助理",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "总经理助理",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xk72pcfu",
+      "id": "1028",
+      "name": "矩形: 圆角 146",
+      "bbox": [
+        987.4,
+        230.89,
+        234.29,
+        199.86
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjy1w7y9",
+      "id": "1029",
+      "name": "矩形: 圆角 74",
+      "bbox": [
+        1106.31,
+        214.07,
+        90.67,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "韩轩",
+      "textPreview": "韩轩",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "韩轩"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "韩轩",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "韩轩",
+              "fontSize": 18.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 1.32
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uto7u5sf",
+      "id": "1030",
+      "name": "圆角矩形标注 65",
+      "bbox": [
+        1005.24,
+        321.68,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "21年使用示例平台918次，创建模板180个",
+      "textPreview": "21年使用示例平台918次，创建模板180个",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "21年使用示例平台918次，创"
+          },
+          {
+            "index": 2,
+            "text": "建模板180个"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "21年使用示例平台918次，创建模板180个",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "21年使用示例平台918次，创建模板180个",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#404040"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vuh83a90",
+      "id": "1031",
+      "name": "圆角矩形标注 79",
+      "bbox": [
+        1004.86,
+        373.04,
+        200.28,
+        49.1
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "“盘点分行价值客户，助力分行落地分层分级精细化运营”",
+      "textPreview": "“盘点分行价值客户，助力分行落地分层分级精细化运营”",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "“盘点分行价值客户"
+          },
+          {
+            "index": 2,
+            "text": "，助力分行落地分层分级精细"
+          },
+          {
+            "index": 3,
+            "text": "化运营”"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "“盘点分行价值客户，助力分行落地分层分级精细化运营”",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "“",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 2,
+              "text": "盘点",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 3,
+              "text": "分行",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#000000"
+            },
+            {
+              "index": 4,
+              "text": "价值客户",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#C00000",
+              "bold": true
+            },
+            {
+              "index": 5,
+              "text": "，助力分行落地分层分级精细化运营",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#000000"
+            },
+            {
+              "index": 6,
+              "text": "”",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ih87u9c",
+      "id": "1035",
+      "name": "文本框 25",
+      "bbox": [
+        857.5,
+        497.42,
+        67.73,
+        53.1
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "无锡分行营业部\n副总经理",
+      "textPreview": "无锡分行营业部 | 副总经理",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "无锡分行营业部"
+          },
+          {
+            "index": 2,
+            "text": "副总经理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "无锡分行营业部",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "无锡分行营业部",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "副总经理",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "副总经理",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4jqp0zah",
+      "id": "1036",
+      "name": "矩形: 圆角 146",
+      "bbox": [
+        727.29,
+        471.95,
+        234.29,
+        199.86
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kzq94r2",
+      "id": "1037",
+      "name": "矩形: 圆角 74",
+      "bbox": [
+        846.2,
+        455.09,
+        90.67,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "勇瑜峥",
+      "textPreview": "勇瑜峥",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "勇瑜峥"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "勇瑜峥",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "勇瑜峥",
+              "fontSize": 18.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 1.32
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qls72psn",
+      "id": "1038",
+      "name": "圆角矩形标注 28",
+      "bbox": [
+        745.13,
+        565.98,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "21年使用示例平台904次，创建模板76个",
+      "textPreview": "21年使用示例平台904次，创建模板76个",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "21年使用示例平台904次，创"
+          },
+          {
+            "index": 2,
+            "text": "建模板76个"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "21年使用示例平台904次，创建模板76个",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "21年使用示例平台904次，创建模板76个",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#404040"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rm18bu98",
+      "id": "1039",
+      "name": "圆角矩形标注 29",
+      "bbox": [
+        744.76,
+        617.84,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "“洞悉客户结构变化，管好全层级客户经营”",
+      "textPreview": "“洞悉客户结构变化，管好全层级客户经营”",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "“洞悉客户结构变化"
+          },
+          {
+            "index": 2,
+            "text": "，管好全层级客户经营”"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "“洞悉客户结构变化，管好全层级客户经营”",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "“",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 2,
+              "text": "洞悉",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 3,
+              "text": "客户结构变化",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#C00000",
+              "bold": true
+            },
+            {
+              "index": 4,
+              "text": "，管好全层级客户经营”",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/036pozix",
+      "id": "1043",
+      "name": "文本框 47",
+      "bbox": [
+        854.06,
+        256.37,
+        74.68,
+        53.13
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "示例支行\n副行长",
+      "textPreview": "示例支行 | 副行长",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "verticalAlignment": "top",
+        "wrap": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例支行"
+          },
+          {
+            "index": 2,
+            "text": "副行长"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例支行",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例支行",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "副行长",
+          "lineSpacingPercent": 130000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "副行长",
+              "fontSize": 14,
+              "typeface": "微软雅黑",
+              "color": "#0061F4"
+            }
+          ]
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n6x8ze1o",
+      "id": "1044",
+      "name": "矩形: 圆角 146",
+      "bbox": [
+        727.33,
+        230.89,
+        234.29,
+        199.86
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 56,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m5o7q903",
+      "id": "1045",
+      "name": "矩形: 圆角 74",
+      "bbox": [
+        846.24,
+        214.07,
+        90.67,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "江丽妮",
+      "textPreview": "江丽妮",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "江丽妮"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "江丽妮",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "江丽妮",
+              "fontSize": 18.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 1.32
+    },
+    {
+      "order": 57,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/98zq14je",
+      "id": "1046",
+      "name": "圆角矩形标注 51",
+      "bbox": [
+        745.17,
+        324.93,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "21年使用示例平台1509次，创建模板143个",
+      "textPreview": "21年使用示例平台1509次，创建模板143个",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "21年使用示例平台1509次，"
+          },
+          {
+            "index": 2,
+            "text": "创建模板143个"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "21年使用示例平台1509次，创建模板143个",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "21年使用示例平台1509次，创建模板143个",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#404040"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 58,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o76psjit",
+      "id": "1047",
+      "name": "圆角矩形标注 52",
+      "bbox": [
+        744.79,
+        376.78,
+        200.28,
+        43.43
+      ],
+      "rotation": 0,
+      "geometry": "wedgeRoundRectCallout",
+      "text": "“示例支行理财、存款业绩，追踪客户升降流失”",
+      "textPreview": "“示例支行理财、存款业绩，追踪客户升降流失”",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "“示例支行理财、存款业绩，"
+          },
+          {
+            "index": 2,
+            "text": "追踪客户升降流失”"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "“示例支行理财、存款业绩，追踪客户升降流失”",
+          "lineSpacingPercent": 100000,
+          "runs": [
+            {
+              "index": 1,
+              "text": "“示例支行理财、存款业绩，追踪客户升降流失”",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            }
+          ]
+        }
+      ],
+      "fillColor": "lt1",
+      "lineColor": {
+        "type": "theme",
+        "value": "lt2",
+        "transform": {
+          "darken": 0.5
+        }
+      },
+      "lineWidth": 0.98
+    },
+    {
+      "order": 59,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3adona14",
+      "id": "1048",
+      "name": "矩形 91",
+      "bbox": [
+        750.92,
+        204.7,
+        75.55,
+        105.79
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "accent1",
+      "lineWidth": 1.32
+    },
+    {
+      "order": 60,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jq94r6h0",
+      "id": "1057",
+      "bbox": [
+        1009.36,
+        446.89,
+        75.55,
+        105.79
+      ],
+      "geometry": "roundRect",
+      "text": "图片槽",
+      "textPreview": "图片槽",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "fontSize": 18.67,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "图片"
+          },
+          {
+            "index": 2,
+            "text": "槽"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "图片槽",
+          "runs": [
+            {
+              "index": 1,
+              "text": "图片槽"
+            }
+          ]
+        }
+      ],
+      "fillColor": "#EAF2FF",
+      "lineColor": "#9ABEFF",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 61,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4n25wvyp",
+      "id": "1058",
+      "bbox": [
+        1009.89,
+        204.7,
+        75.55,
+        105.79
+      ],
+      "geometry": "roundRect",
+      "text": "图片槽",
+      "textPreview": "图片槽",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "fontSize": 18.67,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "图片"
+          },
+          {
+            "index": 2,
+            "text": "槽"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "图片槽",
+          "runs": [
+            {
+              "index": 1,
+              "text": "图片槽"
+            }
+          ]
+        }
+      ],
+      "fillColor": "#EAF2FF",
+      "lineColor": "#9ABEFF",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 62,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/povm50za",
+      "id": "1059",
+      "bbox": [
+        750.39,
+        446.02,
+        75.55,
+        105.79
+      ],
+      "geometry": "roundRect",
+      "text": "图片槽",
+      "textPreview": "图片槽",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "fontSize": 18.67,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "图片"
+          },
+          {
+            "index": 2,
+            "text": "槽"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "图片槽",
+          "runs": [
+            {
+              "index": 1,
+              "text": "图片槽"
+            }
+          ]
+        }
+      ],
+      "fillColor": "#EAF2FF",
+      "lineColor": "#9ABEFF",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 63,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4rm90re",
+      "id": "1060",
+      "bbox": [
+        750.27,
+        220.38,
+        75.55,
+        90.67
+      ],
+      "geometry": "roundRect",
+      "text": "图片槽",
+      "textPreview": "图片槽",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "fontSize": 18.67,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "图片"
+          },
+          {
+            "index": 2,
+            "text": "槽"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "图片槽",
+          "runs": [
+            {
+              "index": 1,
+              "text": "图片槽"
+            }
+          ]
+        }
+      ],
+      "fillColor": "#EAF2FF",
+      "lineColor": "#9ABEFF",
+      "lineWidth": 1.5
+    }
+  ],
+  "composeRuns": []
+}
