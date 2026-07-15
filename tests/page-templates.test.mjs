@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import { access, readFile, stat } from "node:fs/promises";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
 import test from "node:test";
+
+const execFileAsync = promisify(execFile);
 
 const expectedSourceSlides = [3, 13, 27, 29, 47, 76, 15, 18, 25, 71];
 
@@ -14,7 +18,12 @@ test("page template deck contains the ten approved source pages", async () => {
   assert.deepEqual(report.remainingBrandMatches, []);
   assert.equal(report.emptyPlaceholderCount, 0);
   assert.equal(report.topRightSourceLogoCount, 0);
-  assert.deepEqual(report.visualReferenceSlides, [4, 9]);
+  assert.deepEqual(report.visualReferenceSlides, []);
+  assert.equal(report.provenanceNotesVerified, 10);
+  assert.equal(report.artifactReimportSlideCount, 10);
+  assert.deepEqual(report.remainingSensitiveTextMatches, []);
+  assert.equal(report.replacedRasterObjects.length, 11);
+  assert.deepEqual(report.declaredEditTargets, report.appliedEditTargets);
 });
 
 test("validated frame map uses approved native slide duplication contract", async () => {
@@ -33,15 +42,13 @@ test("validated frame map uses approved native slide duplication contract", asyn
     assert.equal(entry.reuseMode, "duplicate-slide");
     assert.ok(entry.narrativeRole.trim());
     assert.ok(entry.editTargets.length > 0);
-    assert.ok(
-      entry.editTargets.every(
-        (target) =>
-          target.action &&
-          target.reason &&
-          (target.sourceElementId || target.sourceElementIds || target.shapeId || target.shapeIds),
-      ),
-    );
+    assert.ok(entry.editTargets.every((target) => target.action && target.reason));
+    assert.ok(entry.editTargets.every((target) => target.targetId && target.targetKind));
+    assert.ok(entry.editTargets.every((target) => !target.targetId.startsWith("sl/")));
+    assert.ok(entry.editTargets.every((target) => target.sourceSlide === entry.sourceSlide));
   }
+  assert.equal(frameMap.globalEditTargets.length, 1);
+  assert.equal(frameMap.globalEditTargets[0].targetKind, "master-image");
 });
 
 test("builder exports one native deck, ten previews, and ten layout files", async () => {
@@ -59,4 +66,22 @@ test("builder exports one native deck, ten previews, and ten layout files", asyn
     assert.match(manifest.slides[index - 1].layoutPath, /\.layout\.json$/);
     await access(manifest.slides[index - 1].layoutPath);
   }
+});
+
+test("independent verifier audits the exported pptx package and artifact import", async () => {
+  const { stdout } = await execFileAsync("python3", [
+    "scripts/verify_page_templates.py",
+    "library/page-templates.pptx",
+    "--frame-map",
+    "work/page-templates/template-frame-map.json",
+    "--manifest",
+    "library/page-templates.manifest.json",
+  ]);
+  const audit = JSON.parse(stdout);
+  assert.equal(audit.slideCount, 10);
+  assert.equal(audit.provenanceNotesVerified, 10);
+  assert.equal(audit.emptyPlaceholderCount, 0);
+  assert.deepEqual(audit.remainingSensitiveTextMatches, []);
+  assert.equal(audit.replacedRasterObjectsVerified, 11);
+  assert.equal(audit.frameMapTargetsApplied, true);
 });
