@@ -14,7 +14,19 @@ import tempfile
 
 
 SKILL_NAME = "digital-business-ppt-components"
-FORBIDDEN_PARTS = {"source-decks", "source_decks", "work", "archive", "archives", "normalized"}
+FORBIDDEN_PARTS = {
+    "source-deck",
+    "source-decks",
+    "source-preview",
+    "source-previews",
+    "work",
+    "archive",
+    "archives",
+    "normalized",
+    "original",
+}
+PRESENTATION_SUFFIXES = {".ppt", ".pptx", ".odp"}
+ALLOWED_LIBRARY_PRESENTATIONS = {"editable-components.pptx", "page-templates.pptx"}
 AUTHORING_FILES = (
     "SKILL.md",
     "agents/openai.yaml",
@@ -103,24 +115,43 @@ def _copy_tree(source: Path, destination: Path) -> None:
     )
 
 
-def _reject_source_leaks(library: Path) -> None:
-    allowed_pptx = {"editable-components.pptx", "page-templates.pptx"}
-    for path in library.rglob("*"):
-        relative = path.relative_to(library)
-        parts = {part.lower() for part in relative.parts}
-        if parts & FORBIDDEN_PARTS:
-            raise ValueError(f"forbidden source material in library: {path}")
-        if path.is_file() and path.suffix.lower() == ".pptx" and relative.as_posix() not in allowed_pptx:
-            raise ValueError(f"forbidden source material in library: {path}")
+def _normalized_parts(relative: Path) -> set[str]:
+    return {part.lower().replace("_", "-").replace(" ", "-") for part in relative.parts}
+
+
+def _reject_source_leaks(library: Path, components: Path) -> None:
+    for root, allowed_presentations in (
+        (library, ALLOWED_LIBRARY_PRESENTATIONS),
+        (components, set()),
+    ):
+        for path in root.rglob("*"):
+            relative = path.relative_to(root)
+            if _normalized_parts(relative) & FORBIDDEN_PARTS:
+                raise ValueError(f"forbidden source material in {root.name}: {path}")
+            if (
+                path.is_file()
+                and path.suffix.lower() in PRESENTATION_SUFFIXES
+                and relative.as_posix() not in allowed_presentations
+            ):
+                raise ValueError(f"forbidden source material in {root.name}: {path}")
 
 
 def _is_global_skill_path(destination: Path) -> bool:
-    global_root = (Path.home() / ".codex" / "skills").resolve()
-    try:
-        destination.resolve().relative_to(global_root)
-        return True
-    except ValueError:
-        return False
+    global_roots = {
+        (Path.home() / ".codex" / "skills").resolve(),
+        (Path.home() / ".agents" / "skills").resolve(),
+    }
+    codex_home = os.environ.get("CODEX_HOME")
+    if codex_home:
+        global_roots.add((Path(codex_home).expanduser() / "skills").resolve())
+    resolved = destination.resolve()
+    for global_root in global_roots:
+        try:
+            resolved.relative_to(global_root)
+            return True
+        except ValueError:
+            continue
+    return False
 
 
 def _write_text(path: Path, value: str) -> None:
@@ -128,14 +159,25 @@ def _write_text(path: Path, value: str) -> None:
     path.write_text(value, encoding="utf-8", newline="\n")
 
 
+def _write_packaged_registry(source: Path, destination: Path) -> None:
+    registry = json.loads(source.read_text(encoding="utf-8"))
+    for record in registry.get("templates", []):
+        for field in ("target_module", "target_export", "target_module_export"):
+            record.pop(field, None)
+    _write_text(destination, json.dumps(registry, ensure_ascii=False, indent=2) + "\n")
+
+
 def _build_stage(project_root: Path, stage: Path) -> None:
     canonical = project_root / "skill" / SKILL_NAME
     library = project_root / "library"
     components = project_root / "components"
-    _reject_source_leaks(library)
+    _reject_source_leaks(library, components)
     for relative in AUTHORING_FILES:
         _copy_file(canonical / relative, stage / relative)
-    _copy_file(library / "component-registry.yaml", stage / "references" / "component-registry.yaml")
+    _write_packaged_registry(
+        library / "component-registry.yaml",
+        stage / "references" / "component-registry.yaml",
+    )
     _write_text(stage / "references" / "style-tokens.json", json.dumps(STYLE_TOKENS, ensure_ascii=False, indent=2) + "\n")
     _write_text(stage / "references" / "compatibility.md", COMPATIBILITY)
     for relative in LIBRARY_FILES:

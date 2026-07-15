@@ -7,6 +7,7 @@ import argparse
 import json
 from pathlib import Path, PurePosixPath
 import posixpath
+import re
 import sys
 import zipfile
 from xml.etree import ElementTree as ET
@@ -18,12 +19,20 @@ R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 EXPECTED_SHORT_DESCRIPTION = "检索并复用可编辑的数智化业务 PPT 组件与版式库"
 ALT_LIMITATION = "artifact-tool 2.8.22 does not preserve native PowerPoint cNvPr descr Alt Text"
 FORBIDDEN_PATH_PARTS = {
+    "source-deck",
     "source-decks",
-    "source_decks",
+    "source-preview",
+    "source-previews",
     "work",
     "archive",
     "archives",
     "normalized",
+    "original",
+}
+PRESENTATION_SUFFIXES = {".ppt", ".pptx", ".odp"}
+ALLOWED_PRESENTATIONS = {
+    "assets/editable-components.pptx",
+    "assets/page-templates.pptx",
 }
 FORBIDDEN_VISIBLE_TEXT = {
     "南京银行",
@@ -161,6 +170,22 @@ def _safe_registry_path(value: object) -> str | None:
     return pure.as_posix()
 
 
+def _declares_export(module_text: str, export_name: str) -> bool:
+    if not re.fullmatch(r"[A-Za-z_$][A-Za-z0-9_$]*", export_name):
+        return False
+    declaration = re.compile(
+        rf"\bexport\s+(?:async\s+)?(?:function|const|let|var|class)\s+{re.escape(export_name)}\b"
+    )
+    if declaration.search(module_text):
+        return True
+    for match in re.finditer(r"\bexport\s*\{([^}]*)\}", module_text, re.DOTALL):
+        for item in match.group(1).split(","):
+            exported = item.strip().split(" as ")[-1].strip()
+            if exported == export_name:
+                return True
+    return False
+
+
 def _validate_registry(skill_root: Path, registry: dict, decks: dict[str, tuple[list[str], list[str]]], errors: list[str]) -> None:
     components = registry.get("components")
     templates = registry.get("templates")
@@ -213,6 +238,27 @@ def _validate_registry(skill_root: Path, registry: dict, decks: dict[str, tuple[
         )
         if any(value not in note for value in expected):
             errors.append(f"speaker-note provenance mismatch for {record_id}")
+        if "component_id" in record:
+            target_module = _safe_registry_path(record.get("target_module"))
+            target_export = record.get("target_export")
+            if target_module is None or not target_module.startswith("components/"):
+                errors.append(f"unsafe component target_module for {record_id}")
+                continue
+            module_path = skill_root / "assets" / target_module
+            if not module_path.is_file():
+                errors.append(f"missing component target_module for {record_id}: {target_module}")
+                continue
+            if not isinstance(target_export, str) or not target_export:
+                errors.append(f"missing component target_export for {record_id}")
+                continue
+            module_text = module_path.read_text(encoding="utf-8")
+            if not _declares_export(module_text, target_export):
+                errors.append(f"target_export is not declared for {record_id}: {target_export}")
+            combined = record.get("target_module_export")
+            if combined != f"{target_module}#{target_export}":
+                errors.append(f"target_module_export mismatch for {record_id}")
+        elif any(field in record for field in ("target_module", "target_export", "target_module_export")):
+            errors.append(f"template has stale runtime target fields: {record_id}")
 
 
 def validate(skill_root: Path) -> dict[str, int | str]:
@@ -223,9 +269,15 @@ def validate(skill_root: Path) -> dict[str, int | str]:
             errors.append(f"missing required file: {relative}")
     for path in skill_root.rglob("*"):
         relative = path.relative_to(skill_root)
-        lowered = {part.lower() for part in relative.parts}
+        lowered = {part.lower().replace("_", "-").replace(" ", "-") for part in relative.parts}
         if lowered & FORBIDDEN_PATH_PARTS:
             errors.append(f"forbidden source material: {relative.as_posix()}")
+        if (
+            path.is_file()
+            and path.suffix.lower() in PRESENTATION_SUFFIXES
+            and relative.as_posix() not in ALLOWED_PRESENTATIONS
+        ):
+            errors.append(f"unapproved presentation asset: {relative.as_posix()}")
         name = path.name
         if any(pattern in name for pattern in FORBIDDEN_VISIBLE_TEXT):
             errors.append(f"forbidden brand/person text in path: {relative.as_posix()}")

@@ -61,6 +61,17 @@ def _rewrite_zip_member(path: Path, member: str, transform) -> None:
     replacement.replace(path)
 
 
+def _copy_project_fixture(root: Path) -> Path:
+    fixture = root / "project"
+    shutil.copytree(PROJECT_ROOT / "library", fixture / "library")
+    shutil.copytree(PROJECT_ROOT / "components", fixture / "components")
+    shutil.copytree(
+        PROJECT_ROOT / "skill" / "digital-business-ppt-components",
+        fixture / "skill" / "digital-business-ppt-components",
+    )
+    return fixture
+
+
 def test_publisher_builds_deterministic_portable_workspace_skill(tmp_path: Path) -> None:
     first = tmp_path / "first" / "digital-business-ppt-components"
     second = tmp_path / "second" / "digital-business-ppt-components"
@@ -101,6 +112,15 @@ def test_packaged_validator_accepts_the_published_copy(tmp_path: Path) -> None:
         "template_slides": 10,
         "external_relationships": 0,
     }
+    registry = json.loads(
+        (destination / "references" / "component-registry.yaml").read_text(encoding="utf-8")
+    )
+    assert all(record.get("target_module") and record.get("target_export") for record in registry["components"])
+    assert all(
+        field not in record
+        for record in registry["templates"]
+        for field in ("target_module", "target_export", "target_module_export")
+    )
 
 
 def test_packaged_validator_rejects_registry_duplicates_and_stale_paths(tmp_path: Path) -> None:
@@ -144,29 +164,22 @@ def test_packaged_validator_rejects_external_relationships(tmp_path: Path) -> No
     assert "external relationship" in result.stderr
 
 
-def test_packaged_validator_rejects_source_deck_and_person_leaks(tmp_path: Path) -> None:
+def test_packaged_validator_rejects_forbidden_source_directory(tmp_path: Path) -> None:
     destination = tmp_path / "digital-business-ppt-components"
     published = _run_publisher(destination)
     assert published.returncode == 0, published.stderr
     leaked = destination / "assets" / "source-decks"
     leaked.mkdir()
-    (leaked / "南京银行-徐小锋-original.pptx").write_bytes(b"not a deck")
+    (leaked / "source-slide.png").write_bytes(b"not an image")
 
     result = _run_validator(destination)
 
     assert result.returncode != 0
     assert "forbidden source material" in result.stderr
-    assert "forbidden brand/person text" in result.stderr
 
 
 def test_publisher_rejects_extra_source_pptx_before_copying(tmp_path: Path) -> None:
-    fixture = tmp_path / "project"
-    shutil.copytree(PROJECT_ROOT / "library", fixture / "library")
-    shutil.copytree(PROJECT_ROOT / "components", fixture / "components")
-    shutil.copytree(
-        PROJECT_ROOT / "skill" / "digital-business-ppt-components",
-        fixture / "skill" / "digital-business-ppt-components",
-    )
+    fixture = _copy_project_fixture(tmp_path)
     (fixture / "library" / "original-source-deck.pptx").write_bytes(b"forbidden")
     destination = tmp_path / "published" / "digital-business-ppt-components"
 
@@ -187,3 +200,109 @@ def test_publisher_rejects_extra_source_pptx_before_copying(tmp_path: Path) -> N
     assert result.returncode != 0
     assert "forbidden source material" in result.stderr
     assert not destination.exists()
+
+
+def test_publisher_rejects_codex_home_skills_destination(tmp_path: Path) -> None:
+    codex_home = tmp_path / "codexhome"
+    destination = codex_home / "skills" / "digital-business-ppt-components"
+    env = {**os.environ, "CODEX_HOME": str(codex_home)}
+
+    result = _run_publisher(destination, env=env)
+
+    assert result.returncode != 0
+    assert "global skill installation is forbidden" in result.stderr
+    assert not destination.exists()
+
+
+def test_publisher_rejects_source_preview_directory(tmp_path: Path) -> None:
+    fixture = _copy_project_fixture(tmp_path)
+    leaked = fixture / "library" / "previews" / "source-preview"
+    leaked.mkdir()
+    (leaked / "source-slide.png").write_bytes(b"not an image")
+    destination = tmp_path / "published" / "digital-business-ppt-components"
+
+    result = subprocess.run(
+        [sys.executable, str(PUBLISHER), "--project-root", str(fixture), "--destination", str(destination)],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+
+    assert result.returncode != 0
+    assert "forbidden source material" in result.stderr
+    assert not destination.exists()
+
+
+def test_publisher_rejects_pptx_hidden_in_component_sources(tmp_path: Path) -> None:
+    fixture = _copy_project_fixture(tmp_path)
+    (fixture / "components" / "original-source-deck.pptx").write_bytes(b"forbidden")
+    destination = tmp_path / "published" / "digital-business-ppt-components"
+
+    result = subprocess.run(
+        [sys.executable, str(PUBLISHER), "--project-root", str(fixture), "--destination", str(destination)],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+
+    assert result.returncode != 0
+    assert "forbidden source material" in result.stderr
+    assert not destination.exists()
+
+
+def test_packaged_validator_rejects_extra_pptx_outside_allowlist(tmp_path: Path) -> None:
+    destination = tmp_path / "digital-business-ppt-components"
+    published = _run_publisher(destination)
+    assert published.returncode == 0, published.stderr
+    (destination / "assets" / "original-source-deck.pptx").write_bytes(b"forbidden")
+
+    result = _run_validator(destination)
+
+    assert result.returncode != 0
+    assert "unapproved presentation asset" in result.stderr
+
+
+def test_packaged_validator_rejects_missing_component_target_module(tmp_path: Path) -> None:
+    destination = tmp_path / "digital-business-ppt-components"
+    published = _run_publisher(destination)
+    assert published.returncode == 0, published.stderr
+    (destination / "assets" / "components" / "architecture" / "business-panorama.mjs").unlink()
+
+    result = _run_validator(destination)
+
+    assert result.returncode != 0
+    assert "missing component target_module" in result.stderr
+
+
+def test_packaged_validator_rejects_undeclared_target_export(tmp_path: Path) -> None:
+    destination = tmp_path / "digital-business-ppt-components"
+    published = _run_publisher(destination)
+    assert published.returncode == 0, published.stderr
+    registry_path = destination / "references" / "component-registry.yaml"
+    registry = json.loads(registry_path.read_text(encoding="utf-8"))
+    registry["components"][0]["target_export"] = "missingRendererExport"
+    registry_path.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    result = _run_validator(destination)
+
+    assert result.returncode != 0
+    assert "target_export is not declared" in result.stderr
+
+
+def test_packaged_validator_rejects_brand_text_in_slide_xml(tmp_path: Path) -> None:
+    destination = tmp_path / "digital-business-ppt-components"
+    published = _run_publisher(destination)
+    assert published.returncode == 0, published.stderr
+    deck = destination / "assets" / "editable-components.pptx"
+
+    def inject_brand(payload: bytes) -> bytes:
+        marker = b"</a:t>"
+        assert marker in payload
+        return payload.replace(marker, "南京银行".encode("utf-8") + marker, 1)
+
+    _rewrite_zip_member(deck, "ppt/slides/slide1.xml", inject_brand)
+
+    result = _run_validator(destination)
+
+    assert result.returncode != 0
+    assert "forbidden brand/person text" in result.stderr
