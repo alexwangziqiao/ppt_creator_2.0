@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import test from "node:test";
 
 import {
@@ -12,48 +13,56 @@ import { TOKENS } from "../components/shared/tokens.mjs";
 import { loadYamlFile, parseYamlText } from "./helpers/yaml.mjs";
 
 const TEMPLATE_RECORDS = [
-  ["layout-multilayer-architecture-001", "多层能力架构", 3, "部门整体工作框架"],
-  ["layout-dual-flywheel-system-001", "双飞轮运营体系", 13, "全面打造数字化产品运营体系"],
-  ["layout-business-panorama-001", "业务全景地图", 27, "数字化产品赋能业务实践全景图"],
-  ["layout-four-stage-evolution-001", "四阶段演进路径", 29, "零售客户画像产品形态的演变进程"],
-  ["layout-multistage-operating-loop-001", "多阶段运营闭环", 47, "营销大脑——全域运营，精准触达时机"],
-  ["layout-dual-loop-mechanism-001", "双轨闭环机制", 76, "三类工作机制全面保障全行数据消费"],
-  ["layout-performance-scorecard-001", "综合经营成绩页", 15, "魔数师访问量与用户数据"],
-  ["layout-dual-target-charts-001", "双图表目标页", 18, "“数据先锋”培养计划"],
-  ["layout-ranking-group-comparison-001", "排行榜与分组对比", 25, "数字化产品与人才匹配"],
-  ["layout-detail-trend-001", "明细表与趋势曲线", 71, "产品使用次数和业务结果关联分析"],
+  ["layout-multilayer-architecture-001", "多层能力架构", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 3, "部门整体工作框架"],
+  ["layout-dual-flywheel-system-001", "双飞轮运营体系", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 13, "全面打造数字化产品运营体系"],
+  ["layout-business-panorama-001", "业务全景地图", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 27, "数字化产品赋能业务实践全景图"],
+  ["layout-four-stage-evolution-001", "四阶段演进路径", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 29, "零售客户画像产品形态的演变进程"],
+  ["layout-multistage-operating-loop-001", "多阶段运营闭环", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 47, "营销大脑——全域运营，精准触达时机"],
+  ["layout-dual-loop-mechanism-001", "双轨闭环机制", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 76, "三类工作机制全面保障全行数据消费"],
+  ["layout-performance-scorecard-001", "综合经营成绩页", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 15, "魔数师访问量与用户数据"],
+  ["layout-dual-target-charts-001", "双图表目标页", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 18, "“数据先锋”培养计划"],
+  ["layout-ranking-group-comparison-001", "排行榜与分组对比", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 25, "数字化产品与人才匹配"],
+  ["layout-detail-trend-001", "明细表与趋势曲线", "page-template", "scripts/build_page_templates.mjs", "buildPageTemplate", 71, "产品使用次数和业务结果关联分析"],
 ];
 
-const COMPONENT_SOURCES = [
-  ["frame-titlebar-blue-001", 3, "部门整体工作框架"],
-  ["frame-section-divider-001", 3, "部门整体工作框架"],
-  ["frame-conclusion-strip-001", 47, "营销大脑——全域运营，精准触达时机"],
-  ["info-number-highlight-001", 15, "魔数师访问量与用户数据"],
-  ["info-label-pill-001", 3, "部门整体工作框架"],
-  ["relation-multilayer-foundation-001", 3, "部门整体工作框架"],
-  ["relation-capability-flywheel-001", 3, "部门整体工作框架"],
-  ["relation-three-layer-architecture-001", 3, "部门整体工作框架"],
-  ["relation-dual-flywheel-001", 13, "全面打造数字化产品运营体系"],
-  ["relation-value-chain-001", 13, "全面打造数字化产品运营体系"],
-  ["relation-business-panorama-001", 27, "数字化产品赋能业务实践全景图"],
-  ["relation-four-domain-foundation-001", 27, "数字化产品赋能业务实践全景图"],
-  ["evolution-four-stage-cards-001", 29, "零售客户画像产品形态的演变进程"],
-  ["evolution-progress-arrow-001", 29, "零售客户画像产品形态的演变进程"],
-  ["process-four-stage-loop-001", 47, "营销大脑——全域运营，精准触达时机"],
-  ["process-result-strip-001", 47, "营销大脑——全域运营，精准触达时机"],
-  ["process-dual-loop-001", 76, "三类工作机制全面保障全行数据消费"],
-  ["process-loop-node-ring-001", 76, "三类工作机制全面保障全行数据消费"],
-  ["data-kpi-row-001", 15, "魔数师访问量与用户数据"],
-  ["data-year-over-year-001", 15, "魔数师访问量与用户数据"],
-  ["data-ranking-table-001", 15, "魔数师访问量与用户数据"],
-  ["data-person-score-card-001", 15, "魔数师访问量与用户数据"],
-  ["data-dual-stacked-bar-001", 18, "“数据先锋”培养计划"],
-  ["data-three-year-target-001", 18, "“数据先锋”培养计划"],
-  ["data-ranking-chart-split-001", 25, "数字化产品与人才匹配"],
-  ["data-grouped-bar-001", 25, "数字化产品与人才匹配"],
-  ["data-detail-table-001", 71, "产品使用次数和业务结果关联分析"],
-  ["data-dual-trend-001", 71, "产品使用次数和业务结果关联分析"],
+const COMPONENT_RECORDS = [
+  ["frame-titlebar-blue-001", "蓝色标题栏", "frame", "components/shared/primitives.mjs", "addTitleBar", 3, "部门整体工作框架"],
+  ["frame-section-divider-001", "章节分隔页", "frame", "components/shared/primitives.mjs", "addSectionDivider", 3, "部门整体工作框架"],
+  ["frame-conclusion-strip-001", "结论强调条", "frame", "components/shared/primitives.mjs", "addConclusionStrip", 47, "营销大脑——全域运营，精准触达时机"],
+  ["info-number-highlight-001", "数字强调卡", "information", "components/shared/primitives.mjs", "addNumberHighlight", 15, "魔数师访问量与用户数据"],
+  ["info-label-pill-001", "信息标签胶囊", "information", "components/shared/primitives.mjs", "addPill", 3, "部门整体工作框架"],
+  ["relation-multilayer-foundation-001", "多层能力底座", "architecture", "components/architecture/multilayer.mjs", "renderMultilayerFoundation", 3, "部门整体工作框架"],
+  ["relation-capability-flywheel-001", "能力建设飞轮", "architecture", "components/architecture/multilayer.mjs", "renderCapabilityFlywheel", 3, "部门整体工作框架"],
+  ["relation-three-layer-architecture-001", "三层能力架构", "architecture", "components/architecture/multilayer.mjs", "renderThreeLayerArchitecture", 3, "部门整体工作框架"],
+  ["relation-dual-flywheel-001", "双飞轮运营体系", "architecture", "components/architecture/dual-flywheel.mjs", "renderDualFlywheel", 13, "全面打造数字化产品运营体系"],
+  ["relation-value-chain-001", "价值链协同路径", "architecture", "components/architecture/dual-flywheel.mjs", "renderValueChain", 13, "全面打造数字化产品运营体系"],
+  ["relation-business-panorama-001", "业务实践全景图", "architecture", "components/architecture/business-panorama.mjs", "renderBusinessPanorama", 27, "数字化产品赋能业务实践全景图"],
+  ["relation-four-domain-foundation-001", "四域一底座架构", "architecture", "components/architecture/business-panorama.mjs", "renderFourDomainFoundation", 27, "数字化产品赋能业务实践全景图"],
+  ["evolution-four-stage-cards-001", "四阶段演进卡片", "process-evolution", "components/evolution/four-stage.mjs", "renderFourStageCards", 29, "零售客户画像产品形态的演变进程"],
+  ["evolution-progress-arrow-001", "阶段推进箭头", "process-evolution", "components/evolution/four-stage.mjs", "renderProgressArrow", 29, "零售客户画像产品形态的演变进程"],
+  ["process-four-stage-loop-001", "四阶段运营闭环", "process-evolution", "components/evolution/operating-loop.mjs", "renderFourStageLoop", 47, "营销大脑——全域运营，精准触达时机"],
+  ["process-result-strip-001", "运营结果条", "process-evolution", "components/evolution/operating-loop.mjs", "renderResultStrip", 47, "营销大脑——全域运营，精准触达时机"],
+  ["process-dual-loop-001", "双轨工作闭环", "process-evolution", "components/evolution/dual-loop.mjs", "renderDualLoop", 76, "三类工作机制全面保障全行数据消费"],
+  ["process-loop-node-ring-001", "环形节点路径", "process-evolution", "components/evolution/dual-loop.mjs", "renderLoopNodeRing", 76, "三类工作机制全面保障全行数据消费"],
+  ["data-kpi-row-001", "经营指标行", "data-operations", "components/data/performance-scorecard.mjs", "renderKpiRow", 15, "魔数师访问量与用户数据"],
+  ["data-year-over-year-001", "同比对比指标", "data-operations", "components/data/performance-scorecard.mjs", "renderYearOverYear", 15, "魔数师访问量与用户数据"],
+  ["data-ranking-table-001", "经营排行榜", "data-operations", "components/data/performance-scorecard.mjs", "renderRankingTable", 15, "魔数师访问量与用户数据"],
+  ["data-person-score-card-001", "人员成绩卡", "data-operations", "components/data/performance-scorecard.mjs", "renderPersonScoreCard", 15, "魔数师访问量与用户数据"],
+  ["data-dual-stacked-bar-001", "双堆叠柱状图", "data-operations", "components/data/target-charts.mjs", "renderDualStackedBar", 18, "“数据先锋”培养计划"],
+  ["data-three-year-target-001", "三年目标路径", "data-operations", "components/data/target-charts.mjs", "renderThreeYearTarget", 18, "“数据先锋”培养计划"],
+  ["data-ranking-chart-split-001", "排行与图表分栏", "data-operations", "components/data/ranking-comparison.mjs", "renderRankingChartSplit", 25, "数字化产品与人才匹配"],
+  ["data-grouped-bar-001", "分组柱状图", "data-operations", "components/data/ranking-comparison.mjs", "renderGroupedBar", 25, "数字化产品与人才匹配"],
+  ["data-detail-table-001", "经营明细表", "data-operations", "components/data/detail-trend.mjs", "renderDetailTable", 71, "产品使用次数和业务结果关联分析"],
+  ["data-dual-trend-001", "双序列趋势曲线", "data-operations", "components/data/detail-trend.mjs", "renderDualTrend", 71, "产品使用次数和业务结果关联分析"],
 ];
+
+const APPROVED_COMPONENT_CATEGORIES = new Set([
+  "frame",
+  "information",
+  "architecture",
+  "process-evolution",
+  "data-operations",
+]);
 
 const SOURCE_DECK_TITLE = "数据消费驱动业务增长——数智化产品赋能全行业务实践";
 const SOURCE_FILENAME = "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx";
@@ -97,11 +106,56 @@ function assertReleaseRecord(record, idKey) {
   );
 }
 
-test("Psych-backed YAML loader rejects malformed configuration", () => {
+function lockedRecord(record, idKey) {
+  return [
+    record[idKey],
+    record.name_zh,
+    record.category,
+    record.target_module,
+    record.target_export,
+    record.target_module_export,
+    record.source_slide_number,
+    record.source_slide_title,
+  ];
+}
+
+function expectedLockedRecord([
+  id,
+  name,
+  category,
+  targetModule,
+  targetExport,
+  sourceSlideNumber,
+  sourceSlideTitle,
+]) {
+  return [
+    id,
+    name,
+    category,
+    targetModule,
+    targetExport,
+    `${targetModule}#${targetExport}`,
+    sourceSlideNumber,
+    sourceSlideTitle,
+  ];
+}
+
+test("JSON/YAML-subset loader preserves concrete JSON SyntaxError failures", () => {
   assert.throws(
-    () => parseYamlText("templates:\n  - template_id: [broken\n"),
-    /YAML parse failed/,
+    () => parseYamlText('{"templates":[{"template_id":"broken",}]}'),
+    (error) => {
+      assert.ok(error instanceof SyntaxError);
+      assert.match(error.message, /JSON|position|line|column/i);
+      return true;
+    },
   );
+});
+
+test("configuration files use portable JSON syntax within YAML 1.2", async () => {
+  for (const path of ["config/first-release.yaml", "config/genericize-rules.yaml"]) {
+    const text = await readFile(path, "utf8");
+    assert.doesNotThrow(() => JSON.parse(text), `${path} must be valid JSON syntax`);
+  }
 });
 
 test("first release parses as YAML and locks exact template identities", async () => {
@@ -109,13 +163,8 @@ test("first release parses as YAML and locks exact template identities", async (
   assert.equal(manifest.version, "0.1.0");
   assert.equal(manifest.templates.length, 10);
   assert.deepEqual(
-    manifest.templates.map((record) => [
-      record.template_id,
-      record.name_zh,
-      record.source_slide_number,
-      record.source_slide_title,
-    ]),
-    TEMPLATE_RECORDS,
+    manifest.templates.map((record) => lockedRecord(record, "template_id")),
+    TEMPLATE_RECORDS.map(expectedLockedRecord),
   );
 });
 
@@ -123,12 +172,13 @@ test("first release locks exact component identities and provenance", async () =
   const manifest = await loadYamlFile("config/first-release.yaml");
   assert.equal(manifest.components.length, 28);
   assert.deepEqual(
-    manifest.components.map((record) => [
-      record.component_id,
-      record.source_slide_number,
-      record.source_slide_title,
-    ]),
-    COMPONENT_SOURCES,
+    manifest.components.map((record) => lockedRecord(record, "component_id")),
+    COMPONENT_RECORDS.map(expectedLockedRecord),
+  );
+  assert.ok(
+    manifest.components.every((record) =>
+      APPROVED_COMPONENT_CATEGORIES.has(record.category),
+    ),
   );
 });
 
