@@ -1,0 +1,286 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/6foqna",
+    "id": "6foqna",
+    "slide": 20,
+    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hkfq14fe",
+      "id": "1",
+      "name": "component:data-year-over-year-001:title",
+      "bbox": [
+        170,
+        42,
+        940,
+        56
+      ],
+      "geometry": "rect",
+      "text": "本期经营表现较对比期稳步提升",
+      "textPreview": "本期经营表现较对比期稳步提升",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "本期经营表现较对比期稳步提升"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "本期经营表现较对比期稳步提升",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "本期经营表现较对比期稳步提升",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uh4rq9gn",
+      "id": "2",
+      "name": "component:data-year-over-year-001:subtitle",
+      "bbox": [
+        170,
+        102,
+        940,
+        34
+      ],
+      "geometry": "rect",
+      "text": "单位：户 / 次",
+      "textPreview": "单位：户 / 次",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#697386",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "单位：户 / 次"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "单位：户 / 次",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#697386",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "单位：户 / 次",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#697386",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "chart",
+      "scope": "slide",
+      "aid": "ch/by987adk",
+      "id": "3",
+      "name": "component:data-year-over-year-001:chart",
+      "bbox": [
+        100,
+        158,
+        1080,
+        462
+      ],
+      "chartType": "bar"
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8fm9ozyh",
+      "id": "4",
+      "name": "catalog-label:data-year-over-year-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "同比对比指标｜data-year-over-year-001",
+      "textPreview": "同比对比指标｜data-year-over-year-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "同比对比指标｜data-year-over-year-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "同比对比指标｜data-year-over-year-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "同比对比指标｜data-year-over-year-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

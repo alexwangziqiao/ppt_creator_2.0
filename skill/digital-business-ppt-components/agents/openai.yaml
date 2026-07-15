@@ -1,0 +1,4 @@
+interface:
+  display_name: "数智化业务 PPT 组件库"
+  short_description: "检索并复用可编辑的数智化业务 PPT 组件与版式库"
+  default_prompt: "使用 $digital-business-ppt-components 为我的业务内容选择可编辑组件或整页版式。"

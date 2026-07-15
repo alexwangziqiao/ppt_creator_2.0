@@ -1,0 +1,2175 @@
+{
+  "schema_version": 1,
+  "version": "0.1.0",
+  "component_count": 28,
+  "template_count": 10,
+  "components": [
+    {
+      "component_id": "frame-titlebar-blue-001",
+      "name_zh": "蓝色标题栏",
+      "category": "frame",
+      "keywords": [
+        "标题栏",
+        "页眉"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "fill-color",
+        "logo"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderTitleBar",
+      "target_module_export": "components/shared/primitives.mjs#renderTitleBar",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/frame-titlebar-blue-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 1,
+      "layout_path": "previews/components/frame-titlebar-blue-001.layout.json",
+      "structural_fingerprint": "v2|rect:1,text:rect:1,text:roundrect:1|sha256:a6ddf79812da24a6332394948e0e7518b2d401fa3fb4ca17c367a7a6a97bd73a",
+      "visual_fingerprint": "0101000000000001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "component_id": "frame-section-divider-001",
+      "name_zh": "章节分隔页",
+      "category": "frame",
+      "keywords": [
+        "章节页",
+        "分隔"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "section-number",
+        "section-title",
+        "fill-color",
+        "logo"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderSectionDivider",
+      "target_module_export": "components/shared/primitives.mjs#renderSectionDivider",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/frame-section-divider-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 2,
+      "layout_path": "previews/components/frame-section-divider-001.layout.json",
+      "structural_fingerprint": "v2|rect:2,text:rect:3,text:roundrect:1|sha256:6e968791ba0c78d708418ccb6a1f0ff52354e3de37f9f818a01687805a1bec89",
+      "visual_fingerprint": "0000008080000008",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "component_id": "frame-conclusion-strip-001",
+      "name_zh": "结论强调条",
+      "category": "frame",
+      "keywords": [
+        "结论条",
+        "强调"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "conclusion-text",
+        "fill-color"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderConclusionStrip",
+      "target_module_export": "components/shared/primitives.mjs#renderConclusionStrip",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/frame-conclusion-strip-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 3,
+      "layout_path": "previews/components/frame-conclusion-strip-001.layout.json",
+      "structural_fingerprint": "v2|roundrect:1,text:rect:1,text:roundrect:2|sha256:d0a101e2074af4ece75ad749c1492a642ac5ee789e6223d693fd9d0f8b5cef20",
+      "visual_fingerprint": "0000000000001101",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 47,
+        "source_slide_title": "营销大脑——全域运营，精准触达时机",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 47,
+          "source_slide_title": "营销大脑——全域运营，精准触达时机",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+        }
+      ]
+    },
+    {
+      "component_id": "info-number-highlight-001",
+      "name_zh": "数字强调卡",
+      "category": "information",
+      "keywords": [
+        "数字强调",
+        "指标"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "value",
+        "unit",
+        "label",
+        "accent-color"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderNumberHighlight",
+      "target_module_export": "components/shared/primitives.mjs#renderNumberHighlight",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/info-number-highlight-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 4,
+      "layout_path": "previews/components/info-number-highlight-001.layout.json",
+      "structural_fingerprint": "v2|rect:1,roundrect:1,text:rect:4,text:roundrect:1|sha256:6d249cd889a13613a15ba6e0fcf169fcba0ee2ed0fe7e0cb800241c5b86a266b",
+      "visual_fingerprint": "00022a2e2a120001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 15,
+        "source_slide_title": "魔数师访问量与用户数据",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 15,
+          "source_slide_title": "魔数师访问量与用户数据",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+        }
+      ]
+    },
+    {
+      "component_id": "info-label-pill-001",
+      "name_zh": "信息标签胶囊",
+      "category": "information",
+      "keywords": [
+        "标签",
+        "胶囊"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "label",
+        "fill-color"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderLabelPill",
+      "target_module_export": "components/shared/primitives.mjs#renderLabelPill",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/info-label-pill-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 5,
+      "layout_path": "previews/components/info-label-pill-001.layout.json",
+      "structural_fingerprint": "v2|ellipse:1,text:roundrect:2|sha256:aed1982c8bcbac248de3f9b61d8765b2b681024e4ded5239446e861ee77c68c1",
+      "visual_fingerprint": "0040000000000001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-multilayer-foundation-001",
+      "name_zh": "多层能力底座",
+      "category": "architecture",
+      "keywords": [
+        "多层架构",
+        "能力底座"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "layer-labels",
+        "foundation-label",
+        "colors",
+        "logo"
+      ],
+      "target_module": "components/architecture/multilayer.mjs",
+      "target_export": "renderMultilayerFoundation",
+      "target_module_export": "components/architecture/multilayer.mjs#renderMultilayerFoundation",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-multilayer-foundation-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 6,
+      "layout_path": "previews/components/relation-multilayer-foundation-001.layout.json",
+      "structural_fingerprint": "v2|arrow:downarrow:1,text:roundrect:5|sha256:729b5ad4e934340998f22f7cb5e6a48541ebb6bb2d7da5b7a89194362d612c75",
+      "visual_fingerprint": "00130b0b49310101",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-capability-flywheel-001",
+      "name_zh": "能力建设飞轮",
+      "category": "architecture",
+      "keywords": [
+        "能力飞轮",
+        "循环关系"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "node-labels",
+        "center-label",
+        "colors"
+      ],
+      "target_module": "components/architecture/multilayer.mjs",
+      "target_export": "renderCapabilityFlywheel",
+      "target_module_export": "components/architecture/multilayer.mjs#renderCapabilityFlywheel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-capability-flywheel-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 7,
+      "layout_path": "previews/components/relation-capability-flywheel-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:4,text:ellipse:1,text:roundrect:5|sha256:fb65056f98b74459160695089c4c0c9ba0f770af2a9b339f47114a76732c8863",
+      "visual_fingerprint": "00042a4f0d3a1c01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-three-layer-architecture-001",
+      "name_zh": "三层能力架构",
+      "category": "architecture",
+      "keywords": [
+        "三层架构",
+        "分层能力"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "layer-labels",
+        "item-labels",
+        "colors"
+      ],
+      "target_module": "components/architecture/multilayer.mjs",
+      "target_export": "renderThreeLayerArchitecture",
+      "target_module_export": "components/architecture/multilayer.mjs#renderThreeLayerArchitecture",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-three-layer-architecture-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 8,
+      "layout_path": "previews/components/relation-three-layer-architecture-001.layout.json",
+      "structural_fingerprint": "v2|arrow:downarrow:2,text:roundrect:13|sha256:153f7bd4d1124356c2b25c3ff585da0d34c28450d3363316c52836dfddc06b3f",
+      "visual_fingerprint": "007569696d6d7561",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-dual-flywheel-001",
+      "name_zh": "双飞轮运营体系",
+      "category": "architecture",
+      "keywords": [
+        "双飞轮",
+        "运营体系"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 13,
+      "source_slide_title": "全面打造数字化产品运营体系",
+      "recommended_item_count": 8,
+      "replaceable_fields": [
+        "left-nodes",
+        "right-nodes",
+        "center-labels",
+        "colors"
+      ],
+      "target_module": "components/architecture/dual-flywheel.mjs",
+      "target_export": "renderDualFlywheel",
+      "target_module_export": "components/architecture/dual-flywheel.mjs#renderDualFlywheel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-dual-flywheel-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 9,
+      "layout_path": "previews/components/relation-dual-flywheel-001.layout.json",
+      "structural_fingerprint": "v2|arrow:leftrightarrow:1,arrow:rightarrow:8,text:ellipse:2,text:rect:1,text:roundrect:9|sha256:54e45e08b0d294058cf4c022df3830e1f8ec922e8a5c45f8162d944ff422382d",
+      "visual_fingerprint": "0723552333230001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 13,
+        "source_slide_title": "全面打造数字化产品运营体系",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 13,
+          "source_slide_title": "全面打造数字化产品运营体系",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-value-chain-001",
+      "name_zh": "价值链协同路径",
+      "category": "architecture",
+      "keywords": [
+        "价值链",
+        "协同路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 13,
+      "source_slide_title": "全面打造数字化产品运营体系",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "stage-labels",
+        "descriptions",
+        "colors"
+      ],
+      "target_module": "components/architecture/dual-flywheel.mjs",
+      "target_export": "renderValueChain",
+      "target_module_export": "components/architecture/dual-flywheel.mjs#renderValueChain",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-value-chain-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 10,
+      "layout_path": "previews/components/relation-value-chain-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:4,text:ellipse:5,text:roundrect:7|sha256:2aec3e8604c1fb5f2624e0dafebe7781b0355ed98dabfe7f63974f991b374a8d",
+      "visual_fingerprint": "00002d672b333301",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 13,
+        "source_slide_title": "全面打造数字化产品运营体系",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 13,
+          "source_slide_title": "全面打造数字化产品运营体系",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-business-panorama-001",
+      "name_zh": "业务实践全景图",
+      "category": "architecture",
+      "keywords": [
+        "业务全景",
+        "能力地图"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 27,
+      "source_slide_title": "数字化产品赋能业务实践全景图",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "domain-labels",
+        "capability-items",
+        "foundation-label",
+        "logo"
+      ],
+      "target_module": "components/architecture/business-panorama.mjs",
+      "target_export": "renderBusinessPanorama",
+      "target_module_export": "components/architecture/business-panorama.mjs#renderBusinessPanorama",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-business-panorama-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 11,
+      "layout_path": "previews/components/relation-business-panorama-001.layout.json",
+      "structural_fingerprint": "v2|connector:4,text:ellipse:1,text:roundrect:10|sha256:03d1c31b52179f6785db9199836b8b6fce423a3c1b801bf8655128a054149fa1",
+      "visual_fingerprint": "0023690c2b690333",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 27,
+        "source_slide_title": "数字化产品赋能业务实践全景图",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 27,
+          "source_slide_title": "数字化产品赋能业务实践全景图",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图"
+        }
+      ]
+    },
+    {
+      "component_id": "relation-four-domain-foundation-001",
+      "name_zh": "四域一底座架构",
+      "category": "architecture",
+      "keywords": [
+        "四大领域",
+        "共同底座"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 27,
+      "source_slide_title": "数字化产品赋能业务实践全景图",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "domain-labels",
+        "foundation-label",
+        "colors"
+      ],
+      "target_module": "components/architecture/business-panorama.mjs",
+      "target_export": "renderFourDomainFoundation",
+      "target_module_export": "components/architecture/business-panorama.mjs#renderFourDomainFoundation",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/relation-four-domain-foundation-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 12,
+      "layout_path": "previews/components/relation-four-domain-foundation-001.layout.json",
+      "structural_fingerprint": "v2|arrow:uparrow:1,text:rect:1,text:roundrect:6|sha256:07f305e4749698dbd4f5f346351ceee7e51965659e62a1ca5c6ca8083166f981",
+      "visual_fingerprint": "000055554509310b",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 27,
+        "source_slide_title": "数字化产品赋能业务实践全景图",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 27,
+          "source_slide_title": "数字化产品赋能业务实践全景图",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图"
+        }
+      ]
+    },
+    {
+      "component_id": "evolution-four-stage-cards-001",
+      "name_zh": "四阶段演进卡片",
+      "category": "process-evolution",
+      "keywords": [
+        "四阶段演进",
+        "阶段卡片"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 29,
+      "source_slide_title": "零售客户画像产品形态的演变进程",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "stage-titles",
+        "stage-descriptions",
+        "stage-icons",
+        "colors"
+      ],
+      "target_module": "components/evolution/four-stage.mjs",
+      "target_export": "renderFourStageCards",
+      "target_module_export": "components/evolution/four-stage.mjs#renderFourStageCards",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/evolution-four-stage-cards-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 13,
+      "layout_path": "previews/components/evolution-four-stage-cards-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:3,roundrect:4,text:ellipse:4,text:rect:13,text:roundrect:1|sha256:7f3450d92e70bd4d1ba6d75209048ab7103e998a6527b0ee91b03cd266d90eeb",
+      "visual_fingerprint": "0c0d555555550103",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 29,
+        "source_slide_title": "零售客户画像产品形态的演变进程",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 29,
+          "source_slide_title": "零售客户画像产品形态的演变进程",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程"
+        }
+      ]
+    },
+    {
+      "component_id": "evolution-progress-arrow-001",
+      "name_zh": "阶段推进箭头",
+      "category": "process-evolution",
+      "keywords": [
+        "推进箭头",
+        "演进路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 29,
+      "source_slide_title": "零售客户画像产品形态的演变进程",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "stage-labels",
+        "progress-label",
+        "colors"
+      ],
+      "target_module": "components/evolution/four-stage.mjs",
+      "target_export": "renderProgressArrow",
+      "target_module_export": "components/evolution/four-stage.mjs#renderProgressArrow",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/evolution-progress-arrow-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 14,
+      "layout_path": "previews/components/evolution-progress-arrow-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:2,text:ellipse:4,text:rect:6,text:roundrect:1|sha256:742cf71112802e954ae5b3b2bb88d9d6c0ab76d55b78fc2ee2cd52bc7a90ee74",
+      "visual_fingerprint": "0c0c001555080001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 29,
+        "source_slide_title": "零售客户画像产品形态的演变进程",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 29,
+          "source_slide_title": "零售客户画像产品形态的演变进程",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程"
+        }
+      ]
+    },
+    {
+      "component_id": "process-four-stage-loop-001",
+      "name_zh": "四阶段运营闭环",
+      "category": "process-evolution",
+      "keywords": [
+        "运营闭环",
+        "四阶段"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "stage-labels",
+        "node-details",
+        "colors"
+      ],
+      "target_module": "components/evolution/operating-loop.mjs",
+      "target_export": "renderFourStageLoop",
+      "target_module_export": "components/evolution/operating-loop.mjs#renderFourStageLoop",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/process-four-stage-loop-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 15,
+      "layout_path": "previews/components/process-four-stage-loop-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:4,ellipse:1,roundrect:4,text:ellipse:1,text:rect:9,text:roundrect:1|sha256:e9fb24cbfcffe1711da0e94096ab2724fb23f67c8a19cf89afd350ceb32ebf5a",
+      "visual_fingerprint": "0c0c160f0f160c01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 47,
+        "source_slide_title": "营销大脑——全域运营，精准触达时机",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 47,
+          "source_slide_title": "营销大脑——全域运营，精准触达时机",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+        }
+      ]
+    },
+    {
+      "component_id": "process-result-strip-001",
+      "name_zh": "运营结果条",
+      "category": "process-evolution",
+      "keywords": [
+        "结果条",
+        "运营成果"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "result-labels",
+        "result-values",
+        "colors"
+      ],
+      "target_module": "components/evolution/operating-loop.mjs",
+      "target_export": "renderResultStrip",
+      "target_module_export": "components/evolution/operating-loop.mjs#renderResultStrip",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/process-result-strip-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 16,
+      "layout_path": "previews/components/process-result-strip-001.layout.json",
+      "structural_fingerprint": "v2|roundrect:4,text:rect:7,text:roundrect:1|sha256:10a236bc3e32fc04ad77cd9f408f934e1ed115f1812e96407f98a7bb7f99a905",
+      "visual_fingerprint": "0c041594d6150001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 47,
+        "source_slide_title": "营销大脑——全域运营，精准触达时机",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 47,
+          "source_slide_title": "营销大脑——全域运营，精准触达时机",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+        }
+      ]
+    },
+    {
+      "component_id": "process-dual-loop-001",
+      "name_zh": "双轨工作闭环",
+      "category": "process-evolution",
+      "keywords": [
+        "双轨闭环",
+        "工作机制"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 76,
+      "source_slide_title": "三类工作机制全面保障全行数据消费",
+      "recommended_item_count": 8,
+      "replaceable_fields": [
+        "upper-nodes",
+        "lower-nodes",
+        "loop-labels",
+        "colors"
+      ],
+      "target_module": "components/evolution/dual-loop.mjs",
+      "target_export": "renderDualLoop",
+      "target_module_export": "components/evolution/dual-loop.mjs#renderDualLoop",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/process-dual-loop-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 17,
+      "layout_path": "previews/components/process-dual-loop-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:2,ellipse:10,text:rect:11,text:roundrect:1|sha256:3829af65a1f034924fc3ebdce07f327e88aceab099172665fea6f61ea23f1198",
+      "visual_fingerprint": "042b490b2b492301",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 76,
+        "source_slide_title": "三类工作机制全面保障全行数据消费",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 76,
+          "source_slide_title": "三类工作机制全面保障全行数据消费",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费"
+        }
+      ]
+    },
+    {
+      "component_id": "process-loop-node-ring-001",
+      "name_zh": "环形节点路径",
+      "category": "process-evolution",
+      "keywords": [
+        "环形节点",
+        "闭环路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 76,
+      "source_slide_title": "三类工作机制全面保障全行数据消费",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "node-labels",
+        "center-label",
+        "colors"
+      ],
+      "target_module": "components/evolution/dual-loop.mjs",
+      "target_export": "renderLoopNodeRing",
+      "target_module_export": "components/evolution/dual-loop.mjs#renderLoopNodeRing",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/process-loop-node-ring-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 18,
+      "layout_path": "previews/components/process-loop-node-ring-001.layout.json",
+      "structural_fingerprint": "v2|arrow:rightarrow:4,ellipse:1,roundrect:4,text:ellipse:1,text:rect:5,text:roundrect:1|sha256:ab0ad5a182b2d8fc6b861ae54bad3b2c01e4b13ceb45e396b0db93bd28b519cb",
+      "visual_fingerprint": "0c04060f0f161401",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 76,
+        "source_slide_title": "三类工作机制全面保障全行数据消费",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 76,
+          "source_slide_title": "三类工作机制全面保障全行数据消费",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费"
+        }
+      ]
+    },
+    {
+      "component_id": "data-kpi-row-001",
+      "name_zh": "经营指标行",
+      "category": "data-operations",
+      "keywords": [
+        "KPI",
+        "指标行"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "metrics",
+        "values",
+        "units",
+        "comparison-basis"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderKpiRow",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderKpiRow",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-kpi-row-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 19,
+      "layout_path": "previews/components/data-kpi-row-001.layout.json",
+      "structural_fingerprint": "v2|roundrect:4,text:rect:10,text:roundrect:5|sha256:8612361ac7030e988a9ba157a3dba705a2bd87f36931fcdacd937dfe311e6e9c",
+      "visual_fingerprint": "0409555555280001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 15,
+        "source_slide_title": "魔数师访问量与用户数据",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 15,
+          "source_slide_title": "魔数师访问量与用户数据",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+        }
+      ]
+    },
+    {
+      "component_id": "data-year-over-year-001",
+      "name_zh": "同比对比指标",
+      "category": "data-operations",
+      "keywords": [
+        "同比",
+        "指标对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "categories",
+        "current-values",
+        "comparison-values",
+        "units"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderYearOverYear",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderYearOverYear",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-year-over-year-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 20,
+      "layout_path": "previews/components/data-year-over-year-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:1|sha256:3b775267a61a6085b70dba26f359d7ba58bd5bc77e6d1325eb8cb648cb640e63",
+      "visual_fingerprint": "1608888c4c2f2b01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 15,
+        "source_slide_title": "魔数师访问量与用户数据",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 15,
+          "source_slide_title": "魔数师访问量与用户数据",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+        }
+      ]
+    },
+    {
+      "component_id": "data-ranking-table-001",
+      "name_zh": "经营排行榜",
+      "category": "data-operations",
+      "keywords": [
+        "经营排行",
+        "排行榜"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "rank-labels",
+        "names",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderRankingTable",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderRankingTable",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-ranking-table-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 21,
+      "layout_path": "previews/components/data-ranking-table-001.layout.json",
+      "structural_fingerprint": "v2|table:1,text:rect:2,text:roundrect:1|sha256:5a8da1e0f59c62583b0903a531df034c5ec3a53278d20e8b614d17cef36aabe9",
+      "visual_fingerprint": "0c0b0b2525252501",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 15,
+        "source_slide_title": "魔数师访问量与用户数据",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 15,
+          "source_slide_title": "魔数师访问量与用户数据",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+        }
+      ]
+    },
+    {
+      "component_id": "data-person-score-card-001",
+      "name_zh": "人员成绩卡",
+      "category": "data-operations",
+      "keywords": [
+        "人员卡",
+        "成绩卡"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "image-slot",
+        "name",
+        "role",
+        "metrics"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderPersonScoreCard",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderPersonScoreCard",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-person-score-card-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 22,
+      "layout_path": "previews/components/data-person-score-card-001.layout.json",
+      "structural_fingerprint": "v2|image:1,roundrect:4,text:rect:13,text:roundrect:2|sha256:3c082c674893e9485335b7649d09d3d2e1f4e4b262ca638dd527973f393cf913",
+      "visual_fingerprint": "060c515155518001",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 15,
+        "source_slide_title": "魔数师访问量与用户数据",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 15,
+          "source_slide_title": "魔数师访问量与用户数据",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+        }
+      ],
+      "alt_text": "可替换人物图片占位符",
+      "compatibility_limitation": "artifact-tool 2.8.22 exporter limitation: PowerPoint p:cNvPr descr/alt text is not preserved; image-slot semantics are carried by the embedded neutral SVG <title>/<desc>, the named image-slot object, a visible native label, and registry alt_text."
+    },
+    {
+      "component_id": "data-dual-stacked-bar-001",
+      "name_zh": "双堆叠柱状图",
+      "category": "data-operations",
+      "keywords": [
+        "堆叠柱状图",
+        "目标对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 18,
+      "source_slide_title": "“数据先锋”培养计划",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "categories",
+        "series",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/target-charts.mjs",
+      "target_export": "renderDualStackedBar",
+      "target_module_export": "components/data/target-charts.mjs#renderDualStackedBar",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-dual-stacked-bar-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 23,
+      "layout_path": "previews/components/data-dual-stacked-bar-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:1|sha256:e4fcb6488502fcbf0f818e26920327f12d2aafc0f837cc05341056b4a2798512",
+      "visual_fingerprint": "0648434b2b2b2b01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 18,
+        "source_slide_title": "“数据先锋”培养计划",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 18,
+          "source_slide_title": "“数据先锋”培养计划",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划"
+        }
+      ]
+    },
+    {
+      "component_id": "data-three-year-target-001",
+      "name_zh": "三年目标路径",
+      "category": "data-operations",
+      "keywords": [
+        "三年目标",
+        "目标路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 18,
+      "source_slide_title": "“数据先锋”培养计划",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "years",
+        "target-values",
+        "units",
+        "annotations"
+      ],
+      "target_module": "components/data/target-charts.mjs",
+      "target_export": "renderThreeYearTarget",
+      "target_module_export": "components/data/target-charts.mjs#renderThreeYearTarget",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-three-year-target-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 24,
+      "layout_path": "previews/components/data-three-year-target-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:4|sha256:bdf056b0ac0aef7ffd89d80d879b06f444f3413aa17d52c92b7eff13632bf7ba",
+      "visual_fingerprint": "0e08430c202b2901",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 18,
+        "source_slide_title": "“数据先锋”培养计划",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 18,
+          "source_slide_title": "“数据先锋”培养计划",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划"
+        }
+      ]
+    },
+    {
+      "component_id": "data-ranking-chart-split-001",
+      "name_zh": "排行与图表分栏",
+      "category": "data-operations",
+      "keywords": [
+        "排行图表",
+        "分栏对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 25,
+      "source_slide_title": "数字化产品与人才匹配",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "rank-data",
+        "chart-data",
+        "categories",
+        "units"
+      ],
+      "target_module": "components/data/ranking-comparison.mjs",
+      "target_export": "renderRankingChartSplit",
+      "target_module_export": "components/data/ranking-comparison.mjs#renderRankingChartSplit",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-ranking-chart-split-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 25,
+      "layout_path": "previews/components/data-ranking-chart-split-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,table:1,text:rect:2,text:roundrect:1|sha256:e8a91aaf977db75392bb1a8cea389cb1828edc62aea9f5734ed6ee1a52d35b2a",
+      "visual_fingerprint": "1618336367666701",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 25,
+        "source_slide_title": "数字化产品与人才匹配",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 25,
+          "source_slide_title": "数字化产品与人才匹配",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配"
+        }
+      ]
+    },
+    {
+      "component_id": "data-grouped-bar-001",
+      "name_zh": "分组柱状图",
+      "category": "data-operations",
+      "keywords": [
+        "分组柱状图",
+        "业务对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 25,
+      "source_slide_title": "数字化产品与人才匹配",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "categories",
+        "series",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/ranking-comparison.mjs",
+      "target_export": "renderGroupedBar",
+      "target_module_export": "components/data/ranking-comparison.mjs#renderGroupedBar",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-grouped-bar-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 26,
+      "layout_path": "previews/components/data-grouped-bar-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:1|sha256:3b775267a61a6085b70dba26f359d7ba58bd5bc77e6d1325eb8cb648cb640e63",
+      "visual_fingerprint": "160c424a6b2b2b01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 25,
+        "source_slide_title": "数字化产品与人才匹配",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 25,
+          "source_slide_title": "数字化产品与人才匹配",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配"
+        }
+      ]
+    },
+    {
+      "component_id": "data-detail-table-001",
+      "name_zh": "经营明细表",
+      "category": "data-operations",
+      "keywords": [
+        "明细表",
+        "经营数据"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 71,
+      "source_slide_title": "产品使用次数和业务结果关联分析",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "columns",
+        "rows",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/detail-trend.mjs",
+      "target_export": "renderDetailTable",
+      "target_module_export": "components/data/detail-trend.mjs#renderDetailTable",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-detail-table-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 27,
+      "layout_path": "previews/components/data-detail-table-001.layout.json",
+      "structural_fingerprint": "v2|table:1,text:rect:2,text:roundrect:1|sha256:d46bb24f845fd39e99919ac4b4bc9dde910e8f8207d6084f8f9d8592fdf9041a",
+      "visual_fingerprint": "2709552b2b2b2b01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 71,
+        "source_slide_title": "产品使用次数和业务结果关联分析",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 71,
+          "source_slide_title": "产品使用次数和业务结果关联分析",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析"
+        }
+      ]
+    },
+    {
+      "component_id": "data-dual-trend-001",
+      "name_zh": "双序列趋势曲线",
+      "category": "data-operations",
+      "keywords": [
+        "趋势曲线",
+        "双序列"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 71,
+      "source_slide_title": "产品使用次数和业务结果关联分析",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "categories",
+        "series",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/detail-trend.mjs",
+      "target_export": "renderDualTrend",
+      "target_module_export": "components/data/detail-trend.mjs#renderDualTrend",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/components/data-dual-trend-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "editable-components.pptx",
+      "deck_slide_number": 28,
+      "layout_path": "previews/components/data-dual-trend-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:1|sha256:e4fab1016e16e7a3fb5faaeecb018c6aa8f990db8e8a06ff391e1c03dd5dcce6",
+      "visual_fingerprint": "0e0c410337404d01",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 71,
+        "source_slide_title": "产品使用次数和业务结果关联分析",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 71,
+          "source_slide_title": "产品使用次数和业务结果关联分析",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析"
+        }
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "template_id": "layout-multilayer-architecture-001",
+      "name_zh": "多层能力架构",
+      "category": "page-template",
+      "keywords": [
+        "多层架构",
+        "能力底座"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-01.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 1,
+      "layout_path": "layouts/templates/layout-multilayer-architecture-001.layout.json",
+      "structural_fingerprint": "v2|arc:2,custom:19,ellipse:16,homeplate:11,image:6,rect:1,straightconnector1:3,text:rect:33,text:round2diagrect:2,text:roundrect:5|sha256:aeb6ce88c8ca4a13c778581a77c04cf5dd08f48e1cc2fa1fdb64f8d6139e11e9",
+      "visual_fingerprint": "c80d11a8aa3baa17",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 3,
+        "source_slide_title": "部门整体工作框架",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 3,
+          "source_slide_title": "部门整体工作框架",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-dual-flywheel-system-001",
+      "name_zh": "双飞轮运营体系",
+      "category": "page-template",
+      "keywords": [
+        "双飞轮",
+        "运营体系"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 13,
+      "source_slide_title": "全面打造数字化产品运营体系",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-02.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 2,
+      "layout_path": "layouts/templates/layout-dual-flywheel-system-001.layout.json",
+      "structural_fingerprint": "v2|custom:29,ellipse:19,rect:5,roundrect:4,straightconnector1:8,text:rect:37,text:roundrect:16|sha256:7f99db38969f1dbeca097020301a632348103eb40ac0e8933db41bc732405216",
+      "visual_fingerprint": "5227575567676763",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 13,
+        "source_slide_title": "全面打造数字化产品运营体系",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 13,
+          "source_slide_title": "全面打造数字化产品运营体系",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-business-panorama-001",
+      "name_zh": "业务全景地图",
+      "category": "page-template",
+      "keywords": [
+        "业务全景",
+        "能力地图"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 27,
+      "source_slide_title": "数字化产品赋能业务实践全景图",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-03.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 3,
+      "layout_path": "layouts/templates/layout-business-panorama-001.layout.json",
+      "structural_fingerprint": "v2|arrow:leftarrow:2,image:7,roundrect:11,snip1rect:2,table:4,text:rect:22,text:roundrect:4|sha256:085fb721158f664b088e0a28af7e19f97d900ae32b97c4ad2e266e1194acbe92",
+      "visual_fingerprint": "4c1f5555553d6b8a",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 27,
+        "source_slide_title": "数字化产品赋能业务实践全景图",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 27,
+          "source_slide_title": "数字化产品赋能业务实践全景图",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-four-stage-evolution-001",
+      "name_zh": "四阶段演进路径",
+      "category": "page-template",
+      "keywords": [
+        "四阶段",
+        "演进路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 29,
+      "source_slide_title": "零售客户画像产品形态的演变进程",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-04.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 4,
+      "layout_path": "layouts/templates/layout-four-stage-evolution-001.layout.json",
+      "structural_fingerprint": "v2|custom:3,ellipse:3,image:7,rect:2,roundrect:10,text:homeplate:1,text:rect:38,text:roundrect:13,trapezoid:2|sha256:58b57d27ad93ca637774bc9a0a90d83d245f96cbc42f241a6aa1425a189b6df4",
+      "visual_fingerprint": "d855555555590103",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 29,
+        "source_slide_title": "零售客户画像产品形态的演变进程",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 29,
+          "source_slide_title": "零售客户画像产品形态的演变进程",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-multistage-operating-loop-001",
+      "name_zh": "多阶段运营闭环",
+      "category": "page-template",
+      "keywords": [
+        "运营闭环",
+        "精准触达"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-05.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 5,
+      "layout_path": "layouts/templates/layout-multistage-operating-loop-001.layout.json",
+      "structural_fingerprint": "v2|bentconnector3:2,custom:4,image:6,rect:12,roundrect:4,straightconnector1:6,text:flowchartprocess:2,text:rect:23,text:roundrect:4,trapezoid:1|sha256:035387573e620ee05fb1b31f971c5f0813295db70a72d8352c91bf36ec261d69",
+      "visual_fingerprint": "602b555959595555",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 47,
+        "source_slide_title": "营销大脑——全域运营，精准触达时机",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 47,
+          "source_slide_title": "营销大脑——全域运营，精准触达时机",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-dual-loop-mechanism-001",
+      "name_zh": "双轨闭环机制",
+      "category": "page-template",
+      "keywords": [
+        "双轨闭环",
+        "工作机制"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 76,
+      "source_slide_title": "三类工作机制全面保障全行数据消费",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-06.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 6,
+      "layout_path": "layouts/templates/layout-dual-loop-mechanism-001.layout.json",
+      "structural_fingerprint": "v2|custom:4,ellipse:2,rect:4,straightconnector1:7,text:ellipse:8,text:rect:28|sha256:04f18ec067a2012c20fd9cd3e9c0ba07e185ab2fb0cd273e8926a4285c15c0a2",
+      "visual_fingerprint": "4c4dc9498949c949",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 76,
+        "source_slide_title": "三类工作机制全面保障全行数据消费",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 76,
+          "source_slide_title": "三类工作机制全面保障全行数据消费",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-performance-scorecard-001",
+      "name_zh": "综合经营成绩页",
+      "category": "page-template",
+      "keywords": [
+        "经营成绩",
+        "指标排行"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-07.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 7,
+      "layout_path": "layouts/templates/layout-performance-scorecard-001.layout.json",
+      "structural_fingerprint": "v2|custom:1,image:2,rect:2,roundrect:6,straightconnector1:4,table:2,text:rect:27,text:roundrect:11,text:wedgeroundrectcallout:8|sha256:61572998f111ac2237403fe033afab58ca50d77bb0883e29c5f586c9fb1e87c8",
+      "visual_fingerprint": "56372a35355a5d55",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 15,
+        "source_slide_title": "魔数师访问量与用户数据",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 15,
+          "source_slide_title": "魔数师访问量与用户数据",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-dual-target-charts-001",
+      "name_zh": "双图表目标页",
+      "category": "page-template",
+      "keywords": [
+        "目标图表",
+        "培养计划"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 18,
+      "source_slide_title": "“数据先锋”培养计划",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-08.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 8,
+      "layout_path": "layouts/templates/layout-dual-target-charts-001.layout.json",
+      "structural_fingerprint": "v2|chart:2,rect:2,roundrect:6,straightconnector1:4,text:rect:22,text:roundrect:6|sha256:742fdc2e0f4a4bf8dae208183ce8351688afd01fb3bbc896542b3529cea0f79f",
+      "visual_fingerprint": "c8298d671177d3d2",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 18,
+        "source_slide_title": "“数据先锋”培养计划",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 18,
+          "source_slide_title": "“数据先锋”培养计划",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-ranking-group-comparison-001",
+      "name_zh": "排行榜与分组对比",
+      "category": "page-template",
+      "keywords": [
+        "排行榜",
+        "分组对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 25,
+      "source_slide_title": "数字化产品与人才匹配",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-09.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 9,
+      "layout_path": "layouts/templates/layout-ranking-group-comparison-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:1|sha256:7942b68ba06ba1cd9cdb1ded6436db384f59f52a248dcf41a85f0d890ce0dced",
+      "visual_fingerprint": "e02d737555454567",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 25,
+        "source_slide_title": "数字化产品与人才匹配",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 25,
+          "source_slide_title": "数字化产品与人才匹配",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配"
+        }
+      ]
+    },
+    {
+      "template_id": "layout-detail-trend-001",
+      "name_zh": "明细表与趋势曲线",
+      "category": "page-template",
+      "keywords": [
+        "明细表",
+        "趋势曲线"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 71,
+      "source_slide_title": "产品使用次数和业务结果关联分析",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "previews/templates/slide-10.png",
+      "status": "selected",
+      "introduced_in": "0.1.0",
+      "version": "0.1.0",
+      "deck_path": "page-templates.pptx",
+      "deck_slide_number": 10,
+      "layout_path": "layouts/templates/layout-detail-trend-001.layout.json",
+      "structural_fingerprint": "v2|chart:1,straightconnector1:2,table:1,text:rect:4|sha256:4573bb8e8ef078eb7b57619d6ad7f996a858ec6b86d2e119cf235c3903224cee",
+      "visual_fingerprint": "7676e2ece3e0e6ea",
+      "provenance": {
+        "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+        "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+        "source_slide_number": 71,
+        "source_slide_title": "产品使用次数和业务结果关联分析",
+        "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+        "import_batch": "2026-07-15",
+        "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析"
+      },
+      "provenance_label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析",
+      "provenance_history": [
+        {
+          "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+          "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+          "source_slide_number": 71,
+          "source_slide_title": "产品使用次数和业务结果关联分析",
+          "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+          "import_batch": "2026-07-15",
+          "label": "来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析"
+        }
+      ]
+    }
+  ]
+}
