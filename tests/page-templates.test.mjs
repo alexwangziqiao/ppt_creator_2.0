@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
-import { access, readFile, stat } from "node:fs/promises";
+import { access, mkdtemp, readFile, rm, stat } from "node:fs/promises";
 import { execFile } from "node:child_process";
 import { createRequire } from "node:module";
+import os from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -52,6 +53,13 @@ test("validated frame map uses approved native slide duplication contract", asyn
   }
   assert.equal(frameMap.globalEditTargets.length, 1);
   assert.equal(frameMap.globalEditTargets[0].targetKind, "master-image");
+
+  const bottomLabel = frameMap.outputSlides[5].editTargets.find(
+    (target) => target.targetId === "sh/jyhcbqd4",
+  );
+  assert.equal(bottomLabel.action, "rewrite-text-frame");
+  assert.equal(bottomLabel.payload.text, "纵向：联动");
+  assert.ok(bottomLabel.payload.frame.top + bottomLabel.payload.frame.height <= 716);
 });
 
 test("builder has no broad numeric scaling or whole-slide edit bypass", async () => {
@@ -118,4 +126,36 @@ test("artifact-tool independently reimports the exported ten-slide deck", async 
     },
   );
   assert.deepEqual(JSON.parse(stdout), { slideCount: 10 });
+});
+
+test("a complete portable build leaves no output inspect sidecar", async () => {
+  const scratch = await mkdtemp(path.join(os.tmpdir(), "page-template-build-"));
+  const output = path.join(scratch, "library", "page-templates.pptx");
+  const workspace = path.join(scratch, "workspace");
+  const workspaceRequire = createRequire(
+    path.resolve("work/page-templates/package.json"),
+  );
+  const artifactModule = pathToFileURL(
+    workspaceRequire.resolve("@oai/artifact-tool"),
+  ).href;
+  try {
+    await execFileAsync(
+      process.execPath,
+      [
+        "scripts/build_page_templates.mjs",
+        "--input", "work/normalized/normalized.pptx",
+        "--config", "config/first-release.yaml",
+        "--rules", "config/genericize-rules.yaml",
+        "--frame-map", "work/page-templates/template-frame-map.json",
+        "--output", output,
+        "--workspace", workspace,
+        "--artifact-tool-module", artifactModule,
+      ],
+      { maxBuffer: 4 * 1024 * 1024 },
+    );
+    await access(output);
+    await assert.rejects(access(`${output}.inspect.ndjson`), { code: "ENOENT" });
+  } finally {
+    await rm(scratch, { recursive: true, force: true });
+  }
 });
