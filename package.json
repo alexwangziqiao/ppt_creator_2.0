@@ -1,0 +1,10 @@
+{
+  "name": "ppt-components",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:node": "node --test",
+    "test:all": "python3 -m pytest && npm run test:node"
+  }
+}
