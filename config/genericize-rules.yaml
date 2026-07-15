@@ -1,0 +1,8 @@
+remove_text_patterns:
+  - 南京银行
+  - 徐小锋
+  - 数据消费驱动业务增长
+remove_top_right_brand_zone: true
+replace_portraits_with: image-slot
+replace_business_values_with: example-data
+optional_logo_slot: true
