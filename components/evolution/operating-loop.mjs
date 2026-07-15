@@ -48,7 +48,7 @@ export function renderFourStageLoop(slide, options = {}) {
     fill: index === 3 ? colors.accent : colors.primary,
   }));
 
-  f.addText("center", {
+  addStrictText(f, "center", {
     text: options.centerLabel ?? "运营中枢",
     position: { left: 500, top: 282, width: 280, height: 156 },
     geometry: "ellipse",
@@ -56,7 +56,7 @@ export function renderFourStageLoop(slide, options = {}) {
     fontSize: 28,
     color: colors.white,
     bold: true,
-  });
+  }, "operating loop center label");
   labels.forEach((label, index) => {
     const position = nodePositions[index];
     f.addShape(`node:${index + 1}:card`, {

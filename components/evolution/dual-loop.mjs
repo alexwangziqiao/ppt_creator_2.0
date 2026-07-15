@@ -124,7 +124,7 @@ export function renderLoopNodeRing(slide, options = {}) {
     position,
     fill: index === 3 ? colors.accent : colors.primary,
   }));
-  f.addText("center", {
+  addStrictText(f, "center", {
     text: options.centerLabel ?? "持续运营",
     position: { left: 500, top: 258, width: 280, height: 204 },
     geometry: "ellipse",
@@ -132,7 +132,7 @@ export function renderLoopNodeRing(slide, options = {}) {
     fontSize: 30,
     color: colors.white,
     bold: true,
-  });
+  }, "ring center label");
   labels.forEach((label, index) => {
     const position = positions[index];
     f.addShape(`node:${index + 1}:card`, {

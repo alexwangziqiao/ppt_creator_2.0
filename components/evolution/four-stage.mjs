@@ -50,14 +50,14 @@ export function renderFourStageCards(slide, options = {}) {
       line: { style: "solid", fill: index === 3 ? colors.accent : colors.border, width: 2 },
       shadow: "shadow-sm",
     });
-    f.addText(`node:${index + 1}:number`, {
+    addStrictText(f, `node:${index + 1}:number`, {
       text: String(index + 1).padStart(2, "0"),
-      position: { left: left + 18, top: 168, width: 48, height: 30 },
+      position: { left: left + 18, top: 166, width: 58, height: 36 },
       fontSize: TOKENS.fontSizes.body,
       color: index === 3 ? colors.accent : colors.primary,
       bold: true,
       alignment: "left",
-    });
+    }, `stage ${index + 1} number`);
     addStrictText(f, `node:${index + 1}:stage-title:text`, {
       text: title,
       position: { left: left + 24, top: 216, width: cardWidth - 48, height: 46 },
@@ -65,7 +65,7 @@ export function renderFourStageCards(slide, options = {}) {
       color: colors.darkBlue,
       bold: true,
     }, `stage ${index + 1} title`);
-    f.addText(`node:${index + 1}:icon`, {
+    addStrictText(f, `node:${index + 1}:icon`, {
       text: icons[index],
       position: { left: left + 82, top: 286, width: 96, height: 96 },
       geometry: "ellipse",
@@ -73,7 +73,7 @@ export function renderFourStageCards(slide, options = {}) {
       fontSize: 28,
       color: colors.white,
       bold: true,
-    });
+    }, `stage ${index + 1} icon`);
     f.addText(`node:${index + 1}:description`, {
       text: descriptions[index],
       position: { left: left + 28, top: 414, width: cardWidth - 56, height: 92 },
@@ -105,7 +105,7 @@ export function renderProgressArrow(slide, options = {}) {
 
   labels.forEach((label, index) => {
     const left = 116 + index * 264;
-    f.addText(`node:${index + 1}:number`, {
+    addStrictText(f, `node:${index + 1}:number`, {
       text: String(index + 1),
       position: { left, top: 304, width: 70, height: 70 },
       geometry: "ellipse",
@@ -113,7 +113,7 @@ export function renderProgressArrow(slide, options = {}) {
       fontSize: 24,
       color: colors.primary,
       bold: true,
-    });
+    }, `stage ${index + 1} number`);
     addStrictText(f, `node:${index + 1}:stage-title:text`, {
       text: label,
       position: { left: left + 82, top: 312, width: 150, height: 54 },

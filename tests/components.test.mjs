@@ -643,45 +643,114 @@ test("all twelve renderers map every hyphenated manifest field to a tested camel
 
 test("process renderers reject invalid stage counts and unsafe one-line headings", async () => {
   const { Presentation } = await loadArtifactTool();
-  const { renderFourStageCards } = await import("../components/evolution/four-stage.mjs");
-  const { renderDualLoop } = await import("../components/evolution/dual-loop.mjs");
+  const {
+    renderFourStageCards,
+    renderProgressArrow,
+  } = await import("../components/evolution/four-stage.mjs");
+  const {
+    renderFourStageLoop,
+    renderResultStrip,
+  } = await import("../components/evolution/operating-loop.mjs");
+  const {
+    renderDualLoop,
+    renderLoopNodeRing,
+  } = await import("../components/evolution/dual-loop.mjs");
   const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const slide = () => presentation.slides.add();
+
+  function assertRejectsCounts(renderer, optionKey, validItems, invalidCounts, exactCount) {
+    for (const count of invalidCounts) {
+      assert.throws(
+        () => renderer(slide(), { [optionKey]: validItems.slice(0, count) }),
+        new RegExp(`exactly ${exactCount}`),
+        `${renderer.name} must reject ${optionKey} length ${count}`,
+      );
+    }
+  }
+
+  const fiveStages = ["一", "二", "三", "四", "五"];
+  assertRejectsCounts(renderFourStageCards, "stageTitles", fiveStages, [2, 3, 5], 4);
+  assertRejectsCounts(renderProgressArrow, "stageLabels", fiveStages, [2, 3, 5], 4);
+  assertRejectsCounts(renderFourStageLoop, "stageLabels", fiveStages, [2, 3, 5], 4);
+  assertRejectsCounts(renderLoopNodeRing, "nodeLabels", fiveStages, [2, 3, 5], 4);
+
+  const validUpper = ["感知", "分析", "决策", "执行"];
+  const validLower = ["反馈", "学习", "优化", "复盘"];
+  for (const count of [3, 5]) {
+    assert.throws(
+      () => renderDualLoop(slide(), {
+        upperNodes: [...validUpper, "协同"].slice(0, count),
+        lowerNodes: validLower,
+      }),
+      /upper.*exactly 4/,
+    );
+    assert.throws(
+      () => renderDualLoop(slide(), {
+        upperNodes: validUpper,
+        lowerNodes: [...validLower, "沉淀"].slice(0, count),
+      }),
+      /lower.*exactly 4/,
+    );
+  }
+  for (const count of [1, 3]) {
+    assert.throws(
+      () => renderDualLoop(slide(), {
+        upperNodes: validUpper,
+        lowerNodes: validLower,
+        loopLabels: ["经营闭环", "能力闭环", "协同闭环"].slice(0, count),
+      }),
+      /loopLabels.*exactly 2/,
+    );
+  }
+
+  const resultLabels = ["覆盖", "响应", "转化", "沉淀"];
+  const resultValues = ["85%", "72%", "36%", "24%"];
+  for (const count of [2, 4]) {
+    assert.throws(
+      () => renderResultStrip(slide(), {
+        resultLabels: resultLabels.slice(0, count),
+        resultValues: resultValues.slice(0, 3),
+      }),
+      /resultLabels.*exactly 3/,
+    );
+    assert.throws(
+      () => renderResultStrip(slide(), {
+        resultLabels: resultLabels.slice(0, 3),
+        resultValues: resultValues.slice(0, count),
+      }),
+      /resultValues.*exactly 3/,
+    );
+  }
 
   assert.throws(
-    () => renderFourStageCards(presentation.slides.add(), { stages: ["一", "二"] }),
-    /exactly 4/,
-  );
-  assert.throws(
-    () => renderFourStageCards(presentation.slides.add(), {
+    () => renderFourStageCards(slide(), {
       stageTitles: ["这是一段明显无法在阶段标题框中保持单行显示的超长标题", "二", "三", "四"],
     }),
     /single line/,
   );
   assert.throws(
-    () => renderFourStageCards(presentation.slides.add(), {
+    () => renderFourStageCards(slide(), {
       stageTitles: ["一", "二", "三", "四"],
       titleFontSize: TOKENS.fontSizes.minimum - 1,
     }),
     /minimum font size/,
   );
   assert.throws(
-    () => renderDualLoop(presentation.slides.add(), {
-      upper: ["感知", "分析", "决策"],
-      lower: ["反馈", "学习", "优化", "复盘"],
+    () => renderFourStageCards(slide(), {
+      stageIcons: ["这是一段无法作为单行图标显示的超长文字", "察", "策", "优"],
     }),
-    /upper.*exactly 4/,
+    /single line/,
   );
   assert.throws(
-    () => renderDualLoop(presentation.slides.add(), {
-      upper: ["感知", "分析", "决策", "执行"],
-      lower: ["反馈", "学习", "优化"],
+    () => renderLoopNodeRing(slide(), {
+      centerLabel: "这是一段无法在环形中心保持单行显示的超长文字内容",
     }),
-    /lower.*exactly 4/,
+    /single line/,
   );
 
-  const result = renderDualLoop(presentation.slides.add(), {
-    upper: ["感知", "分析", "决策", "执行"],
-    lower: ["反馈", "学习", "优化", "复盘"],
+  const result = renderDualLoop(slide(), {
+    upper: validUpper,
+    lower: validLower,
   });
   assert.equal(result.objectNames.filter((name) => name.includes(":node:")).length, 8);
 });
@@ -727,12 +796,12 @@ test("six process and evolution manifest renderers create native previews with s
         `${record.component_id} connectors must be authored before nodes`,
       );
     }
-    const componentTitle = layout.elements.find((element) => element.name.endsWith(":title"));
-    assert.equal(componentTitle?.textLayout?.lineCount, 1, `${record.component_id} title must remain on one line`);
-    assert.ok(componentTitle?.resolvedFontSize >= TOKENS.fontSizes.minimum, `${record.component_id} title fell below the minimum font size`);
-    for (const title of layout.elements.filter((element) => element.name.includes(":stage-title:") || element.name.includes(":node-title:"))) {
-      assert.equal(title.textLayout?.lineCount, 1, `${title.name} must remain on one line`);
-      assert.ok(title.resolvedFontSize >= TOKENS.fontSizes.minimum, `${title.name} fell below the minimum font size`);
+    const singleLineLabels = layout.elements.filter(
+      (element) => element.text && !/:(description|detail)$/u.test(element.name),
+    );
+    for (const label of singleLineLabels) {
+      assert.equal(label.textLayout?.lineCount, 1, `${label.name} must remain on one line`);
+      assert.ok(label.resolvedFontSize >= TOKENS.fontSizes.minimum, `${label.name} fell below the minimum font size`);
     }
   }
 });
