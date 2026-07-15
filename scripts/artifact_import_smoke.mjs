@@ -21,7 +21,9 @@ async function main() {
     return;
   }
 
-  const { FileBlob, PresentationFile } = await import("@oai/artifact-tool");
+  const artifactToolModule =
+    process.env.ARTIFACT_TOOL_MODULE || "@oai/artifact-tool";
+  const { FileBlob, PresentationFile } = await import(artifactToolModule);
   const presentation = await PresentationFile.importPptx(
     await FileBlob.load(input),
   );

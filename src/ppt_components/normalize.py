@@ -1,12 +1,10 @@
 import os
 from pathlib import Path
-import re
 import subprocess
 import tempfile
 import zipfile
 
-
-_SLIDE_PART = re.compile(r"ppt/slides/slide\d+\.xml")
+from ppt_components.scan import presentation_slide_names
 
 
 def _validate_zip(path: Path, label: str) -> None:
@@ -16,12 +14,16 @@ def _validate_zip(path: Path, label: str) -> None:
         raise ValueError(f"{label} is empty: {path}")
     if not zipfile.is_zipfile(path):
         raise ValueError(f"{label} is not a ZIP package: {path}")
+    with zipfile.ZipFile(path) as package:
+        bad_member = package.testzip()
+    if bad_member is not None:
+        raise ValueError(f"{label} CRC check failed for entry: {bad_member}")
 
 
 def _slide_count(path: Path, label: str) -> int:
     _validate_zip(path, label)
     with zipfile.ZipFile(path) as package:
-        count = sum(bool(_SLIDE_PART.fullmatch(name)) for name in package.namelist())
+        count = len(presentation_slide_names(package))
     if count == 0:
         raise ValueError(f"{label} does not contain any slides: {path}")
     return count

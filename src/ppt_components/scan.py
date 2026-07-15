@@ -39,7 +39,7 @@ def _slide_number(name: str) -> int:
     return int(match.group(1))
 
 
-def _ordered_slide_names(package: ZipFile) -> list[str]:
+def presentation_slide_names(package: ZipFile) -> list[str]:
     package_names = set(package.namelist())
     required_parts = (
         "ppt/presentation.xml",
@@ -191,7 +191,7 @@ def _bounds(slide: ET.Element) -> list[dict[str, int | str]]:
 
 def scan_deck(pptx: Path) -> dict[str, object]:
     with ZipFile(Path(pptx)) as package:
-        slide_names = _ordered_slide_names(package)
+        slide_names = presentation_slide_names(package)
 
         slides: list[dict[str, object]] = []
         for number, slide_name in enumerate(slide_names, start=1):

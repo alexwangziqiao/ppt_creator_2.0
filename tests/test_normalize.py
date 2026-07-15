@@ -3,11 +3,31 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
-from zipfile import ZipFile
+from zipfile import ZIP_STORED, ZipFile
 
 import pytest
 
 from ppt_components.normalize import build_soffice_command, normalize_pptx
+
+
+def _converted_path(command: list[str]) -> Path:
+    target_format = command[command.index("--convert-to") + 1]
+    input_path = Path(command[-1])
+    return Path(command[-2]) / input_path.with_suffix(f".{target_format}").name
+
+
+def _corrupt_stored_member_data(path: Path, member: str) -> None:
+    with ZipFile(path) as package:
+        info = package.getinfo(member)
+    assert info.compress_type == ZIP_STORED
+    contents = bytearray(path.read_bytes())
+    header = info.header_offset
+    assert contents[header : header + 4] == b"PK\x03\x04"
+    name_length = int.from_bytes(contents[header + 26 : header + 28], "little")
+    extra_length = int.from_bytes(contents[header + 28 : header + 30], "little")
+    data_offset = header + 30 + name_length + extra_length
+    contents[data_offset] ^= 0x01
+    path.write_bytes(contents)
 
 
 def test_soffice_command_uses_isolated_writable_profile(tmp_path):
@@ -80,6 +100,101 @@ def test_normalize_pptx_rejects_a_missing_intermediate_odp(
 
     with pytest.raises(ValueError, match="intermediate ODP.*missing"):
         normalize_pptx(source, tmp_path / "normalized")
+
+
+def test_normalize_pptx_counts_only_slides_referenced_by_presentation(
+    tmp_path: Path,
+    pptx_fixture: Path,
+    monkeypatch: pytest.MonkeyPatch,
+):
+    source = tmp_path / "source.pptx"
+    source.write_bytes(pptx_fixture.read_bytes())
+    with ZipFile(source, "a") as package:
+        package.writestr(
+            "ppt/slides/slide99.xml",
+            package.read("ppt/slides/slide1.xml"),
+        )
+
+    def fake_run(command, **kwargs):
+        output = _converted_path(command)
+        if output.suffix == ".odp":
+            shutil.copyfile(source, output)
+        else:
+            with ZipFile(source) as source_package, ZipFile(output, "w") as final:
+                for item in source_package.infolist():
+                    if item.filename != "ppt/slides/slide99.xml":
+                        final.writestr(item, source_package.read(item.filename))
+        return subprocess.CompletedProcess(command, 0)
+
+    monkeypatch.setattr("ppt_components.normalize.subprocess.run", fake_run)
+
+    normalized = normalize_pptx(source, tmp_path / "normalized")
+
+    assert normalized.exists()
+
+
+def test_normalize_pptx_fails_closed_for_invalid_output_slide_relationships(
+    tmp_path: Path,
+    pptx_fixture: Path,
+    monkeypatch: pytest.MonkeyPatch,
+):
+    source = tmp_path / "source.pptx"
+    source.write_bytes(pptx_fixture.read_bytes())
+
+    def fake_run(command, **kwargs):
+        output = _converted_path(command)
+        input_path = Path(command[-1])
+        if output.suffix == ".odp":
+            shutil.copyfile(input_path, output)
+        else:
+            with ZipFile(input_path) as source_package, ZipFile(output, "w") as final:
+                for item in source_package.infolist():
+                    if item.filename != "ppt/_rels/presentation.xml.rels":
+                        final.writestr(item, source_package.read(item.filename))
+                final.writestr(
+                    "ppt/_rels/presentation.xml.rels",
+                    """<?xml version="1.0" encoding="UTF-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"/>
+""",
+                )
+        return subprocess.CompletedProcess(command, 0)
+
+    monkeypatch.setattr("ppt_components.normalize.subprocess.run", fake_run)
+
+    with pytest.raises(ValueError, match="missing presentation relationship"):
+        normalize_pptx(source, tmp_path / "normalized")
+
+    assert not (tmp_path / "normalized" / "normalized.pptx").exists()
+
+
+def test_normalize_pptx_rejects_bad_crc_before_publish(
+    tmp_path: Path,
+    pptx_fixture: Path,
+    monkeypatch: pytest.MonkeyPatch,
+):
+    source = tmp_path / "source.pptx"
+    source.write_bytes(pptx_fixture.read_bytes())
+
+    def fake_run(command, **kwargs):
+        output = _converted_path(command)
+        input_path = Path(command[-1])
+        if output.suffix == ".odp":
+            shutil.copyfile(input_path, output)
+        else:
+            with ZipFile(input_path) as source_package, ZipFile(
+                output, "w", compression=ZIP_STORED
+            ) as final:
+                for item in source_package.infolist():
+                    final.writestr(item.filename, source_package.read(item.filename))
+            _corrupt_stored_member_data(output, "ppt/slides/slide1.xml")
+        return subprocess.CompletedProcess(command, 0)
+
+    monkeypatch.setattr("ppt_components.normalize.subprocess.run", fake_run)
+
+    with pytest.raises(ValueError, match="CRC.*ppt/slides/slide1.xml"):
+        normalize_pptx(source, tmp_path / "normalized")
+
+    assert not (tmp_path / "normalized" / "normalized.pptx").exists()
 
 
 def test_normalize_pptx_publishes_a_distinct_valid_copy(
@@ -175,10 +290,40 @@ def test_normalize_pptx_rejects_a_different_slide_count(
             return subprocess.CompletedProcess(command, 0)
         with ZipFile(source) as source_package, ZipFile(output, "w") as output_package:
             for item in source_package.infolist():
-                output_package.writestr(item, source_package.read(item.filename))
+                if item.filename not in {
+                    "ppt/presentation.xml",
+                    "ppt/_rels/presentation.xml.rels",
+                }:
+                    output_package.writestr(item, source_package.read(item.filename))
             output_package.writestr(
                 "ppt/slides/slide2.xml",
                 source_package.read("ppt/slides/slide1.xml"),
+            )
+            output_package.writestr(
+                "ppt/presentation.xml",
+                """<?xml version="1.0" encoding="UTF-8"?>
+<p:presentation
+    xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main"
+    xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:sldIdLst>
+    <p:sldId id="256" r:id="rId1"/>
+    <p:sldId id="257" r:id="rId2"/>
+  </p:sldIdLst>
+</p:presentation>
+""",
+            )
+            output_package.writestr(
+                "ppt/_rels/presentation.xml.rels",
+                """<?xml version="1.0" encoding="UTF-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1"
+    Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    Target="slides/slide1.xml"/>
+  <Relationship Id="rId2"
+    Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    Target="slides/slide2.xml"/>
+</Relationships>
+""",
             )
         return subprocess.CompletedProcess(command, 0)
 
