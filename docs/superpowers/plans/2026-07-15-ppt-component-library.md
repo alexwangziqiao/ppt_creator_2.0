@@ -610,6 +610,7 @@ git commit -m "feat: define first component release"
 **Files:**
 - Create: `scripts/build_page_templates.mjs`
 - Create: `tests/page-templates.test.mjs`
+- Create: `work/page-templates/template-frame-map.json`
 - Create: `library/page-templates.pptx`
 - Create: `library/previews/templates/`
 
@@ -637,7 +638,7 @@ Expected: FAIL because the manifest and builder do not exist.
 
 - [ ] **Step 3: Implement exact slide duplication and genericization**
 
-Use artifact-tool import, `sourceSlide.duplicate()`, `original.delete()`, and `duplicate.moveTo(index)`. Do not rebuild the ten template pages from screenshots.
+Create `template-frame-map.json` with ten sequential `outputSlides`, each using `reuseMode: duplicate-slide`, the approved source slide number, a non-empty narrative role, and explicit `editTargets` for every rewrite, replacement, deletion, or bounded logo-slot insertion. Validate that map before authoring. Then use artifact-tool import, `sourceSlide.duplicate()`, `original.delete()`, and `duplicate.moveTo(index)`. Do not rebuild the ten template pages from screenshots.
 
 For each duplicated slide:
 
@@ -660,6 +661,7 @@ node scripts/build_page_templates.mjs \
   --input work/normalized/normalized.pptx \
   --config config/first-release.yaml \
   --rules config/genericize-rules.yaml \
+  --frame-map work/page-templates/template-frame-map.json \
   --output library/page-templates.pptx \
   --workspace work/page-templates
 node --test tests/page-templates.test.mjs
