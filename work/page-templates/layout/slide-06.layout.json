@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/t2q2p2",
-    "id": "t2q2p2",
+    "aid": "sl/fwk0n0",
+    "id": "fwk0n0",
     "slide": 6,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -414,7 +414,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vihofapw",
+      "aid": "sh/mlwvitkz",
       "id": "4076",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -479,7 +479,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ah8nmp8b",
+      "aid": "sh/7mpwby14",
       "id": "4077",
       "name": "文本框 4",
       "bbox": [
@@ -534,7 +534,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h036to76",
+      "aid": "sh/sjixwni9",
       "id": "4078",
       "name": "矩形 2",
       "bbox": [
@@ -586,7 +586,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gzup0j6l",
+      "aid": "sh/tkrypsje",
       "id": "4079",
       "name": "矩形 3",
       "bbox": [
@@ -638,7 +638,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cve9snqt",
+      "aid": "sh/lwv2lofa",
       "id": "4080",
       "name": "椭圆 6",
       "bbox": [
@@ -683,7 +683,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dw7alsre",
+      "aid": "sh/0vm1cjep",
       "id": "4081",
       "name": "椭圆 7",
       "bbox": [
@@ -728,7 +728,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qtwrqd8n",
+      "aid": "sh/zud0jex4",
       "id": "4082",
       "name": "文本框 8",
       "bbox": [
@@ -787,7 +787,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ru5sji98",
+      "aid": "sh/et4jatwj",
       "id": "4083",
       "name": "文本框 10",
       "bbox": [
@@ -846,7 +846,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0zy9wnq5",
+      "aid": "sh/90f298f6",
       "id": "4084",
       "name": "文本框 11",
       "bbox": [
@@ -905,7 +905,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/107apsra",
+      "aid": "sh/8z61g3el",
       "id": "4085",
       "name": "文本框 12",
       "bbox": [
@@ -963,7 +963,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/exgrux8z",
+      "aid": "sh/nyxknyxg",
       "id": "4086",
       "name": "文本框 13",
       "bbox": [
@@ -1045,7 +1045,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zypsni9k",
+      "aid": "sh/mxojetwv",
       "id": "4087",
       "name": "文本框 14",
       "bbox": [
@@ -1135,7 +1135,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g3u9k3al",
+      "aid": "sh/p4bid4f2",
       "id": "4088",
       "name": "文本框 15",
       "bbox": [
@@ -1217,7 +1217,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jud4fqx0",
+      "aid": "sh/uxg7yl83",
       "id": "4090",
       "name": "文本框 17",
       "bbox": [
@@ -1295,7 +1295,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i94365wf",
+      "aid": "sh/vyp8rq9o",
       "id": "4091",
       "name": "文本框 18",
       "bbox": [
@@ -1394,7 +1394,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5wvmh0f6",
+      "aid": "sh/gzyp0bq9",
       "id": "4092",
       "name": "直接连接符 19",
       "bbox": [
@@ -1418,7 +1418,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/v6t4bqx4",
+      "aid": "sh/il072l8z",
       "id": "4094",
       "name": "文本框 21",
       "bbox": [
@@ -1496,7 +1496,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u5k32lwj",
+      "aid": "sh/3m98vq9k",
       "id": "4095",
       "name": "文本框 22",
       "bbox": [
@@ -1579,7 +1579,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h8vmd0fu",
+      "aid": "sh/4nip4vq5",
       "id": "4096",
       "name": "直接连接符 23",
       "bbox": [
@@ -1603,7 +1603,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/72tk76xs",
+      "aid": "sh/ypw7q18v",
       "id": "4098",
       "name": "文本框 25",
       "bbox": [
@@ -1681,7 +1681,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m1k3y1g7",
+      "aid": "sh/jq5ojm9g",
       "id": "4099",
       "name": "文本框 26",
       "bbox": [
@@ -1772,7 +1772,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9cf25w7q",
+      "aid": "sh/4vep8fyd",
       "id": "4100",
       "name": "直接连接符 27",
       "bbox": [
@@ -1796,7 +1796,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ob6lwr65",
+      "aid": "sh/pwnq1kzy",
       "id": "4101",
       "name": "文本框 30",
       "bbox": [
@@ -1854,7 +1854,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/naxk3mpk",
+      "aid": "sh/2tc76pg7",
       "id": "4102",
       "name": "文本框 32",
       "bbox": [
@@ -1912,7 +1912,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m9o3uhoz",
+      "aid": "sh/3ul8zahs",
       "id": "4103",
       "name": "文本框 33",
       "bbox": [
@@ -1970,7 +1970,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x0z29w72",
+      "aid": "sh/cje9czy9",
       "id": "4104",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2041,7 +2041,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wzql0r6h",
+      "aid": "sh/dknq54zu",
       "id": "4105",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2113,7 +2113,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/byhk7mpw",
+      "aid": "sh/qxwrapgj",
       "id": "4106",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2185,7 +2185,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ax83y1ob",
+      "aid": "sh/ri583uho",
       "id": "4107",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2257,7 +2257,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d4v2xc7i",
+      "aid": "sh/snap0vi5",
       "id": "4108",
       "name": "文本框 38",
       "bbox": [
@@ -2316,7 +2316,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/c3m1o76x",
+      "aid": "sh/to3qt0zq",
       "id": "4109",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2387,7 +2387,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ix0ri90j",
+      "aid": "sh/vutkv25k",
       "id": "4110",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2458,7 +2458,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3y98be14",
+      "aid": "sh/utkjmx4z",
       "id": "4111",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2529,7 +2529,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4zi9kjip",
+      "aid": "sh/hwb2xcna",
       "id": "4112",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2600,7 +2600,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/50rqdoja",
+      "aid": "sh/wv21o7m5",
       "id": "4113",
       "name": "文本框 48",
       "bbox": [
@@ -2678,7 +2678,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/r2t8fy1g",
+      "aid": "sh/mp0jix4n",
       "id": "4115",
       "name": "文本框 51",
       "bbox": [
@@ -2736,7 +2736,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d4bahoj6",
+      "aid": "sh/8ri1knmt",
       "id": "4117",
       "name": "任意多边形: 形状 3",
       "bbox": [
@@ -2776,7 +2776,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/65g7ap0b",
+      "aid": "sh/z29kni5c",
       "id": "4118",
       "name": "任意多边形: 形状 4",
       "bbox": [
@@ -2815,7 +2815,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/76p83u1w",
+      "aid": "sh/y10jed4r",
       "id": "4119",
       "name": "文本框 55",
       "bbox": [
@@ -2854,7 +2854,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/a9cnilg3",
+      "aid": "sh/3ypkzip4",
       "id": "4121",
       "name": "文本框 59",
       "bbox": [
@@ -2912,7 +2912,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wbe5kvy9",
+      "aid": "sh/p072187a",
       "id": "4123",
       "name": "任意多边形: 形状 3",
       "bbox": [
@@ -2952,7 +2952,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/n6lo7qhs",
+      "aid": "sh/al03ud8v",
       "id": "4124",
       "name": "任意多边形: 形状 4",
       "bbox": [
@@ -2991,7 +2991,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2lcnelg7",
+      "aid": "sh/bm9k3ip0",
       "id": "4125",
       "name": "文本框 66",
       "bbox": [
@@ -3030,7 +3030,7 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p8369gzy",
+      "aid": "sh/cnilwnql",
       "id": "4126",
       "name": "文本框 86",
       "bbox": [
@@ -3122,18 +3122,18 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o7u5gbyd",
+      "aid": "sh/xorm5s76",
       "id": "4127",
       "name": "文本框 87",
       "bbox": [
         1018.43,
-        656.47,
+        642,
         203.68,
-        34.43
+        48.4
       ],
       "geometry": "rect",
-      "text": "纵向：总-分联动",
-      "textPreview": "纵向：总-分联动",
+      "text": "纵向：联动",
+      "textPreview": "纵向：联动",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3156,14 +3156,14 @@
           },
           {
             "index": 2,
-            "text": "纵向：总-分联动"
+            "text": "纵向：联动"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "纵向：总-分联动",
+          "text": "纵向：联动",
           "lineSpacingPercent": 130000,
           "spaceBefore": 1049,
           "resolvedTextStyle": {
@@ -3172,21 +3172,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "纵向：总",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "#595959"
-            },
-            {
-              "index": 2,
-              "text": "-",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "#595959"
-            },
-            {
-              "index": 3,
-              "text": "分联动",
+              "text": "纵向：联动",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#595959"
@@ -3200,7 +3186,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/72pojahw",
+      "aid": "sh/yp03yx8r",
       "id": "4128",
       "name": "直接连接符 28",
       "bbox": [
@@ -3223,7 +3209,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6hw7q5gb",
+      "aid": "sh/zq9472pc",
       "id": "4129",
       "name": "直接连接符 28",
       "bbox": [
@@ -3246,7 +3232,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4nql47et",
+      "aid": "sh/9kv6xwre",
       "id": "4130",
       "name": "文本框 90",
       "bbox": [
@@ -3305,7 +3291,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5oz2dcfe",
+      "aid": "sh/8j25orat",
       "id": "4131",
       "name": "直接连接符 28",
       "bbox": [
@@ -3328,7 +3314,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/il832xwn",
+      "aid": "sh/7itovm98",
       "id": "4132",
       "name": "直接连接符 28",
       "bbox": [
@@ -3351,7 +3337,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3mhkb2x8",
+      "aid": "sh/mhknmhs3",
       "id": "4133",
       "name": "文本框 100",
       "bbox": [
@@ -3410,7 +3396,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sral8re5",
+      "aid": "sh/hov61wrq",
       "id": "4134",
       "name": "文本框 107",
       "bbox": [
@@ -3470,7 +3456,7 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dcj2hcfq",
+      "aid": "sh/wnm5sba5",
       "id": "4135",
       "name": "文本框 108",
       "bbox": [

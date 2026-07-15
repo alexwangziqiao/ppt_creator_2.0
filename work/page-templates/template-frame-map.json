@@ -112,6 +112,7 @@
         ,{"targetId":"sh/upkr6twv","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"策略支撑"},"reason":"shorten a central label to prevent wrapping"}
         ,{"targetId":"sh/tg3y14z6","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"办公减负"},"reason":"shorten a central label to prevent wrapping"}
         ,{"targetId":"sh/ilcfyt03","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"数智工具箱"},"reason":"shorten a central label to prevent wrapping"}
+        ,{"targetId":"sh/jyhcbqd4","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text-frame","payload":{"text":"纵向：联动","frame":{"left":1018.43,"top":642,"width":203.68,"height":32}},"reason":"move and shorten the lower card label so it is fully visible within the slide"}
       ]
     },
     {

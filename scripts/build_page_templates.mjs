@@ -201,6 +201,10 @@ function applyTarget(presentation, sourceSlide, target, replacedRasterObjects) {
     case "rewrite-text":
       setText(object, target.payload.text);
       break;
+    case "rewrite-text-frame":
+      setText(object, target.payload.text);
+      object.frame = { ...target.payload.frame };
+      break;
     case "delete":
       object.delete();
       break;
@@ -403,6 +407,7 @@ export async function buildPageTemplate(options) {
   });
   await writeJson(manifestPath, manifest);
   await writeJson(path.join(qaDir, "page-templates.manifest.json"), manifest);
+  await fs.rm(`${output}.inspect.ndjson`, { force: true });
   return manifest;
 }
 

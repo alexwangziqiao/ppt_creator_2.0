@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/68tjvd",
-    "id": "68tjvd",
+    "aid": "sl/l2he31",
+    "id": "l2he31",
     "slide": 4,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -413,7 +413,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ipsr2xk3",
+      "aid": "sh/14nu90jm",
       "id": "1512",
       "name": "标题 1",
       "bbox": [
@@ -470,7 +470,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jq18v21o",
+      "aid": "sh/03etgvi1",
       "id": "1513",
       "name": "文本框 65",
       "bbox": [
@@ -526,7 +526,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sfu98725",
+      "aid": "sh/n65cbq1s",
       "id": "1514",
       "name": "矩形: 圆角 1",
       "bbox": [
@@ -565,7 +565,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tg3a1cjq",
+      "aid": "sh/25wbi507",
       "id": "1515",
       "name": "文本框 39",
       "bbox": [
@@ -648,7 +648,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6dcr6xkf",
+      "aid": "sh/p87ud0jy",
       "id": "1516",
       "name": "任意多边形: 形状 21",
       "bbox": [
@@ -687,7 +687,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/relsz21k",
+      "aid": "sh/o7ytkvid",
       "id": "1517",
       "name": "任意多边形: 形状 22",
       "bbox": [
@@ -726,7 +726,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8jq9wn21",
+      "aid": "sh/jalsz61o",
       "id": "1518",
       "name": "任意多边形: 形状 23",
       "bbox": [
@@ -765,7 +765,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9kzqpsjm",
+      "aid": "sh/i9cb61k3",
       "id": "1519",
       "name": "米菲PPT37",
       "bbox": [
@@ -824,7 +824,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4rydk7y",
+      "aid": "sh/m50fe9kr",
       "id": "1520",
       "name": "文本框 58",
       "bbox": [
@@ -907,7 +907,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o3yx4fqt",
+      "aid": "sh/76twnelc",
       "id": "1521",
       "name": "文本框 59",
       "bbox": [
@@ -990,7 +990,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/32pgbap8",
+      "aid": "sh/872xgj2h",
       "id": "1522",
       "name": "文本框 60",
       "bbox": [
@@ -1081,7 +1081,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/21gf258n",
+      "aid": "sh/9sbepo32",
       "id": "1523",
       "name": "任意多边形: 形状 111",
       "bbox": [
@@ -1181,7 +1181,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d8ryhk7a",
+      "aid": "sh/y10vapkf",
       "id": "1524",
       "name": "米菲PPT9",
       "bbox": [
@@ -1238,7 +1238,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/b69gfap4",
+      "aid": "sh/k3ixcz2l",
       "id": "1526",
       "name": "米菲PPT7",
       "bbox": [
@@ -1284,7 +1284,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q50f6p8j",
+      "aid": "sh/l4rel436",
       "id": "1527",
       "name": "米菲PPT8",
       "bbox": [
@@ -1331,7 +1331,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lwbyl476",
+      "aid": "sh/axgv6pkj",
       "id": "1528",
       "name": "米菲PPT12",
       "bbox": [
@@ -1392,7 +1392,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kv2hczql",
+      "aid": "sh/bypwful4",
       "id": "1529",
       "name": "文本框 84",
       "bbox": [
@@ -1471,7 +1471,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4jud8r69",
+      "aid": "sh/r2x8zm9s",
       "id": "1532",
       "name": "米菲PPT7",
       "bbox": [
@@ -1511,7 +1511,7 @@
       "order": 19,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/s3uhcbm9",
+      "aid": "im/vexc721o",
       "id": "1610",
       "name": "米菲PPT80",
       "bbox": [
@@ -1537,7 +1537,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/65wva1of",
+      "aid": "sh/50fqxcrm",
       "id": "1534",
       "name": "米菲PPT37",
       "bbox": [
@@ -1594,7 +1594,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t8ne5gnq",
+      "aid": "sh/ixo72x8v",
       "id": "1537",
       "name": "米菲PPT6",
       "bbox": [
@@ -1634,7 +1634,7 @@
       "order": 22,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/d43y5g3u",
+      "aid": "im/udobyx0j",
       "id": "1611",
       "name": "图片 6",
       "bbox": [
@@ -1660,7 +1660,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fa5w7q5w",
+      "aid": "sh/gbmp07q5",
       "id": "1539",
       "name": "米菲PPT37",
       "bbox": [
@@ -1724,7 +1724,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ps3utgf6",
+      "aid": "sh/a1w7ix4z",
       "id": "1542",
       "name": "米菲PPT6",
       "bbox": [
@@ -1764,7 +1764,7 @@
       "order": 25,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/61cza143",
+      "aid": "im/hgfu9cju",
       "id": "1612",
       "name": "图片 7",
       "bbox": [
@@ -1790,7 +1790,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bulcvqxc",
+      "aid": "sh/kreporm1",
       "id": "1544",
       "name": "米菲PPT37",
       "bbox": [
@@ -1847,7 +1847,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cvud4vyx",
+      "aid": "sh/jq58fm5g",
       "id": "1547",
       "name": "米菲PPT4-1",
       "bbox": [
@@ -1894,7 +1894,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ryhcjmxs",
+      "aid": "sh/0vupcnmh",
       "id": "1548",
       "name": "米菲PPT4-2",
       "bbox": [
@@ -1943,7 +1943,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qx8bqhg7",
+      "aid": "sh/lw3q5sn2",
       "id": "1549",
       "name": "米菲PPT30",
       "bbox": [
@@ -2004,7 +2004,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wrm143at",
+      "aid": "sh/3q9sbqpk",
       "id": "1550",
       "name": "米菲PPT36",
       "bbox": [
@@ -2065,7 +2065,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vqd0by9o",
+      "aid": "sh/oritkv65",
       "id": "1553",
       "name": "米菲PPT4-1",
       "bbox": [
@@ -2112,7 +2112,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/83m10jax",
+      "aid": "sh/fm9s7qpo",
       "id": "1554",
       "name": "米菲PPT4-2",
       "bbox": [
@@ -2161,7 +2161,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9ovi9ori",
+      "aid": "sh/el0belo3",
       "id": "1555",
       "name": "米菲PPT30",
       "bbox": [
@@ -2222,7 +2222,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m1kjytsr",
+      "aid": "sh/1ora907u",
       "id": "1556",
       "name": "米菲PPT36",
       "bbox": [
@@ -2283,7 +2283,7 @@
       "order": 35,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/r2lg36lo",
+      "aid": "im/wf6t07i9",
       "id": "1613",
       "name": "图片 30",
       "bbox": [
@@ -2309,7 +2309,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tkf2lsrm",
+      "aid": "sh/6xgra1o7",
       "id": "1559",
       "name": "文本框 36",
       "bbox": [
@@ -2371,7 +2371,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1gbi58jq",
+      "aid": "sh/atgbm1sz",
       "id": "1560",
       "name": "矩形: 圆角 69",
       "bbox": [
@@ -2409,7 +2409,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0f21wn25",
+      "aid": "sh/vupcv69k",
       "id": "1561",
       "name": "文本框 119",
       "bbox": [
@@ -2466,7 +2466,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fet03i10",
+      "aid": "sh/wvytobap",
       "id": "1562",
       "name": "文本框 120",
       "bbox": [
@@ -2523,7 +2523,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/edkjudkf",
+      "aid": "sh/xw7uxgra",
       "id": "1563",
       "name": "文本框 121",
       "bbox": [
@@ -2580,7 +2580,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dcbi18ju",
+      "aid": "sh/ixgbqlsv",
       "id": "1564",
       "name": "文本框 122",
       "bbox": [
@@ -2637,7 +2637,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sb21s329",
+      "aid": "sh/jipczq9g",
       "id": "1565",
       "name": "文本框 123",
       "bbox": [
@@ -2694,7 +2694,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rat0zy1o",
+      "aid": "sh/kjytsvq1",
       "id": "1566",
       "name": "文本框 124",
       "bbox": [
@@ -2751,7 +2751,7 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q9kjqtk3",
+      "aid": "sh/5k7u1grm",
       "id": "1567",
       "name": "文本框 127",
       "bbox": [
@@ -2808,7 +2808,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/58rixoji",
+      "aid": "sh/6l0bul87",
       "id": "1568",
       "name": "文本框 128",
       "bbox": [
@@ -2865,7 +2865,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4niho32d",
+      "aid": "sh/rm9c3q9c",
       "id": "1569",
       "name": "文本框 129",
       "bbox": [
@@ -2925,7 +2925,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/utgfyp0v",
+      "aid": "sh/1sv69of6",
       "id": "1570",
       "name": "米菲PPT9",
       "bbox": [
@@ -2982,7 +2982,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gfyx0zi1",
+      "aid": "sh/fqdo7ex0",
       "id": "1572",
       "name": "米菲PPT7",
       "bbox": [
@@ -3028,7 +3028,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hg7yt4zm",
+      "aid": "sh/epkne9gf",
       "id": "1573",
       "name": "米菲PPT8",
       "bbox": [
@@ -3075,7 +3075,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6pwfup0z",
+      "aid": "sh/pwv6dof2",
       "id": "1574",
       "name": "米菲PPT12",
       "bbox": [
@@ -3136,7 +3136,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7qpgnuhk",
+      "aid": "sh/ovm5kjyh",
       "id": "1575",
       "name": "文本框 230",
       "bbox": [
@@ -3197,7 +3197,7 @@
       "order": 52,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/07ehgbm5",
+      "aid": "im/jihcbm10",
       "id": "1614",
       "name": "图片 265",
       "bbox": [
@@ -3223,7 +3223,7 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ylwfq50n",
+      "aid": "sh/xkf6h8fy",
       "id": "1578",
       "name": "文本框 267",
       "bbox": [
@@ -3285,7 +3285,7 @@
       "order": 54,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zm5gjah8",
+      "aid": "sh/cj65o3et",
       "id": "1579",
       "name": "米菲PPT9",
       "bbox": [
@@ -3342,7 +3342,7 @@
       "order": 55,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m9gredgv",
+      "aid": "sh/lcrqhcre",
       "id": "1581",
       "name": "米菲PPT7",
       "bbox": [
@@ -3388,7 +3388,7 @@
       "order": 56,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9crq9sf6",
+      "aid": "sh/y907mhsn",
       "id": "1582",
       "name": "米菲PPT8",
       "bbox": [
@@ -3435,7 +3435,7 @@
       "order": 57,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/obi9gny1",
+      "aid": "sh/ja9ofmt8",
       "id": "1583",
       "name": "米菲PPT12",
       "bbox": [
@@ -3496,7 +3496,7 @@
       "order": 58,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zmp83ix4",
+      "aid": "sh/w7ipk7ah",
       "id": "1584",
       "name": "文本框 289",
       "bbox": [
@@ -3557,7 +3557,7 @@
       "order": 59,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/18ny9g3q",
+      "aid": "im/ih8b2h0f",
       "id": "1615",
       "name": "图片 337",
       "bbox": [
@@ -3583,7 +3583,7 @@
       "order": 60,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0ny9cnyp",
+      "aid": "sh/bm9ob2tc",
       "id": "1587",
       "name": "文本框 338",
       "bbox": [
@@ -3645,7 +3645,7 @@
       "order": 61,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jit8f2xo",
+      "aid": "sh/ojypg7al",
       "id": "1588",
       "name": "米菲PPT9",
       "bbox": [
@@ -3702,7 +3702,7 @@
       "order": 62,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gnu5gzel",
+      "aid": "sh/re58z2ds",
       "id": "1590",
       "name": "米菲PPT7",
       "bbox": [
@@ -3748,7 +3748,7 @@
       "order": 63,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ho3694v6",
+      "aid": "sh/qdw7qxcn",
       "id": "1591",
       "name": "米菲PPT8",
       "bbox": [
@@ -3795,7 +3795,7 @@
       "order": 64,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ulcne9wf",
+      "aid": "sh/dg7q1svy",
       "id": "1592",
       "name": "米菲PPT12",
       "bbox": [
@@ -3856,7 +3856,7 @@
       "order": 65,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vmlo7ud0",
+      "aid": "sh/cfypsnud",
       "id": "1593",
       "name": "文本框 356",
       "bbox": [
@@ -3917,7 +3917,7 @@
       "order": 66,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/e5wze14f",
+      "aid": "im/54zudwj6",
       "id": "1616",
       "name": "图片 385",
       "bbox": [
@@ -3943,7 +3943,7 @@
       "order": 67,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ipcni9wb",
+      "aid": "sh/1k7qpcva",
       "id": "1596",
       "name": "文本框 386",
       "bbox": [
@@ -4014,7 +4014,7 @@
       "order": 68,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/b65gbqlc",
+      "aid": "sh/8na507yt",
       "id": "1603",
       "name": "矩形: 圆角 103",
       "bbox": [
@@ -4089,7 +4089,7 @@
       "order": 69,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ojexgbml",
+      "aid": "sh/zi14n2hw",
       "id": "1604",
       "name": "矩形: 圆角 103",
       "bbox": [
@@ -4164,7 +4164,7 @@
       "order": 70,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4ny9g36",
+      "aid": "sh/yh8nuxgb",
       "id": "1605",
       "name": "矩形: 圆角 103",
       "bbox": [
@@ -4239,7 +4239,7 @@
       "order": 71,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2hcfe14v",
+      "aid": "sh/lkjmpsz2",
       "id": "1606",
       "name": "矩形: 圆角 103",
       "bbox": [
@@ -4314,7 +4314,7 @@
       "order": 72,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nilg76l0",
+      "aid": "sh/0ja5w7yh",
       "id": "1607",
       "name": "矩形: 圆角 103",
       "bbox": [
@@ -4405,7 +4405,7 @@
       "order": 73,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/907yl03a",
+      "aid": "sh/qt8nqdgf",
       "id": "1609",
       "name": "矩形: 圆角 103",
       "bbox": [
@@ -4496,7 +4496,7 @@
       "order": 74,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xkzmts7y",
+      "aid": "sh/y9sry14r",
       "id": "1623",
       "name": "image-slot::im/lwjidc7u",
       "bbox": [
@@ -4586,7 +4586,7 @@
       "order": 75,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2to3ed8b",
+      "aid": "sh/9g3qdg3e",
       "id": "1624",
       "name": "image-slot::im/exozqdoz",
       "bbox": [
@@ -4676,7 +4676,7 @@
       "order": 76,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nux4nipw",
+      "aid": "sh/8fu94bmt",
       "id": "1625",
       "name": "image-slot::im/fyx0zipk",
       "bbox": [
@@ -4766,7 +4766,7 @@
       "order": 77,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ov6lgnqh",
+      "aid": "sh/nel8b6l8",
       "id": "1626",
       "name": "image-slot::im/j2dg7e5c",
       "bbox": [
@@ -4856,7 +4856,7 @@
       "order": 78,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pwfmps72",
+      "aid": "sh/mdcr214n",
       "id": "1627",
       "name": "image-slot::im/i14fy94r",
       "bbox": [
@@ -4946,7 +4946,7 @@
       "order": 79,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ep43at8f",
+      "aid": "sh/h4nahg3a",
       "id": "1628",
       "name": "image-slot::im/54vy9on2",
       "bbox": [
