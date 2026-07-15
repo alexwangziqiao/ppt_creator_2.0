@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/vpn5fw",
-    "id": "vpn5fw",
+    "aid": "sl/y2p0cc",
+    "id": "y2p0cc",
     "slide": 3,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -413,7 +413,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ri54jixg",
+      "aid": "sh/mxs7udgn",
       "id": "1454",
       "name": "圆角矩形 37",
       "bbox": [
@@ -459,7 +459,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qhwnadwv",
+      "aid": "sh/ny1o3ix8",
       "id": "1455",
       "name": "圆角矩形 41",
       "bbox": [
@@ -505,7 +505,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dknmlsf6",
+      "aid": "sh/8zapwnyt",
       "id": "1456",
       "name": "圆角矩形 42",
       "bbox": [
@@ -551,7 +551,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sje5cne1",
+      "aid": "sh/9kjq5sfy",
       "id": "1457",
       "name": "圆角矩形 43",
       "bbox": [
@@ -597,7 +597,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fmp4n2xc",
+      "aid": "sh/6tc76xgr",
       "id": "1458",
       "name": "圆角矩形 3",
       "bbox": [
@@ -643,7 +643,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/elwnexwr",
+      "aid": "sh/7ul8f2xc",
       "id": "1459",
       "name": "圆角矩形 4",
       "bbox": [
@@ -681,7 +681,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ah0761gz",
+      "aid": "sh/3yx4rudo",
       "id": "1460",
       "name": "圆角矩形 39",
       "bbox": [
@@ -727,7 +727,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bi98f6hk",
+      "aid": "sh/2xony9w3",
       "id": "1461",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -792,7 +792,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x4rqhwzq",
+      "aid": "sh/oz650ze9",
       "id": "1463",
       "name": "文本框 5",
       "bbox": [
@@ -884,7 +884,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2dg72hg3",
+      "aid": "sh/b2x4ved0",
       "id": "1464",
       "name": "Google Shape;106;p13",
       "bbox": [
@@ -954,7 +954,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ne98bmho",
+      "aid": "sh/q1on29wf",
       "id": "1465",
       "name": "Google Shape;110;p13",
       "bbox": [
@@ -1029,7 +1029,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ofip4ry9",
+      "aid": "sh/d4fmxovq",
       "id": "1466",
       "name": "Google Shape;139;p13",
       "bbox": [
@@ -1090,7 +1090,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pgrqdwze",
+      "aid": "sh/c3654jel",
       "id": "1467",
       "name": "Google Shape;140;p13",
       "bbox": [
@@ -1151,7 +1151,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m9k7elg7",
+      "aid": "sh/zqh4zedw",
       "id": "1468",
       "name": "Google Shape;141;p13",
       "bbox": [
@@ -1212,7 +1212,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7at8nqhs",
+      "aid": "sh/y58n6twb",
       "id": "1469",
       "name": "Google Shape;142;p13",
       "bbox": [
@@ -1273,7 +1273,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h4vadkju",
+      "aid": "sh/wvqlwjap",
       "id": "1470",
       "name": "Google Shape;143;p13",
       "bbox": [
@@ -1334,7 +1334,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g3mtkfi9",
+      "aid": "sh/xwjmpoba",
       "id": "1471",
       "name": "Google Shape;144;p13",
       "bbox": [
@@ -1395,7 +1395,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/v2dsba14",
+      "aid": "sh/at83utsj",
       "id": "1472",
       "name": "圆角矩形 10",
       "bbox": [
@@ -1455,7 +1455,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u14bi50j",
+      "aid": "sh/vuh4nyt4",
       "id": "1473",
       "name": "圆角矩形 11",
       "bbox": [
@@ -1522,7 +1522,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t0va90jy",
+      "aid": "sh/87qlsjud",
       "id": "1474",
       "name": "圆角矩形 12",
       "bbox": [
@@ -1589,7 +1589,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8zm9gvid",
+      "aid": "sh/9szmloby",
       "id": "1475",
       "name": "圆角矩形 13",
       "bbox": [
@@ -1656,7 +1656,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mx4re507",
+      "aid": "sh/n6h4jets",
       "id": "1477",
       "name": "圆角矩形 38",
       "bbox": [
@@ -1703,7 +1703,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dwzal4z2",
+      "aid": "sh/036lozuh",
       "id": "1478",
       "name": "剪去单角的矩形 31",
       "bbox": [
@@ -1750,7 +1750,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sv6tszih",
+      "aid": "sh/l4z2h4b2",
       "id": "1479",
       "name": "剪去单角的矩形 29",
       "bbox": [
@@ -1796,7 +1796,7 @@
       "order": 25,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/v2lwfy14",
+      "aid": "im/e5kbahs7",
       "id": "1505",
       "name": "图片 14",
       "bbox": [
@@ -1822,7 +1822,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/psjed8ja",
+      "aid": "sh/szatsru5",
       "id": "1481",
       "name": "文本框 15",
       "bbox": [
@@ -1880,7 +1880,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2psvitkz",
+      "aid": "sh/ry1szmdk",
       "id": "1482",
       "name": "文本框 16",
       "bbox": [
@@ -1943,7 +1943,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nq1wbyl4",
+      "aid": "sh/6xsbqhcz",
       "id": "1483",
       "name": "文本框 17",
       "bbox": [
@@ -2003,7 +2003,7 @@
       "order": 29,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/w3udo3ip",
+      "aid": "im/18ba5wbi",
       "id": "1506",
       "name": "图片 18",
       "bbox": [
@@ -2029,7 +2029,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xw3eh8jm",
+      "aid": "sh/g3utwbu1",
       "id": "1485",
       "name": "文本框 19",
       "bbox": [
@@ -2087,7 +2087,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/atsvmdkv",
+      "aid": "sh/f2ls36tg",
       "id": "1486",
       "name": "文本框 20",
       "bbox": [
@@ -2150,7 +2150,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bu1wfi1g",
+      "aid": "sh/e1sbu1cb",
       "id": "1487",
       "name": "文本框 21",
       "bbox": [
@@ -2210,7 +2210,7 @@
       "order": 33,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/h43eh8za",
+      "aid": "im/072tcrax",
       "id": "1507",
       "name": "图片 22",
       "bbox": [
@@ -2236,7 +2236,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d0zu5o32",
+      "aid": "sh/o7ut0bud",
       "id": "1489",
       "name": "文本框 23",
       "bbox": [
@@ -2293,7 +2293,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vqp876pw",
+      "aid": "sh/mdo7udsv",
       "id": "1490",
       "name": "左箭头 24",
       "bbox": [
@@ -2332,7 +2332,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/upg7yl8b",
+      "aid": "sh/7ex83it0",
       "id": "1491",
       "name": "左箭头 25",
       "bbox": [
@@ -2371,7 +2371,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hsrq9g72",
+      "aid": "sh/8f6pwnal",
       "id": "1492",
       "name": "文本框 26",
       "bbox": [
@@ -2438,7 +2438,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gryp0bqh",
+      "aid": "sh/9gfq5sb6",
       "id": "1493",
       "name": "Google Shape;112;p13",
       "bbox": [
@@ -2521,7 +2521,7 @@
       "order": 39,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/i5cvqd0f",
+      "aid": "im/z2xsf69w",
       "id": "1508",
       "name": "图片 35",
       "bbox": [
@@ -2546,7 +2546,7 @@
       "order": 40,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/7ytsbip8",
+      "aid": "tb/e1gr6psj",
       "id": "1509",
       "name": "表格 28",
       "bbox": [
@@ -2555,8 +2555,8 @@
         288.72,
         241.55
       ],
-      "text": "客户画像与客群分层  多维标签体系，精细分层\n三分一圈洞察体系  企业多维度评分体系\n收入预测与潜力评估  预测客户未来价值与成长\n资产配置与需求洞察  识别客户需求 服务方案\n访前一页纸报告体系  3分钟掌握企业全貌\n企业产业智能绘链  产业链节点及客群挖掘\n工具支撑  客户画像、访前一页纸、朋友圈等",
-      "textPreview": "客户画像与客群分层  多维标签体系，精细分层 | 三分一圈洞察体系  企业多维度评分体系 | 收入预测与潜力评估  预测客户未来价值与成长 | 资产配置与需求洞察  识别客户需求 服务方案 | 访前一页纸报告体系  3分钟掌握企业全貌 | 企业产业智能绘链  产业链节点及客...",
+      "text": "客户分层  多维标签体系与客群洞察\n价值评估  识别客户潜力与成长空间\n需求洞察  匹配差异化服务方案\n客户概览  快速掌握关键信息\n关系图谱  发现关联节点与机会\n服务建议  沉淀可执行经营动作\n工具支撑  客户洞察、客群分析等",
+      "textPreview": "客户分层  多维标签体系与客群洞察 | 价值评估  识别客户潜力与成长空间 | 需求洞察  匹配差异化服务方案 | 客户概览  快速掌握关键信息 | 关系图谱  发现关联节点与机会 | 服务建议  沉淀可执行经营动作 | 工具支撑  客户洞察、客群分析等",
       "rows": 7,
       "cols": 1,
       "cells": [
@@ -2570,36 +2570,21 @@
             288.72,
             34.51
           ],
-          "text": "客户画像与客群分层  多维标签体系，精细分层",
-          "textPreview": "客户画像与客群分层  多维标签体系，精细分层",
+          "text": "客户分层  多维标签体系与客群洞察",
+          "textPreview": "客户分层  多维标签体系与客群洞察",
           "paragraphs": [
             {
               "index": 1,
-              "text": "客户画像与客群分层  多维标签体系，精细分层",
+              "text": "客户分层  多维标签体系与客群洞察",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "客户画像与客群分层",
+                  "text": "客户分层  多维标签体系与客群洞察",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "多维标签体系，精细分层",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2615,36 +2600,21 @@
             288.72,
             34.51
           ],
-          "text": "三分一圈洞察体系  企业多维度评分体系",
-          "textPreview": "三分一圈洞察体系  企业多维度评分体系",
+          "text": "价值评估  识别客户潜力与成长空间",
+          "textPreview": "价值评估  识别客户潜力与成长空间",
           "paragraphs": [
             {
               "index": 1,
-              "text": "三分一圈洞察体系  企业多维度评分体系",
+              "text": "价值评估  识别客户潜力与成长空间",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "三分一圈洞察体系",
+                  "text": "价值评估  识别客户潜力与成长空间",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "企业多维度评分体系",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2660,36 +2630,21 @@
             288.72,
             34.51
           ],
-          "text": "收入预测与潜力评估  预测客户未来价值与成长",
-          "textPreview": "收入预测与潜力评估  预测客户未来价值与成长",
+          "text": "需求洞察  匹配差异化服务方案",
+          "textPreview": "需求洞察  匹配差异化服务方案",
           "paragraphs": [
             {
               "index": 1,
-              "text": "收入预测与潜力评估  预测客户未来价值与成长",
+              "text": "需求洞察  匹配差异化服务方案",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "收入预测与潜力评估",
+                  "text": "需求洞察  匹配差异化服务方案",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "预测客户未来价值与成长",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2705,36 +2660,21 @@
             288.72,
             34.51
           ],
-          "text": "资产配置与需求洞察  识别客户需求 服务方案",
-          "textPreview": "资产配置与需求洞察  识别客户需求 服务方案",
+          "text": "客户概览  快速掌握关键信息",
+          "textPreview": "客户概览  快速掌握关键信息",
           "paragraphs": [
             {
               "index": 1,
-              "text": "资产配置与需求洞察  识别客户需求 服务方案",
+              "text": "客户概览  快速掌握关键信息",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "资产配置与需求洞察",
+                  "text": "客户概览  快速掌握关键信息",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "识别客户需求 服务方案",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2750,43 +2690,21 @@
             288.72,
             34.51
           ],
-          "text": "访前一页纸报告体系  3分钟掌握企业全貌",
-          "textPreview": "访前一页纸报告体系  3分钟掌握企业全貌",
+          "text": "关系图谱  发现关联节点与机会",
+          "textPreview": "关系图谱  发现关联节点与机会",
           "paragraphs": [
             {
               "index": 1,
-              "text": "访前一页纸报告体系  3分钟掌握企业全貌",
+              "text": "关系图谱  发现关联节点与机会",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "访前一页纸报告体系",
+                  "text": "关系图谱  发现关联节点与机会",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "3",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "分钟掌握企业全貌",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2802,36 +2720,21 @@
             288.72,
             34.51
           ],
-          "text": "企业产业智能绘链  产业链节点及客群挖掘",
-          "textPreview": "企业产业智能绘链  产业链节点及客群挖掘",
+          "text": "服务建议  沉淀可执行经营动作",
+          "textPreview": "服务建议  沉淀可执行经营动作",
           "paragraphs": [
             {
               "index": 1,
-              "text": "企业产业智能绘链  产业链节点及客群挖掘",
+              "text": "服务建议  沉淀可执行经营动作",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "企业产业智能绘链",
+                  "text": "服务建议  沉淀可执行经营动作",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "产业链节点及客群挖掘",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2847,36 +2750,21 @@
             288.72,
             34.51
           ],
-          "text": "工具支撑  客户画像、访前一页纸、朋友圈等",
-          "textPreview": "工具支撑  客户画像、访前一页纸、朋友圈等",
+          "text": "工具支撑  客户洞察、客群分析等",
+          "textPreview": "工具支撑  客户洞察、客群分析等",
           "paragraphs": [
             {
               "index": 1,
-              "text": "工具支撑  客户画像、访前一页纸、朋友圈等",
+              "text": "工具支撑  客户洞察、客群分析等",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "工具支撑",
+                  "text": "工具支撑  客户洞察、客群分析等",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 18.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "客户画像、访前一页纸、朋友圈等",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -2888,7 +2776,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/to7q5grq",
+      "aid": "sh/w3q90nax",
       "id": "1496",
       "name": "圆角矩形 27",
       "bbox": [
@@ -2926,7 +2814,7 @@
       "order": 42,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/9o36dkvm",
+      "aid": "tb/47epgvqh",
       "id": "1510",
       "name": "表格 40",
       "bbox": [
@@ -2935,8 +2823,8 @@
         288.72,
         242.61
       ],
-      "text": "地图获客  营销地图、3公里获客、精准触达\n一客一策  客户资产配置方案、个性化推荐\n代发锦囊  代发客群价值挖掘，提升转换\n票据获客  票据实时线索传递，高效获客\n交叉销售  4A客户、朋友圈，发现营销机会\n策略库  策略库、模型库、规则沉淀复用\n工具支撑  产业大脑、营销地图、商情风铃",
-      "textPreview": "地图获客  营销地图、3公里获客、精准触达 | 一客一策  客户资产配置方案、个性化推荐 | 代发锦囊  代发客群价值挖掘，提升转换 | 票据获客  票据实时线索传递，高效获客 | 交叉销售  4A客户、朋友圈，发现营销机会 | 策略库  策略库、模型库、规则沉淀复用 | ...",
+      "text": "场景获客  识别机会并精准触达\n一客一策  生成个性化服务方案\n客户经营  挖掘客群价值并提升转化\n线索运营  实时传递与高效跟进\n交叉销售  发现组合营销机会\n策略沉淀  模型与规则复用\n工具支撑  营销平台、策略平台等",
+      "textPreview": "场景获客  识别机会并精准触达 | 一客一策  生成个性化服务方案 | 客户经营  挖掘客群价值并提升转化 | 线索运营  实时传递与高效跟进 | 交叉销售  发现组合营销机会 | 策略沉淀  模型与规则复用 | 工具支撑  营销平台、策略平台等",
       "rows": 7,
       "cols": 1,
       "cells": [
@@ -2950,50 +2838,21 @@
             288.72,
             34.66
           ],
-          "text": "地图获客  营销地图、3公里获客、精准触达",
-          "textPreview": "地图获客  营销地图、3公里获客、精准触达",
+          "text": "场景获客  识别机会并精准触达",
+          "textPreview": "场景获客  识别机会并精准触达",
           "paragraphs": [
             {
               "index": 1,
-              "text": "地图获客  营销地图、3公里获客、精准触达",
+              "text": "场景获客  识别机会并精准触达",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "地图获客",
+                  "text": "场景获客  识别机会并精准触达",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "营销地图、",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "3",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 5,
-                  "text": "公里获客、精准触达",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3009,36 +2868,21 @@
             288.72,
             34.66
           ],
-          "text": "一客一策  客户资产配置方案、个性化推荐",
-          "textPreview": "一客一策  客户资产配置方案、个性化推荐",
+          "text": "一客一策  生成个性化服务方案",
+          "textPreview": "一客一策  生成个性化服务方案",
           "paragraphs": [
             {
               "index": 1,
-              "text": "一客一策  客户资产配置方案、个性化推荐",
+              "text": "一客一策  生成个性化服务方案",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "一客一策",
+                  "text": "一客一策  生成个性化服务方案",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "客户资产配置方案、个性化推荐",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3054,36 +2898,21 @@
             288.72,
             34.66
           ],
-          "text": "代发锦囊  代发客群价值挖掘，提升转换",
-          "textPreview": "代发锦囊  代发客群价值挖掘，提升转换",
+          "text": "客户经营  挖掘客群价值并提升转化",
+          "textPreview": "客户经营  挖掘客群价值并提升转化",
           "paragraphs": [
             {
               "index": 1,
-              "text": "代发锦囊  代发客群价值挖掘，提升转换",
+              "text": "客户经营  挖掘客群价值并提升转化",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "代发锦囊",
+                  "text": "客户经营  挖掘客群价值并提升转化",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "代发客群价值挖掘，提升转换",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3099,36 +2928,21 @@
             288.72,
             34.66
           ],
-          "text": "票据获客  票据实时线索传递，高效获客",
-          "textPreview": "票据获客  票据实时线索传递，高效获客",
+          "text": "线索运营  实时传递与高效跟进",
+          "textPreview": "线索运营  实时传递与高效跟进",
           "paragraphs": [
             {
               "index": 1,
-              "text": "票据获客  票据实时线索传递，高效获客",
+              "text": "线索运营  实时传递与高效跟进",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "票据获客",
+                  "text": "线索运营  实时传递与高效跟进",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "票据实时线索传递，高效获客",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3144,43 +2958,21 @@
             288.72,
             34.66
           ],
-          "text": "交叉销售  4A客户、朋友圈，发现营销机会",
-          "textPreview": "交叉销售  4A客户、朋友圈，发现营销机会",
+          "text": "交叉销售  发现组合营销机会",
+          "textPreview": "交叉销售  发现组合营销机会",
           "paragraphs": [
             {
               "index": 1,
-              "text": "交叉销售  4A客户、朋友圈，发现营销机会",
+              "text": "交叉销售  发现组合营销机会",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "交叉销售",
+                  "text": "交叉销售  发现组合营销机会",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "4A",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "客户、朋友圈，发现营销机会",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3196,36 +2988,21 @@
             288.72,
             34.66
           ],
-          "text": "策略库  策略库、模型库、规则沉淀复用",
-          "textPreview": "策略库  策略库、模型库、规则沉淀复用",
+          "text": "策略沉淀  模型与规则复用",
+          "textPreview": "策略沉淀  模型与规则复用",
           "paragraphs": [
             {
               "index": 1,
-              "text": "策略库  策略库、模型库、规则沉淀复用",
+              "text": "策略沉淀  模型与规则复用",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "策略库",
+                  "text": "策略沉淀  模型与规则复用",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "策略库、模型库、规则沉淀复用",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3241,36 +3018,21 @@
             288.72,
             34.66
           ],
-          "text": "工具支撑  产业大脑、营销地图、商情风铃",
-          "textPreview": "工具支撑  产业大脑、营销地图、商情风铃",
+          "text": "工具支撑  营销平台、策略平台等",
+          "textPreview": "工具支撑  营销平台、策略平台等",
           "paragraphs": [
             {
               "index": 1,
-              "text": "工具支撑  产业大脑、营销地图、商情风铃",
+              "text": "工具支撑  营销平台、策略平台等",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "工具支撑",
+                  "text": "工具支撑  营销平台、策略平台等",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 16,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "产业大脑、营销地图、商情风铃",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3282,7 +3044,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jy5ozm9o",
+      "aid": "sh/i58r2xs3",
       "id": "1498",
       "name": "圆角矩形 44",
       "bbox": [
@@ -3320,7 +3082,7 @@
       "order": 44,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/8na54feh",
+      "aid": "tb/58n69072",
       "id": "1511",
       "name": "表格 47",
       "bbox": [
@@ -3329,8 +3091,8 @@
         288.72,
         242.88
       ],
-      "text": "全景监控  信用/司法/舆情/经营实时监控\n授信审批赋能  预分展模型+穿透识别，辅助审批\n标准化产品风控  1+N模型体系，支持标准化产品\n合规风控  反欺诈/反冼钱/数据安全合规\n贷后监测与预警  贷后行为监测，风险预前置\n模型管理  模型全生命周期管理与持续优化\n工具支撑  风控模型平台、数安平台等",
-      "textPreview": "全景监控  信用/司法/舆情/经营实时监控 | 授信审批赋能  预分展模型+穿透识别，辅助审批 | 标准化产品风控  1+N模型体系，支持标准化产品 | 合规风控  反欺诈/反冼钱/数据安全合规 | 贷后监测与预警  贷后行为监测，风险预前置 | 模型管理  模型全生命周期...",
+      "text": "全景监控  多维风险实时监测\n审批支持  模型辅助识别与判断\n标准产品  通用模型体系支撑\n合规管理  数据安全与风险合规\n贷后预警  风险信号提前识别\n模型管理  全生命周期持续优化\n工具支撑  风险平台、模型平台等",
+      "textPreview": "全景监控  多维风险实时监测 | 审批支持  模型辅助识别与判断 | 标准产品  通用模型体系支撑 | 合规管理  数据安全与风险合规 | 贷后预警  风险信号提前识别 | 模型管理  全生命周期持续优化 | 工具支撑  风险平台、模型平台等",
       "rows": 7,
       "cols": 1,
       "cells": [
@@ -3344,78 +3106,21 @@
             288.72,
             34.7
           ],
-          "text": "全景监控  信用/司法/舆情/经营实时监控",
-          "textPreview": "全景监控  信用/司法/舆情/经营实时监控",
+          "text": "全景监控  多维风险实时监测",
+          "textPreview": "全景监控  多维风险实时监测",
           "paragraphs": [
             {
               "index": 1,
-              "text": "全景监控  信用/司法/舆情/经营实时监控",
+              "text": "全景监控  多维风险实时监测",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "全景监控",
+                  "text": "全景监控  多维风险实时监测",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "信用",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "/",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 5,
-                  "text": "司法",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 6,
-                  "text": "/",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 7,
-                  "text": "舆情",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 8,
-                  "text": "/",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 9,
-                  "text": "经营实时监控",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3431,50 +3136,21 @@
             288.72,
             34.7
           ],
-          "text": "授信审批赋能  预分展模型+穿透识别，辅助审批",
-          "textPreview": "授信审批赋能  预分展模型+穿透识别，辅助审批",
+          "text": "审批支持  模型辅助识别与判断",
+          "textPreview": "审批支持  模型辅助识别与判断",
           "paragraphs": [
             {
               "index": 1,
-              "text": "授信审批赋能  预分展模型+穿透识别，辅助审批",
+              "text": "审批支持  模型辅助识别与判断",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "授信审批赋能",
+                  "text": "审批支持  模型辅助识别与判断",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "预分展模型",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "+",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 5,
-                  "text": "穿透识别，辅助审批",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3490,43 +3166,21 @@
             288.72,
             34.7
           ],
-          "text": "标准化产品风控  1+N模型体系，支持标准化产品",
-          "textPreview": "标准化产品风控  1+N模型体系，支持标准化产品",
+          "text": "标准产品  通用模型体系支撑",
+          "textPreview": "标准产品  通用模型体系支撑",
           "paragraphs": [
             {
               "index": 1,
-              "text": "标准化产品风控  1+N模型体系，支持标准化产品",
+              "text": "标准产品  通用模型体系支撑",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "标准化产品风控",
+                  "text": "标准产品  通用模型体系支撑",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "1+N",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "模型体系，支持标准化产品",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3542,64 +3196,21 @@
             288.72,
             34.7
           ],
-          "text": "合规风控  反欺诈/反冼钱/数据安全合规",
-          "textPreview": "合规风控  反欺诈/反冼钱/数据安全合规",
+          "text": "合规管理  数据安全与风险合规",
+          "textPreview": "合规管理  数据安全与风险合规",
           "paragraphs": [
             {
               "index": 1,
-              "text": "合规风控  反欺诈/反冼钱/数据安全合规",
+              "text": "合规管理  数据安全与风险合规",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "合规风控",
+                  "text": "合规管理  数据安全与风险合规",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "反欺诈",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "/",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 5,
-                  "text": "反冼钱",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 6,
-                  "text": "/",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 7,
-                  "text": "数据安全合规",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3615,36 +3226,21 @@
             288.72,
             34.7
           ],
-          "text": "贷后监测与预警  贷后行为监测，风险预前置",
-          "textPreview": "贷后监测与预警  贷后行为监测，风险预前置",
+          "text": "贷后预警  风险信号提前识别",
+          "textPreview": "贷后预警  风险信号提前识别",
           "paragraphs": [
             {
               "index": 1,
-              "text": "贷后监测与预警  贷后行为监测，风险预前置",
+              "text": "贷后预警  风险信号提前识别",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "贷后监测与预警",
+                  "text": "贷后预警  风险信号提前识别",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "贷后行为监测，风险预前置",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3660,36 +3256,21 @@
             288.72,
             34.7
           ],
-          "text": "模型管理  模型全生命周期管理与持续优化",
-          "textPreview": "模型管理  模型全生命周期管理与持续优化",
+          "text": "模型管理  全生命周期持续优化",
+          "textPreview": "模型管理  全生命周期持续优化",
           "paragraphs": [
             {
               "index": 1,
-              "text": "模型管理  模型全生命周期管理与持续优化",
+              "text": "模型管理  全生命周期持续优化",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "模型管理",
+                  "text": "模型管理  全生命周期持续优化",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "模型全生命周期管理与持续优化",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3705,28 +3286,21 @@
             288.72,
             34.7
           ],
-          "text": "工具支撑  风控模型平台、数安平台等",
-          "textPreview": "工具支撑  风控模型平台、数安平台等",
+          "text": "工具支撑  风险平台、模型平台等",
+          "textPreview": "工具支撑  风险平台、模型平台等",
           "paragraphs": [
             {
               "index": 1,
-              "text": "工具支撑  风控模型平台、数安平台等",
+              "text": "工具支撑  风险平台、模型平台等",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "工具支撑",
+                  "text": "工具支撑  风险平台、模型平台等",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  风控模型平台、数安平台等",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3738,7 +3312,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lsb6xczm",
+      "aid": "sh/4fed47a5",
       "id": "1500",
       "name": "圆角矩形 48",
       "bbox": [
@@ -3776,7 +3350,7 @@
       "order": 46,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/nm14badw",
+      "aid": "tb/ilw7el8b",
       "id": "1512",
       "name": "表格 51",
       "bbox": [
@@ -3785,8 +3359,8 @@
         288.72,
         242.61
       ],
-      "text": "管理驾驶舱  经营全景量现，辅助科学决策\n经营早报、夕报  关键指标日报/夕报，快速洞察\n机构资金云图  资金流向监控，提升资金效率\n支行大厅  支行经营看板，问题快速定位\n绩效管理与目标拆解  目标分解，所做即所见\n数据穿透与精细运营  从总行到支行，穿透运营\n工具支撑 驾驶舱、魔数师、续效系统等",
-      "textPreview": "管理驾驶舱  经营全景量现，辅助科学决策 | 经营早报、夕报  关键指标日报/夕报，快速洞察 | 机构资金云图  资金流向监控，提升资金效率 | 支行大厅  支行经营看板，问题快速定位 | 绩效管理与目标拆解  目标分解，所做即所见 | 数据穿透与精细运营  从总行到支行，...",
+      "text": "经营驾驶舱  全景指标辅助决策\n经营简报  关键指标快速洞察\n资源视图  资源流向与效率分析\n网点看板  经营问题快速定位\n目标拆解  任务进度清晰呈现\n穿透分析  从总部到一线精细运营\n工具支撑  驾驶舱、分析平台等",
+      "textPreview": "经营驾驶舱  全景指标辅助决策 | 经营简报  关键指标快速洞察 | 资源视图  资源流向与效率分析 | 网点看板  经营问题快速定位 | 目标拆解  任务进度清晰呈现 | 穿透分析  从总部到一线精细运营 | 工具支撑  驾驶舱、分析平台等",
       "rows": 7,
       "cols": 1,
       "cells": [
@@ -3800,36 +3374,21 @@
             288.72,
             34.66
           ],
-          "text": "管理驾驶舱  经营全景量现，辅助科学决策",
-          "textPreview": "管理驾驶舱  经营全景量现，辅助科学决策",
+          "text": "经营驾驶舱  全景指标辅助决策",
+          "textPreview": "经营驾驶舱  全景指标辅助决策",
           "paragraphs": [
             {
               "index": 1,
-              "text": "管理驾驶舱  经营全景量现，辅助科学决策",
+              "text": "经营驾驶舱  全景指标辅助决策",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "管理驾驶舱",
+                  "text": "经营驾驶舱  全景指标辅助决策",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "经营全景量现，辅助科学决策",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3845,50 +3404,21 @@
             288.72,
             34.66
           ],
-          "text": "经营早报、夕报  关键指标日报/夕报，快速洞察",
-          "textPreview": "经营早报、夕报  关键指标日报/夕报，快速洞察",
+          "text": "经营简报  关键指标快速洞察",
+          "textPreview": "经营简报  关键指标快速洞察",
           "paragraphs": [
             {
               "index": 1,
-              "text": "经营早报、夕报  关键指标日报/夕报，快速洞察",
+              "text": "经营简报  关键指标快速洞察",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "经营早报、夕报",
+                  "text": "经营简报  关键指标快速洞察",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "关键指标日报",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 4,
-                  "text": "/",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
-                },
-                {
-                  "index": 5,
-                  "text": "夕报，快速洞察",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3904,36 +3434,21 @@
             288.72,
             34.66
           ],
-          "text": "机构资金云图  资金流向监控，提升资金效率",
-          "textPreview": "机构资金云图  资金流向监控，提升资金效率",
+          "text": "资源视图  资源流向与效率分析",
+          "textPreview": "资源视图  资源流向与效率分析",
           "paragraphs": [
             {
               "index": 1,
-              "text": "机构资金云图  资金流向监控，提升资金效率",
+              "text": "资源视图  资源流向与效率分析",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "机构资金云图",
+                  "text": "资源视图  资源流向与效率分析",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "资金流向监控，提升资金效率",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3949,36 +3464,21 @@
             288.72,
             34.66
           ],
-          "text": "支行大厅  支行经营看板，问题快速定位",
-          "textPreview": "支行大厅  支行经营看板，问题快速定位",
+          "text": "网点看板  经营问题快速定位",
+          "textPreview": "网点看板  经营问题快速定位",
           "paragraphs": [
             {
               "index": 1,
-              "text": "支行大厅  支行经营看板，问题快速定位",
+              "text": "网点看板  经营问题快速定位",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "支行大厅",
+                  "text": "网点看板  经营问题快速定位",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "支行经营看板，问题快速定位",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -3994,36 +3494,21 @@
             288.72,
             34.66
           ],
-          "text": "绩效管理与目标拆解  目标分解，所做即所见",
-          "textPreview": "绩效管理与目标拆解  目标分解，所做即所见",
+          "text": "目标拆解  任务进度清晰呈现",
+          "textPreview": "目标拆解  任务进度清晰呈现",
           "paragraphs": [
             {
               "index": 1,
-              "text": "绩效管理与目标拆解  目标分解，所做即所见",
+              "text": "目标拆解  任务进度清晰呈现",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "绩效管理与目标拆解",
+                  "text": "目标拆解  任务进度清晰呈现",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "目标分解，所做即所见",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -4039,36 +3524,21 @@
             288.72,
             34.66
           ],
-          "text": "数据穿透与精细运营  从总行到支行，穿透运营",
-          "textPreview": "数据穿透与精细运营  从总行到支行，穿透运营",
+          "text": "穿透分析  从总部到一线精细运营",
+          "textPreview": "穿透分析  从总部到一线精细运营",
           "paragraphs": [
             {
               "index": 1,
-              "text": "数据穿透与精细运营  从总行到支行，穿透运营",
+              "text": "穿透分析  从总部到一线精细运营",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "数据穿透与精细运营",
+                  "text": "穿透分析  从总部到一线精细运营",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": "  ",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568",
-                  "bold": true
-                },
-                {
-                  "index": 3,
-                  "text": "从总行到支行，穿透运营",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -4084,28 +3554,21 @@
             288.72,
             34.66
           ],
-          "text": "工具支撑 驾驶舱、魔数师、续效系统等",
-          "textPreview": "工具支撑 驾驶舱、魔数师、续效系统等",
+          "text": "工具支撑  驾驶舱、分析平台等",
+          "textPreview": "工具支撑  驾驶舱、分析平台等",
           "paragraphs": [
             {
               "index": 1,
-              "text": "工具支撑 驾驶舱、魔数师、续效系统等",
+              "text": "工具支撑  驾驶舱、分析平台等",
               "lineSpacingPercent": 100000,
               "runs": [
                 {
                   "index": 1,
-                  "text": "工具支撑",
+                  "text": "工具支撑  驾驶舱、分析平台等",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "#4A5568",
                   "bold": true
-                },
-                {
-                  "index": 2,
-                  "text": " 驾驶舱、魔数师、续效系统等",
-                  "fontSize": 10.67,
-                  "typeface": "微软雅黑",
-                  "color": "#4A5568"
                 }
               ]
             }
@@ -4117,7 +3580,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zqtov2hg",
+      "aid": "sh/2dwv2xsf",
       "id": "1502",
       "name": "Google Shape;119;p13",
       "bbox": [
@@ -4193,7 +3656,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y507mx0b",
+      "aid": "sh/3e5cb290",
       "id": "1503",
       "name": "Google Shape;126;p13",
       "bbox": [
@@ -4283,7 +3746,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9wb61czy",
+      "aid": "sh/cjyd87ah",
       "id": "1504",
       "name": "Google Shape;133;p13",
       "bbox": [
@@ -4373,7 +3836,7 @@
       "order": 50,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/6xwfexkr",
+      "aid": "im/vmp87y98",
       "id": "1513",
       "name": "图片 56",
       "bbox": [
@@ -4398,7 +3861,7 @@
       "order": 51,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/147ytwje",
+      "aid": "im/4rip4nqp",
       "id": "1514",
       "name": "图片 57",
       "bbox": [
@@ -4423,7 +3886,7 @@
       "order": 52,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/g3yhkr2t",
+      "aid": "im/5crqdsra",
       "id": "1515",
       "name": "图片 58",
       "bbox": [

@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/kharte",
-    "id": "kharte",
+    "aid": "sl/xodcrp",
+    "id": "xodcrp",
     "slide": 2,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -413,7 +413,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vq9o3y9w",
+      "aid": "sh/8ne9cjyh",
       "id": "799",
       "name": "矩形 51",
       "bbox": [
@@ -458,7 +458,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/a9orud43",
+      "aid": "sh/lobmp03u",
       "id": "800",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -523,7 +523,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vahs3ilo",
+      "aid": "sh/0325wvm9",
       "id": "801",
       "name": "文本框 44",
       "bbox": [
@@ -583,7 +583,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/id8ryd4f",
+      "aid": "sh/d0bml03i",
       "id": "804",
       "name": "任意形状 9",
       "bbox": [
@@ -630,7 +630,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jehs7il0",
+      "aid": "sh/cz25svmx",
       "id": "805",
       "name": "任意形状 11",
       "bbox": [
@@ -669,7 +669,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kfq90nm5",
+      "aid": "sh/byt4jqls",
       "id": "806",
       "name": "Freeform 32",
       "bbox": [
@@ -708,7 +708,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5gza9s3q",
+      "aid": "sh/qx0nql47",
       "id": "807",
       "name": "任意形状 13",
       "bbox": [
@@ -754,7 +754,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6h8r2x4b",
+      "aid": "sh/xwv6xk32",
       "id": "808",
       "name": "椭圆 14",
       "bbox": [
@@ -801,7 +801,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7i1sb2lw",
+      "aid": "sh/wvm54fmh",
       "id": "809",
       "name": "椭圆 15",
       "bbox": [
@@ -848,7 +848,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hc3u1wny",
+      "aid": "sh/upwb2xgn",
       "id": "810",
       "name": "椭圆 16",
       "bbox": [
@@ -895,7 +895,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gbud8r6d",
+      "aid": "sh/vq5sb2x8",
       "id": "811",
       "name": "任意形状 18",
       "bbox": [
@@ -934,7 +934,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/falczm58",
+      "aid": "sh/gret4nyt",
       "id": "812",
       "name": "任意形状 19",
       "bbox": [
@@ -973,7 +973,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u9cb6hon",
+      "aid": "sh/hsnadsfy",
       "id": "813",
       "name": "圆角矩形 20",
       "bbox": [
@@ -1041,7 +1041,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p03u5wna",
+      "aid": "sh/61cbydgb",
       "id": "814",
       "name": "圆角矩形 21",
       "bbox": [
@@ -1109,7 +1109,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4zudcr6p",
+      "aid": "sh/725s7ixw",
       "id": "815",
       "name": "圆角矩形 22",
       "bbox": [
@@ -1177,7 +1177,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3elc3m54",
+      "aid": "sh/8net0nyh",
       "id": "816",
       "name": "任意形状 23",
       "bbox": [
@@ -1216,7 +1216,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2dcva1oj",
+      "aid": "sh/tona9sf2",
       "id": "817",
       "name": "任意形状 24",
       "bbox": [
@@ -1255,7 +1255,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d4nu9gn6",
+      "aid": "sh/qxgbahgv",
       "id": "818",
       "name": "任意形状 25",
       "bbox": [
@@ -1294,7 +1294,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wj65sji9",
+      "aid": "sh/n2h8veds",
       "id": "820",
       "name": "任意形状 28",
       "bbox": [
@@ -1333,7 +1333,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xkf61ozu",
+      "aid": "sh/m18729w7",
       "id": "821",
       "name": "任意形状 29",
       "bbox": [
@@ -1379,7 +1379,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ah4nq903",
+      "aid": "sh/94jqx4vy",
       "id": "822",
       "name": "椭圆 30",
       "bbox": [
@@ -1426,7 +1426,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vixozeho",
+      "aid": "sh/o3ap4jed",
       "id": "823",
       "name": "椭圆 31",
       "bbox": [
@@ -1473,7 +1473,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kn65wji5",
+      "aid": "sh/b618zedo",
       "id": "824",
       "name": "椭圆 32",
       "bbox": [
@@ -1520,7 +1520,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5of65ozq",
+      "aid": "sh/a5s769w3",
       "id": "825",
       "name": "文本框 33",
       "bbox": [
@@ -1581,7 +1581,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ilonu90f",
+      "aid": "sh/x8jq1ovu",
       "id": "826",
       "name": "任意形状 34",
       "bbox": [
@@ -1620,7 +1620,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jmxo3ehk",
+      "aid": "sh/w7a98je9",
       "id": "827",
       "name": "任意形状 35",
       "bbox": [
@@ -1659,7 +1659,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0rm5kzi1",
+      "aid": "sh/jul83yd0",
       "id": "828",
       "name": "圆角矩形 36",
       "bbox": [
@@ -1727,7 +1727,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lsvmt4zm",
+      "aid": "sh/ytsratwf",
       "id": "829",
       "name": "圆角矩形 37",
       "bbox": [
@@ -1795,7 +1795,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3m18z214",
+      "aid": "sh/gzup03ad",
       "id": "830",
       "name": "圆角矩形 38",
       "bbox": [
@@ -1863,7 +1863,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2lsrqxkj",
+      "aid": "sh/h03qt8by",
       "id": "831",
       "name": "任意形状 39",
       "bbox": [
@@ -1902,7 +1902,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p8jq1sja",
+      "aid": "sh/uxc7ytsn",
       "id": "832",
       "name": "任意形状 40",
       "bbox": [
@@ -1941,7 +1941,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/47a9s72p",
+      "aid": "sh/vyloryt8",
       "id": "833",
       "name": "任意形状 41",
       "bbox": [
@@ -1980,7 +1980,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fi18vi1s",
+      "aid": "sh/8vupwjah",
       "id": "834",
       "name": "文本框 27",
       "bbox": [
@@ -2039,7 +2039,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/uhsrmdkn",
+      "aid": "sh/tw36pob2",
       "id": "835",
       "name": "椭圆 54",
       "bbox": [
@@ -2086,7 +2086,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hkjqxsjy",
+      "aid": "sh/69s7u9sb",
       "id": "836",
       "name": "圆角矩形 55",
       "bbox": [
@@ -2154,7 +2154,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gja9on2d",
+      "aid": "sh/7alonetw",
       "id": "837",
       "name": "椭圆 56",
       "bbox": [
@@ -2201,7 +2201,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7eh8ri1w",
+      "aid": "sh/k7apsja5",
       "id": "838",
       "name": "圆角矩形 57",
       "bbox": [
@@ -2269,7 +2269,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6d87idkb",
+      "aid": "sh/l8j6lobq",
       "id": "839",
       "name": "矩形: 圆角 25",
       "bbox": [
@@ -2329,7 +2329,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mlsvm1gv",
+      "aid": "sh/9czmtkri",
       "id": "840",
       "name": "文本框 64",
       "bbox": [
@@ -2459,7 +2459,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7m1cv6xg",
+      "aid": "sh/obqlkfqx",
       "id": "841",
       "name": "矩形 99",
       "bbox": [
@@ -2504,7 +2504,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8nudoby1",
+      "aid": "sh/nax4ra9s",
       "id": "842",
       "name": "矩形: 圆角 25",
       "bbox": [
@@ -2514,8 +2514,8 @@
         42.63
       ],
       "geometry": "roundRect",
-      "text": "“6544”产品运营服务体系标准",
-      "textPreview": "“6544”产品运营服务体系标准",
+      "text": "示例产品运营服务体系",
+      "textPreview": "示例产品运营服务体系",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -2534,14 +2534,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "“6544”产品运营服务体系标准"
+            "text": "示例产品运营服务体系"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "“6544”产品运营服务体系标准",
+          "text": "示例产品运营服务体系",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2549,7 +2549,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "“6544”产品运营服务体系标准",
+              "text": "示例产品运营服务体系",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#FFFFFF",
@@ -2564,7 +2564,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zy1cr6xk",
+      "aid": "sh/wfq5ofq9",
       "id": "845",
       "name": "Object 19",
       "bbox": [
@@ -2612,7 +2612,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0jatkbyp",
+      "aid": "sh/beh4va9o",
       "id": "846",
       "name": "文本框 112",
       "bbox": [
@@ -2623,8 +2623,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "9",
-      "textPreview": "9",
+      "text": "B",
+      "textPreview": "B",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2643,19 +2643,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "9"
+            "text": "B"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "9",
+          "text": "B",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "9",
+              "text": "B",
               "fontSize": 48,
               "typeface": "Calibri",
               "color": "#9B7F77"
@@ -2669,19 +2669,19 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lkjutgfa",
+      "aid": "sh/ad8nmp83",
       "id": "847",
       "name": "文本框 116",
       "bbox": [
         857.84,
         212.26,
         177.64,
-        89.45
+        67.09
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "通过深度运营，帮助业务提出优化建议，实现业务74%的需求\n",
-      "textPreview": "通过深度运营，帮助业务提出优化建议，实现业务74%的需求 |",
+      "text": "通过持续运营，形成约85%的需求响应闭环",
+      "textPreview": "通过持续运营，形成约85%的需求响应闭环",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2696,35 +2696,31 @@
         }
       },
       "textLayout": {
-        "lineCount": 4,
+        "lineCount": 3,
         "lines": [
           {
             "index": 1,
-            "text": "通过深度运营，帮助"
+            "text": "通过持续运营，形成"
           },
           {
             "index": 2,
-            "text": "业务提出优化建议，"
+            "text": "约85%的需求响应闭"
           },
           {
             "index": 3,
-            "text": "实现业务74%的需求"
-          },
-          {
-            "index": 4,
-            "text": ""
+            "text": "环"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "通过深度运营，帮助业务提出优化建议，实现业务74%的需求",
+          "text": "通过持续运营，形成约85%的需求响应闭环",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "通过深度运营，帮助业务提出优化建议，实现业务74%的需求",
+              "text": "通过持续运营，形成约85%的需求响应闭环",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -2738,7 +2734,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/to7ytkzq",
+      "aid": "sh/ipkjm18n",
       "id": "850",
       "name": "Object 19",
       "bbox": [
@@ -2786,7 +2782,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/snyx0zi5",
+      "aid": "sh/3qtkv6p8",
       "id": "851",
       "name": "文本框 105",
       "bbox": [
@@ -2797,8 +2793,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "8",
-      "textPreview": "8",
+      "text": "C",
+      "textPreview": "C",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2817,19 +2813,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "8"
+            "text": "C"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "8",
+          "text": "C",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "8",
+              "text": "C",
               "fontSize": 48,
               "typeface": "Calibri",
               "color": "#3F3E94"
@@ -2843,19 +2839,19 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rm5wruh0",
+      "aid": "sh/4rm1or6t",
       "id": "852",
       "name": "文本框 117",
       "bbox": [
         595.31,
         308.56,
         167.74,
-        67.05
+        47.89
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "让示例银行66%的员工能通过各种各样的数据工具使用数据",
-      "textPreview": "让示例银行66%的员工能通过各种各样的数据工具使用数据",
+      "text": "让约75%的员工能够便捷使用数据工具",
+      "textPreview": "让约75%的员工能够便捷使用数据工具",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2870,31 +2866,27 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "让示例银行66%的员"
+            "text": "让约75%的员工能够"
           },
           {
             "index": 2,
-            "text": "工能通过各种各样的"
-          },
-          {
-            "index": 3,
-            "text": "数据工具使用数据"
+            "text": "便捷使用数据工具"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "让示例银行66%的员工能通过各种各样的数据工具使用数据",
+          "text": "让约75%的员工能够便捷使用数据工具",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "让示例银行66%的员工能通过各种各样的数据工具使用数据",
+              "text": "让约75%的员工能够便捷使用数据工具",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -2908,7 +2900,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4jexwfi9",
+      "aid": "sh/redkz6pk",
       "id": "855",
       "name": "Object 19",
       "bbox": [
@@ -2956,7 +2948,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ji5wnaho",
+      "aid": "sh/cfm1sb6p",
       "id": "856",
       "name": "文本框 115",
       "bbox": [
@@ -2967,8 +2959,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "1",
-      "textPreview": "1",
+      "text": "D",
+      "textPreview": "D",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2987,19 +2979,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "1"
+            "text": "D"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "1",
+          "text": "D",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "1",
+              "text": "D",
               "fontSize": 48,
               "typeface": "Calibri",
               "color": "#FE5F4A"
@@ -3013,19 +3005,19 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ihwfu503",
+      "aid": "sh/dgv21g7a",
       "id": "857",
       "name": "文本框 119",
       "bbox": [
         857.95,
         318.24,
         167.74,
-        67.05
+        47.89
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "用户为本，有求必应，有问必答，每个产品疑问必须82%答复",
-      "textPreview": "用户为本，有求必应，有问必答，每个产品疑问必须82%答复",
+      "text": "用户问题及时响应，示例答复率为95%",
+      "textPreview": "用户问题及时响应，示例答复率为95%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3040,31 +3032,27 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "用户为本，有求必应"
+            "text": "用户问题及时响应，"
           },
           {
             "index": 2,
-            "text": "，有问必答，每个产"
-          },
-          {
-            "index": 3,
-            "text": "品疑问必须82%答复"
+            "text": "示例答复率为95%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "用户为本，有求必应，有问必答，每个产品疑问必须82%答复",
+          "text": "用户问题及时响应，示例答复率为95%",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "用户为本，有求必应，有问必答，每个产品疑问必须82%答复",
+              "text": "用户问题及时响应，示例答复率为95%",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -3078,7 +3066,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8bipozu5",
+      "aid": "sh/bq58ze1w",
       "id": "860",
       "name": "Object 19",
       "bbox": [
@@ -3126,7 +3114,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9cr6x4bq",
+      "aid": "sh/apw769kb",
       "id": "861",
       "name": "文本框 109",
       "bbox": [
@@ -3137,8 +3125,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "7",
-      "textPreview": "7",
+      "text": "A",
+      "textPreview": "A",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3157,19 +3145,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "7"
+            "text": "A"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "7",
+          "text": "A",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "7",
+              "text": "A",
               "fontSize": 48,
               "typeface": "Calibri",
               "color": "#70AD47"
@@ -3183,19 +3171,19 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m90nm9cz",
+      "aid": "sh/xcnq1ojm",
       "id": "862",
       "name": "文本框 120",
       "bbox": [
         592.29,
         203.6,
         184.93,
-        67.05
+        47.89
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "降低工具使用难度，通过培训让57%的用户都能轻松使用产品",
-      "textPreview": "降低工具使用难度，通过培训让57%的用户都能轻松使用产品",
+      "text": "降低使用门槛，让约65%的用户轻松上手",
+      "textPreview": "降低使用门槛，让约65%的用户轻松上手",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3210,31 +3198,27 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "降低工具使用难度，通"
+            "text": "降低使用门槛，让约65"
           },
           {
             "index": 2,
-            "text": "过培训让57%的用户都"
-          },
-          {
-            "index": 3,
-            "text": "能轻松使用产品"
+            "text": "%的用户轻松上手"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "降低工具使用难度，通过培训让57%的用户都能轻松使用产品",
+          "text": "降低使用门槛，让约65%的用户轻松上手",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "降低工具使用难度，通过培训让57%的用户都能轻松使用产品",
+              "text": "降低使用门槛，让约65%的用户轻松上手",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -3248,7 +3232,7 @@
       "order": 54,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7a9ovutk",
+      "aid": "sh/cbep8j21",
       "id": "863",
       "name": "矩形 121",
       "bbox": [
@@ -3293,7 +3277,7 @@
       "order": 55,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/k7i5kzu9",
+      "aid": "sh/nmlove1k",
       "id": "864",
       "name": "矩形: 圆角 25",
       "bbox": [
@@ -3353,7 +3337,7 @@
       "order": 56,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y5gnipc3",
+      "aid": "sh/pon6x4jq",
       "id": "866",
       "name": "直线箭头连接符 176",
       "bbox": [
@@ -3377,7 +3361,7 @@
       "order": 57,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/z69oruto",
+      "aid": "sh/onep4z25",
       "id": "867",
       "name": "直线箭头连接符 177",
       "bbox": [
@@ -3401,7 +3385,7 @@
       "order": 58,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/432pwjud",
+      "aid": "sh/7ip87y1o",
       "id": "868",
       "name": "任意形状 178",
       "bbox": [
@@ -3447,7 +3431,7 @@
       "order": 59,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/54b65oby",
+      "aid": "sh/mhg7et0j",
       "id": "869",
       "name": "任意形状 179",
       "bbox": [
@@ -3493,7 +3477,7 @@
       "order": 60,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fyxsvid0",
+      "aid": "sh/4nq58vil",
       "id": "870",
       "name": "任意形状 180",
       "bbox": [
@@ -3539,7 +3523,7 @@
       "order": 61,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/exormdwf",
+      "aid": "sh/5ojm10z6",
       "id": "871",
       "name": "任意形状 181",
       "bbox": [
@@ -3585,7 +3569,7 @@
       "order": 62,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/10faxsv6",
+      "aid": "sh/il836l0v",
       "id": "872",
       "name": "任意形状 182",
       "bbox": [
@@ -3631,7 +3615,7 @@
       "order": 63,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gz69onel",
+      "aid": "sh/jmh4zqhg",
       "id": "873",
       "name": "文本框 183",
       "bbox": [
@@ -3689,7 +3673,7 @@
       "order": 64,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/32xsz2dc",
+      "aid": "sh/sra5cvix",
       "id": "874",
       "name": "文本框 184",
       "bbox": [
@@ -3747,7 +3731,7 @@
       "order": 65,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/21orqxwr",
+      "aid": "sh/dsjm50zi",
       "id": "875",
       "name": "文本框 185",
       "bbox": [
@@ -3805,7 +3789,7 @@
       "order": 66,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4za1cv2",
+      "aid": "sh/qpsna50r",
       "id": "876",
       "name": "文本框 186",
       "bbox": [
@@ -3863,7 +3847,7 @@
       "order": 67,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o369s7eh",
+      "aid": "sh/rq143ahc",
       "id": "877",
       "name": "文本框 187",
       "bbox": [
@@ -3921,7 +3905,7 @@
       "order": 68,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/j6d8nyds",
+      "aid": "sh/0va5gfit",
       "id": "878",
       "name": "文本框 188",
       "bbox": [
@@ -3979,7 +3963,7 @@
       "order": 69,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i54retw7",
+      "aid": "sh/1w3m9kze",
       "id": "879",
       "name": "文本框 189",
       "bbox": [
@@ -4037,7 +4021,7 @@
       "order": 70,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6h0zyhk7",
+      "aid": "sh/pgrix4n6",
       "id": "880",
       "name": "文本框 190",
       "bbox": [
@@ -4095,7 +4079,7 @@
       "order": 71,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7i9grm1s",
+      "aid": "sh/ofihoz6l",
       "id": "881",
       "name": "文本框 191",
       "bbox": [
@@ -4153,7 +4137,7 @@
       "order": 72,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8jih0rid",
+      "aid": "sh/3e90vu50",
       "id": "882",
       "name": "文本框 192",
       "bbox": [
@@ -4211,7 +4195,7 @@
       "order": 73,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tkbytwjy",
+      "aid": "sh/2d0zm9ov",
       "id": "883",
       "name": "任意多边形: 形状 48",
       "bbox": [
@@ -4250,7 +4234,7 @@
       "order": 74,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ulkz2h0j",
+      "aid": "sh/1c7it4na",
       "id": "884",
       "name": "任意多边形: 形状 48",
       "bbox": [
@@ -4289,7 +4273,7 @@
       "order": 75,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vmt0vm14",
+      "aid": "sh/gbyhkz6p",
       "id": "885",
       "name": "任意多边形: 形状 48",
       "bbox": [
@@ -4328,7 +4312,7 @@
       "order": 76,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gn2h4rip",
+      "aid": "sh/fapgru54",
       "id": "886",
       "name": "任意多边形: 形状 48",
       "bbox": [
@@ -4367,7 +4351,7 @@
       "order": 77,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/apgzqxkf",
+      "aid": "sh/to7ypkny",
       "id": "888",
       "name": "任意多边形: 形状 60",
       "bbox": [
@@ -4421,7 +4405,7 @@
       "order": 78,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bqpgj21k",
+      "aid": "sh/snyhgf6d",
       "id": "889",
       "name": "矩形: 圆角 27",
       "bbox": [
@@ -4490,7 +4474,7 @@
       "order": 79,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d4f2p032",
+      "aid": "sh/itcfql4b",
       "id": "890",
       "name": "文本框 241",
       "bbox": [
@@ -4614,7 +4598,7 @@
       "order": 80,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ridknqlc",
+      "aid": "sh/4vexsvmh",
       "id": "892",
       "name": "任意多边形: 形状 60",
       "bbox": [
@@ -4668,7 +4652,7 @@
       "order": 81,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qh4julkr",
+      "aid": "sh/5gnel032",
       "id": "893",
       "name": "矩形: 圆角 27",
       "bbox": [
@@ -4737,7 +4721,7 @@
       "order": 82,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/18f2t03e",
+      "aid": "sh/upcfml4f",
       "id": "894",
       "name": "文本框 244",
       "bbox": [
@@ -4861,7 +4845,7 @@
       "order": 83,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/z6xkral8",
+      "aid": "sh/wruxobm5",
       "id": "896",
       "name": "任意多边形: 形状 60",
       "bbox": [
@@ -4915,7 +4899,7 @@
       "order": 84,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/e5ojy5kn",
+      "aid": "sh/hs3exg3q",
       "id": "897",
       "name": "矩形: 圆角 27",
       "bbox": [
@@ -4984,7 +4968,7 @@
       "order": 85,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hcv2hg3a",
+      "aid": "sh/mlsvi143",
       "id": "898",
       "name": "文本框 245",
       "bbox": [
@@ -5112,7 +5096,7 @@
       "order": 86,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/v25wf6ls",
+      "aid": "sh/0vm10fm1",
       "id": "900",
       "name": "任意多边形: 形状 60",
       "bbox": [
@@ -5166,7 +5150,7 @@
       "order": 87,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u1wfml47",
+      "aid": "sh/1wv29k3m",
       "id": "901",
       "name": "矩形: 圆角 27",
       "bbox": [
@@ -5235,7 +5219,7 @@
       "order": 88,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h4nyhg3i",
+      "aid": "sh/et4jy54v",
       "id": "902",
       "name": "文本框 246",
       "bbox": [
@@ -5359,7 +5343,7 @@
       "order": 89,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/j65gjqlo",
+      "aid": "sh/crm1wvmp",
       "id": "904",
       "name": "任意多边形: 形状 60",
       "bbox": [
@@ -5413,7 +5397,7 @@
       "order": 90,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i5wfql43",
+      "aid": "sh/dsvi503a",
       "id": "905",
       "name": "矩形: 圆角 27",
       "bbox": [
@@ -5482,7 +5466,7 @@
       "order": 91,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/587yl03u",
+      "aid": "sh/q5kjul4z",
       "id": "906",
       "name": "文本框 250",
       "bbox": [
@@ -5606,7 +5590,7 @@
       "order": 92,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/47yxsvm9",
+      "aid": "sh/rqt03qlk",
       "id": "907",
       "name": "文本框 2",
       "bbox": [
@@ -5666,7 +5650,7 @@
       "order": 93,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zalw7mlk",
+      "aid": "sh/4321svmt",
       "id": "908",
       "name": "文本框 4",
       "bbox": [
@@ -5740,7 +5724,7 @@
       "order": 94,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pgjuhsji",
+      "aid": "sh/6x0jilof",
       "id": "911",
       "name": "直接连接符 55",
       "bbox": [
@@ -5764,7 +5748,7 @@
       "order": 95,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2d8b6xkr",
+      "aid": "sh/t0b2dgn6",
       "id": "912",
       "name": "直接连接符 46",
       "bbox": [
@@ -5789,7 +5773,7 @@
       "order": 96,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gbqt4n2l",
+      "aid": "sh/v2tkfq5c",
       "id": "914",
       "name": "椭圆 200",
       "bbox": [
@@ -5836,7 +5820,7 @@
       "order": 97,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1czudsj6",
+      "aid": "sh/u1k3mlor",
       "id": "915",
       "name": "椭圆 201",
       "bbox": [
@@ -5877,7 +5861,7 @@
       "order": 98,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fahcbi10",
+      "aid": "sh/g32lov6x",
       "id": "917",
       "name": "直接连接符 7",
       "bbox": [
@@ -5901,7 +5885,7 @@
       "order": 99,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/07adg725",
+      "aid": "sh/3qtkja58",
       "id": "918",
       "name": "椭圆 198",
       "bbox": [
@@ -5947,7 +5931,7 @@
       "order": 100,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l83upcja",
+      "aid": "sh/2pk3q5on",
       "id": "919",
       "name": "椭圆 199",
       "bbox": [
@@ -5987,7 +5971,7 @@
       "order": 101,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/94zu9cbu",
+      "aid": "sh/eloni98v",
       "id": "920",
       "name": "椭圆 166",
       "bbox": [
@@ -6035,7 +6019,7 @@
       "order": 102,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/83qt07u9",
+      "aid": "sh/zmx4bepg",
       "id": "921",
       "name": "椭圆 167",
       "bbox": [
@@ -6077,7 +6061,7 @@
       "order": 103,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m1obyxc3",
+      "aid": "sh/1of6d47m",
       "id": "923",
       "name": "直接连接符 75",
       "bbox": [
@@ -6102,7 +6086,7 @@
       "order": 104,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l0fu5cbi",
+      "aid": "sh/qx4nep8z",
       "id": "924",
       "name": "椭圆 194",
       "bbox": [
@@ -6149,7 +6133,7 @@
       "order": 105,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kz6tw7ux",
+      "aid": "sh/ryd47upk",
       "id": "925",
       "name": "椭圆 195",
       "bbox": [
@@ -6190,7 +6174,7 @@
       "order": 106,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yxobuxc7",
+      "aid": "sh/dkfm947q",
       "id": "927",
       "name": "直接连接符 88",
       "bbox": [
@@ -6216,7 +6200,7 @@
       "order": 107,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xwfu1sbm",
+      "aid": "sh/at8nqt83",
       "id": "928",
       "name": "直接连接符 89",
       "bbox": [
@@ -6241,7 +6225,7 @@
       "order": 108,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cv6tsnu1",
+      "aid": "sh/behojypo",
       "id": "929",
       "name": "椭圆 170",
       "bbox": [
@@ -6288,7 +6272,7 @@
       "order": 109,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2p0zmpon",
+      "aid": "sh/l8jq9srq",
       "id": "930",
       "name": "椭圆 171",
       "bbox": [
@@ -6335,7 +6319,7 @@
       "order": 110,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3qt0fu58",
+      "aid": "sh/knapgnal",
       "id": "931",
       "name": "矩形 172",
       "bbox": [
@@ -6381,7 +6365,7 @@
       "order": 111,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/or21ozmd",
+      "aid": "sh/jm187i90",
       "id": "932",
       "name": "矩形 173",
       "bbox": [
@@ -6421,7 +6405,7 @@
       "order": 112,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/psbih4ny",
+      "aid": "sh/yls7edsf",
       "id": "933",
       "name": "文本框 202",
       "bbox": [
@@ -6432,8 +6416,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "7",
-      "textPreview": "7",
+      "text": "A",
+      "textPreview": "A",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -6453,19 +6437,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "7"
+            "text": "A"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "7",
+          "text": "A",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "7",
+              "text": "A",
               "fontSize": 32,
               "typeface": "Calibri",
               "color": "#2C77FB"
@@ -6479,7 +6463,7 @@
       "order": 113,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/e10zipob",
+      "aid": "sh/xkjq58ru",
       "id": "934",
       "name": "文本框 203",
       "bbox": [
@@ -6490,8 +6474,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "9",
-      "textPreview": "9",
+      "text": "B",
+      "textPreview": "B",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -6511,19 +6495,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "9"
+            "text": "B"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "9",
+          "text": "B",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "9",
+              "text": "B",
               "fontSize": 32,
               "typeface": "Calibri",
               "color": "#2C77FB"
@@ -6537,7 +6521,7 @@
       "order": 114,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/f290bu5w",
+      "aid": "sh/wjapc3a9",
       "id": "935",
       "name": "文本框 204",
       "bbox": [
@@ -6548,8 +6532,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "8",
-      "textPreview": "8",
+      "text": "C",
+      "textPreview": "C",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -6569,19 +6553,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "8"
+            "text": "C"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "8",
+          "text": "C",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "8",
+              "text": "C",
               "fontSize": 32,
               "typeface": "Calibri",
               "color": "#2C77FB"
@@ -6595,7 +6579,7 @@
       "order": 115,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g3ihkz6h",
+      "aid": "sh/bi183y9o",
       "id": "936",
       "name": "文本框 205",
       "bbox": [
@@ -6606,8 +6590,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "1",
-      "textPreview": "1",
+      "text": "D",
+      "textPreview": "D",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -6627,19 +6611,19 @@
         "lines": [
           {
             "index": 1,
-            "text": "1"
+            "text": "D"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "1",
+          "text": "D",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "1",
+              "text": "D",
               "fontSize": 32,
               "typeface": "Calibri",
               "color": "#2C77FB"
@@ -6653,7 +6637,7 @@
       "order": 116,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1orid4n2",
+      "aid": "sh/ah87ads3",
       "id": "937",
       "name": "文本框 207",
       "bbox": [
@@ -6737,7 +6721,7 @@
       "order": 117,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6xgze5of",
+      "aid": "sh/hg3qhcry",
       "id": "938",
       "name": "文本框 43",
       "bbox": [
@@ -6808,7 +6792,7 @@
       "order": 118,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ryp07a50",
+      "aid": "sh/gfu9o7ad",
       "id": "939",
       "name": "文本框 10",
       "bbox": [

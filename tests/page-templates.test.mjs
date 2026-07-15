@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import { access, readFile, stat } from "node:fs/promises";
 import { execFile } from "node:child_process";
+import { createRequire } from "node:module";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import test from "node:test";
 
@@ -51,6 +54,14 @@ test("validated frame map uses approved native slide duplication contract", asyn
   assert.equal(frameMap.globalEditTargets[0].targetKind, "master-image");
 });
 
+test("builder has no broad numeric scaling or whole-slide edit bypass", async () => {
+  const source = await readFile("scripts/build_page_templates.mjs", "utf8");
+  assert.doesNotMatch(source, /exampleNumber/);
+  assert.doesNotMatch(source, /genericizeText/);
+  assert.doesNotMatch(source, /replace\(\/\\d\[\\d,/);
+  assert.doesNotMatch(source, /presentation\.resolve\(["']sl\//);
+});
+
 test("builder exports one native deck, ten previews, and ten layout files", async () => {
   const deck = "library/page-templates.pptx";
   await access(deck);
@@ -64,7 +75,7 @@ test("builder exports one native deck, ten previews, and ten layout files", asyn
     const stem = String(index).padStart(2, "0");
     await access(`library/previews/templates/slide-${stem}.png`);
     assert.match(manifest.slides[index - 1].layoutPath, /\.layout\.json$/);
-    await access(manifest.slides[index - 1].layoutPath);
+    await access(path.join("work/page-templates", manifest.slides[index - 1].layoutPath));
   }
 });
 
@@ -84,4 +95,27 @@ test("independent verifier audits the exported pptx package and artifact import"
   assert.deepEqual(audit.remainingSensitiveTextMatches, []);
   assert.equal(audit.replacedRasterObjectsVerified, 11);
   assert.equal(audit.frameMapTargetsApplied, true);
+});
+
+test("artifact-tool independently reimports the exported ten-slide deck", async () => {
+  const workspaceRequire = createRequire(
+    path.resolve("work/page-templates/package.json"),
+  );
+  const artifactModule = pathToFileURL(
+    workspaceRequire.resolve("@oai/artifact-tool"),
+  ).href;
+  const { stdout } = await execFileAsync(
+    process.execPath,
+    [
+      "../../scripts/artifact_import_smoke.mjs",
+      "../../library/page-templates.pptx",
+      "--expected-slides",
+      "10",
+    ],
+    {
+      cwd: "work/page-templates",
+      env: { ...process.env, ARTIFACT_TOOL_MODULE: artifactModule },
+    },
+  );
+  assert.deepEqual(JSON.parse(stdout), { slideCount: 10 });
 });

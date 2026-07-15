@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/aw347j",
-    "id": "aw347j",
+    "aid": "sl/g0w6sq",
+    "id": "g0w6sq",
     "slide": 9,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -412,7 +412,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fit8raxc",
+      "aid": "sh/369kjmh0",
       "id": "1445",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -477,7 +477,7 @@
       "order": 2,
       "kind": "chart",
       "scope": "slide",
-      "aid": "ch/vedsbu94",
+      "aid": "ch/jalkred0",
       "id": "1449",
       "name": "图表 3",
       "bbox": [
@@ -492,18 +492,18 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6d0relwv",
+      "aid": "sh/qt03ehgb",
       "id": "1448",
       "name": "文本框 4",
       "bbox": [
         30.61,
         85.42,
         1180.2,
-        68.37
+        39.57
       ],
       "geometry": "rect",
-      "text": "经数据分析发现：2024年，每季度示例榜单上榜人员数字化产品（如示例平台、支行大厅、营销地图）的平均使用次数远远超过未上榜人员的平均使用次数",
-      "textPreview": "经数据分析发现：2024年，每季度示例榜单上榜人员数字化产品（如示例平台、支行大厅、营销地图）的平均使用次数远远超过未上榜人员的平均使用次数",
+      "text": "示例分析显示：高活跃组在三类数字化工具上的平均使用次数高于对照组。",
+      "textPreview": "示例分析显示：高活跃组在三类数字化工具上的平均使用次数高于对照组。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -518,7 +518,7 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
@@ -526,24 +526,20 @@
           },
           {
             "index": 2,
-            "text": "经数据分析发现：2024年，每季度示例榜单上榜人员数字化产品（如示例平台、支行大厅、营销地图）的平均"
-          },
-          {
-            "index": 3,
-            "text": "使用次数远远超过未上榜人员的平均使用次数"
+            "text": "示例分析显示：高活跃组在三类数字化工具上的平均使用次数高于对照组。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "经数据分析发现：2024年，每季度示例榜单上榜人员数字化产品（如示例平台、支行大厅、营销地图）的平均使用次数远远超过未上榜人员的平均使用次数",
+          "text": "示例分析显示：高活跃组在三类数字化工具上的平均使用次数高于对照组。",
           "lineSpacingPercent": 100000,
           "spaceBefore": 99,
           "runs": [
             {
               "index": 1,
-              "text": "经数据分析发现：2024年，每季度示例榜单上榜人员数字化产品（如示例平台、支行大厅、营销地图）的平均使用次数远远超过未上榜人员的平均使用次数",
+              "text": "示例分析显示：高活跃组在三类数字化工具上的平均使用次数高于对照组。",
               "fontSize": 24,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -555,28 +551,93 @@
     },
     {
       "order": 4,
-      "kind": "image",
+      "kind": "shape",
       "scope": "slide",
-      "aid": "im/i1kna943",
+      "aid": "sh/1ov6dgje",
       "id": "1450",
-      "name": "图片 5",
+      "name": "image-slot::im/kfe9oz25",
       "bbox": [
         69.17,
         173.03,
         270.73,
         506.34
       ],
-      "contentType": "image/png",
-      "asset": {
-        "assetId": "/ppt/media/image119.png",
-        "contentType": "image/png",
-        "byteLength": 118017
+      "geometry": "roundRect",
+      "text": "榜单截图\n图片槽",
+      "textPreview": "榜单截图 | 图片槽",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "微软雅黑",
+        "color": "#4E78B8",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
       },
-      "fillImage": {
-        "assetId": "/ppt/media/image119.png",
-        "contentType": "image/png",
-        "byteLength": 118017
-      }
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "榜单截图"
+          },
+          {
+            "index": 2,
+            "text": "图片槽"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "榜单截图",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "微软雅黑",
+            "color": "#4E78B8",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "榜单截图",
+              "fontSize": 18,
+              "typeface": "微软雅黑",
+              "color": "#4E78B8",
+              "alignment": "center"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "图片槽",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "微软雅黑",
+            "color": "#4E78B8",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "图片槽",
+              "fontSize": 18,
+              "typeface": "微软雅黑",
+              "color": "#4E78B8",
+              "alignment": "center"
+            }
+          ]
+        }
+      ],
+      "fillColor": "#EAF2FF",
+      "lineColor": "#9ABEFF",
+      "lineWidth": 1.5
     }
   ],
   "composeRuns": []

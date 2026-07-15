@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/pozbzv",
-    "id": "pozbzv",
+    "aid": "sl/t2q2p2",
+    "id": "t2q2p2",
     "slide": 6,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -414,7 +414,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xwvy5sni",
+      "aid": "sh/vihofapw",
       "id": "4076",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -479,7 +479,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wv2xwn6d",
+      "aid": "sh/ah8nmp8b",
       "id": "4077",
       "name": "文本框 4",
       "bbox": [
@@ -489,8 +489,8 @@
         44.14
       ],
       "geometry": "rect",
-      "text": "提升用户素质，降低工具门槛，点-线-面横纵贯彻业务场景赋能，全面提升全行用数文化。",
-      "textPreview": "提升用户素质，降低工具门槛，点-线-面横纵贯彻业务场景赋能，全面提升全行用数文化。",
+      "text": "人才、工具与场景协同推进，形成策略落地与持续反馈的双轨闭环。",
+      "textPreview": "人才、工具与场景协同推进，形成策略落地与持续反馈的双轨闭环。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -509,46 +509,18 @@
         "lines": [
           {
             "index": 1,
-            "text": "提升用户素质，降低工具门槛，点-线-面横纵贯彻业务场景赋能，全面提升全行用数文化。"
+            "text": "人才、工具与场景协同推进，形成策略落地与持续反馈的双轨闭环。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "提升用户素质，降低工具门槛，点-线-面横纵贯彻业务场景赋能，全面提升全行用数文化。",
+          "text": "人才、工具与场景协同推进，形成策略落地与持续反馈的双轨闭环。",
           "runs": [
             {
               "index": 1,
-              "text": "提升用户素质，降低工具门槛，点",
-              "fontSize": 24,
-              "typeface": "微软雅黑",
-              "color": "#000000"
-            },
-            {
-              "index": 2,
-              "text": "-",
-              "fontSize": 24,
-              "typeface": "微软雅黑",
-              "color": "#000000"
-            },
-            {
-              "index": 3,
-              "text": "线",
-              "fontSize": 24,
-              "typeface": "微软雅黑",
-              "color": "#000000"
-            },
-            {
-              "index": 4,
-              "text": "-",
-              "fontSize": 24,
-              "typeface": "微软雅黑",
-              "color": "#000000"
-            },
-            {
-              "index": 5,
-              "text": "面横纵贯彻业务场景赋能，全面提升全行用数文化。",
+              "text": "人才、工具与场景协同推进，形成策略落地与持续反馈的双轨闭环。",
               "fontSize": 24,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -562,7 +534,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ry9wrep8",
+      "aid": "sh/h036to76",
       "id": "4078",
       "name": "矩形 2",
       "bbox": [
@@ -614,7 +586,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qx0fi9on",
+      "aid": "sh/gzup0j6l",
       "id": "4079",
       "name": "矩形 3",
       "bbox": [
@@ -666,7 +638,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/uxcv6t8r",
+      "aid": "sh/cve9snqt",
       "id": "4080",
       "name": "椭圆 6",
       "bbox": [
@@ -711,7 +683,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fylwfypc",
+      "aid": "sh/dw7alsre",
       "id": "4081",
       "name": "椭圆 7",
       "bbox": [
@@ -756,7 +728,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gzed83qh",
+      "aid": "sh/qtwrqd8n",
       "id": "4082",
       "name": "文本框 8",
       "bbox": [
@@ -815,7 +787,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h0neh872",
+      "aid": "sh/ru5sji98",
       "id": "4083",
       "name": "文本框 10",
       "bbox": [
@@ -874,7 +846,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/21wvad8n",
+      "aid": "sh/0zy9wnq5",
       "id": "4084",
       "name": "文本框 11",
       "bbox": [
@@ -933,7 +905,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/325wjip8",
+      "aid": "sh/107apsra",
       "id": "4085",
       "name": "文本框 12",
       "bbox": [
@@ -943,8 +915,8 @@
         44.14
       ],
       "geometry": "rect",
-      "text": "经营策略支撑",
-      "textPreview": "经营策略支撑",
+      "text": "策略支撑",
+      "textPreview": "策略支撑",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -959,29 +931,25 @@
         }
       },
       "textLayout": {
-        "lineCount": 2,
+        "lineCount": 1,
         "lines": [
           {
             "index": 1,
-            "text": "经营策略支"
-          },
-          {
-            "index": 2,
-            "text": "撑"
+            "text": "策略支撑"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "经营策略支撑",
+          "text": "策略支撑",
           "resolvedTextStyle": {
             "alignment": "center"
           },
           "runs": [
             {
               "index": 1,
-              "text": "经营策略支撑",
+              "text": "策略支撑",
               "fontSize": 26.67,
               "typeface": "华文行楷",
               "color": "#156082"
@@ -995,7 +963,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/43edcnqt",
+      "aid": "sh/exgrux8z",
       "id": "4086",
       "name": "文本框 13",
       "bbox": [
@@ -1077,7 +1045,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4nels7e",
+      "aid": "sh/zypsni9k",
       "id": "4087",
       "name": "文本框 14",
       "bbox": [
@@ -1167,7 +1135,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y5svy98j",
+      "aid": "sh/g3u9k3al",
       "id": "4088",
       "name": "文本框 15",
       "bbox": [
@@ -1249,7 +1217,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lcbqtgvy",
+      "aid": "sh/jud4fqx0",
       "id": "4090",
       "name": "文本框 17",
       "bbox": [
@@ -1327,19 +1295,19 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0b2p0bed",
+      "aid": "sh/i94365wf",
       "id": "4091",
       "name": "文本框 18",
       "bbox": [
         4.95,
         269.82,
         294.8,
-        167.85
+        115.05
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "机构评价：将数据分析师人数纳入机构评价体系，设置总行数字化人才覆盖率目标41%、分行数字化人才覆盖率目标10%。\n资质认证：已设置示例银行“初级数据分析师”、“中级数据分析师”资格，计划增设“AI工程师”资格",
-      "textPreview": "机构评价：将数据分析师人数纳入机构评价体系，设置总行数字化人才覆盖率目标41%、分行数字化人才覆盖率目标10%。 | 资质认证：已设置示例银行“初级数据分析师”、“中级数据分析师”资格，计划增设“AI工程师”资格",
+      "text": "目标牵引：设置分层能力目标并纳入评价。\n资质认证：建立初级、中级和专项认证路径。",
+      "textPreview": "目标牵引：设置分层能力目标并纳入评价。 | 资质认证：建立初级、中级和专项认证路径。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1354,7 +1322,7 @@
         }
       },
       "textLayout": {
-        "lineCount": 9,
+        "lineCount": 6,
         "lines": [
           {
             "index": 1,
@@ -1362,42 +1330,30 @@
           },
           {
             "index": 2,
-            "text": "机构评价：将数据分析师人数纳入机构"
+            "text": "目标牵引：设置分层能力目标并纳入评"
           },
           {
             "index": 3,
-            "text": "评价体系，设置总行数字化人才覆盖率"
+            "text": "价。"
           },
           {
             "index": 4,
-            "text": "目标41%、分行数字化人才覆盖率目标"
-          },
-          {
-            "index": 5,
-            "text": "10%。"
-          },
-          {
-            "index": 6,
             "text": "• "
           },
           {
-            "index": 7,
-            "text": "资质认证：已设置示例银行“初级数据分"
+            "index": 5,
+            "text": "资质认证：建立初级、中级和专项认证"
           },
           {
-            "index": 8,
-            "text": "析师”、“中级数据分析师”资格，计划增"
-          },
-          {
-            "index": 9,
-            "text": "设“AI工程师”资格"
+            "index": 6,
+            "text": "路径。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "机构评价：将数据分析师人数纳入机构评价体系，设置总行数字化人才覆盖率目标41%、分行数字化人才覆盖率目标10%。",
+          "text": "目标牵引：设置分层能力目标并纳入评价。",
           "bulletCharacter": "•",
           "marginLeft": 171360,
           "indent": -171360,
@@ -1405,7 +1361,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "机构评价：将数据分析师人数纳入机构评价体系，设置总行数字化人才覆盖率目标41%、分行数字化人才覆盖率目标10%。",
+              "text": "目标牵引：设置分层能力目标并纳入评价。",
               "fontSize": 14.67,
               "typeface": "微软雅黑",
               "color": "#156082",
@@ -1415,7 +1371,7 @@
         },
         {
           "index": 2,
-          "text": "资质认证：已设置示例银行“初级数据分析师”、“中级数据分析师”资格，计划增设“AI工程师”资格",
+          "text": "资质认证：建立初级、中级和专项认证路径。",
           "bulletCharacter": "•",
           "marginLeft": 171360,
           "indent": -171360,
@@ -1423,7 +1379,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "资质认证：已设置示例银行“初级数据分析师”、“中级数据分析师”资格，计划增设“AI工程师”资格",
+              "text": "资质认证：建立初级、中级和专项认证路径。",
               "fontSize": 14.67,
               "typeface": "微软雅黑",
               "color": "#156082",
@@ -1438,7 +1394,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/za98r6ds",
+      "aid": "sh/5wvmh0f6",
       "id": "4092",
       "name": "直接连接符 19",
       "bbox": [
@@ -1462,7 +1418,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/90bqxgvu",
+      "aid": "sh/v6t4bqx4",
       "id": "4094",
       "name": "文本框 21",
       "bbox": [
@@ -1540,19 +1496,19 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8z2p4ve9",
+      "aid": "sh/u5k32lwj",
       "id": "4095",
       "name": "文本框 22",
       "bbox": [
         4.95,
         435.25,
         294.8,
-        150.25
+        78.27
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "全员筑基：持续开展“数据先锋”培养计划，三年内增加初级数据分析师1189人，为人才梯队建设奠定基础\n滴灌拔尖：加强开展“数据精英”培养计划，三年内增加中级数据分析师49人，“以学促战”，加强可落地数据策略孵化",
-      "textPreview": "全员筑基：持续开展“数据先锋”培养计划，三年内增加初级数据分析师1189人，为人才梯队建设奠定基础 | 滴灌拔尖：加强开展“数据精英”培养计划，三年内增加中级数据分析师49人，“以学促战”，加强可落地数据策略孵化",
+      "text": "全员筑基：开展基础培养。\n骨干提升：通过实战孵化可落地策略。",
+      "textPreview": "全员筑基：开展基础培养。 | 骨干提升：通过实战孵化可落地策略。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1567,46 +1523,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 8,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "• "
+            "text": "• 全员筑基：开展基础培养。"
           },
           {
             "index": 2,
-            "text": "全员筑基：持续开展“数据先锋”培养计"
-          },
-          {
-            "index": 3,
-            "text": "划，三年内增加初级数据分析师1189人"
-          },
-          {
-            "index": 4,
-            "text": "，为人才梯队建设奠定基础"
-          },
-          {
-            "index": 5,
-            "text": "• "
-          },
-          {
-            "index": 6,
-            "text": "滴灌拔尖：加强开展“数据精英”培养计"
-          },
-          {
-            "index": 7,
-            "text": "划，三年内增加中级数据分析师49人，“"
-          },
-          {
-            "index": 8,
-            "text": "以学促战”，加强可落地数据策略孵化"
+            "text": "• 骨干提升：通过实战孵化可落地策略。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "全员筑基：持续开展“数据先锋”培养计划，三年内增加初级数据分析师1189人，为人才梯队建设奠定基础",
+          "text": "全员筑基：开展基础培养。",
           "bulletCharacter": "•",
           "marginLeft": 171360,
           "indent": -171360,
@@ -1614,7 +1546,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "全员筑基：持续开展“数据先锋”培养计划，三年内增加初级数据分析师1189人，为人才梯队建设奠定基础",
+              "text": "全员筑基：开展基础培养。",
               "fontSize": 14.67,
               "typeface": "微软雅黑",
               "color": "#156082",
@@ -1624,7 +1556,7 @@
         },
         {
           "index": 2,
-          "text": "滴灌拔尖：加强开展“数据精英”培养计划，三年内增加中级数据分析师49人，“以学促战”，加强可落地数据策略孵化",
+          "text": "骨干提升：通过实战孵化可落地策略。",
           "bulletCharacter": "•",
           "marginLeft": 171360,
           "indent": -171360,
@@ -1632,7 +1564,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "滴灌拔尖：加强开展“数据精英”培养计划，三年内增加中级数据分析师49人，“以学促战”，加强可落地数据策略孵化",
+              "text": "骨干提升：通过实战孵化可落地策略。",
               "fontSize": 14.67,
               "typeface": "微软雅黑",
               "color": "#156082",
@@ -1647,7 +1579,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nyt8vqdo",
+      "aid": "sh/h8vmd0fu",
       "id": "4096",
       "name": "直接连接符 23",
       "bbox": [
@@ -1671,7 +1603,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4r6lwvq",
+      "aid": "sh/72tk76xs",
       "id": "4098",
       "name": "文本框 25",
       "bbox": [
@@ -1749,19 +1681,19 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o3ypsre5",
+      "aid": "sh/m1k3y1g7",
       "id": "4099",
       "name": "文本框 26",
       "bbox": [
         4.95,
         601.44,
         294.8,
-        78.27
+        79.85
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "多元赋能：通过讲座、比赛、挂榜揭帅等形式激发人才活力，在干中学、在战中练\n发展通道： 建立全行统一的数字化人才库，构建清晰的数字化人才职业发展路径，促进人才流动和成长",
-      "textPreview": "多元赋能：通过讲座、比赛、挂榜揭帅等形式激发人才活力，在干中学、在战中练 | 发展通道： 建立全行统一的数字化人才库，构建清晰的数字化人才职业发展路径，促进人才流动和成长",
+      "text": "多元赋能：以分享和实战激发活力。\n发展通道：建立统一人才库与成长路径。",
+      "textPreview": "多元赋能：以分享和实战激发活力。 | 发展通道：建立统一人才库与成长路径。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1776,38 +1708,30 @@
         }
       },
       "textLayout": {
-        "lineCount": 6,
+        "lineCount": 4,
         "lines": [
           {
             "index": 1,
-            "text": "• 多元赋能：通过讲座、比赛、挂榜揭帅"
+            "text": "• 多元赋能：以分享和实战激发活力。"
           },
           {
             "index": 2,
-            "text": "等形式激发人才活力"
+            "text": "• "
           },
           {
             "index": 3,
-            "text": "，在干中学、在战中练"
+            "text": "发展通道：建立统一人才库与成长路径"
           },
           {
             "index": 4,
-            "text": "• 发展通道： 建立全行统一的数字化"
-          },
-          {
-            "index": 5,
-            "text": "人才库，构建清晰的数字化人才职业"
-          },
-          {
-            "index": 6,
-            "text": "发展路径，促进人才流动和成长"
+            "text": "。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "多元赋能：通过讲座、比赛、挂榜揭帅等形式激发人才活力，在干中学、在战中练",
+          "text": "多元赋能：以分享和实战激发活力。",
           "bulletCharacter": "•",
           "marginLeft": 171360,
           "indent": -171360,
@@ -1815,80 +1739,17 @@
           "runs": [
             {
               "index": 1,
-              "text": "多元赋能",
+              "text": "多元赋能：以分享和实战激发活力。",
               "fontSize": 14.67,
               "typeface": "微软雅黑",
               "color": "#156082",
               "bold": true
-            },
-            {
-              "index": 2,
-              "text": "：",
-              "fontSize": 14.67,
-              "typeface": "微软雅黑",
-              "color": "#156082"
-            },
-            {
-              "index": 3,
-              "text": "通过",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 4,
-              "text": "讲座",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 5,
-              "text": "、",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 6,
-              "text": "比赛",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 7,
-              "text": "、",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 8,
-              "text": "挂榜揭帅",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 9,
-              "text": "等形式激发人才活力",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 10,
-              "text": "，在干中学、在战中练",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
             }
           ]
         },
         {
           "index": 2,
-          "text": "发展通道： 建立全行统一的数字化人才库，构建清晰的数字化人才职业发展路径，促进人才流动和成长",
+          "text": "发展通道：建立统一人才库与成长路径。",
           "bulletCharacter": "•",
           "marginLeft": 171360,
           "indent": -171360,
@@ -1896,53 +1757,11 @@
           "runs": [
             {
               "index": 1,
-              "text": "发展通道",
+              "text": "发展通道：建立统一人才库与成长路径。",
               "fontSize": 14.67,
               "typeface": "微软雅黑",
               "color": "#156082",
               "bold": true
-            },
-            {
-              "index": 2,
-              "text": "： ",
-              "fontSize": 14.67,
-              "typeface": "微软雅黑",
-              "color": "#156082"
-            },
-            {
-              "index": 3,
-              "text": "建立全行统一的数字化",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 4,
-              "text": "人才库",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 5,
-              "text": "，构建清晰的数字化人才职业",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 6,
-              "text": "发展路径",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 7,
-              "text": "，促进人才流动和成长",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
             }
           ]
         }
@@ -1953,7 +1772,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3u1kjmd8",
+      "aid": "sh/9cf25w7q",
       "id": "4100",
       "name": "直接连接符 27",
       "bbox": [
@@ -1977,7 +1796,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/its3a1wn",
+      "aid": "sh/ob6lwr65",
       "id": "4101",
       "name": "文本框 30",
       "bbox": [
@@ -2035,7 +1854,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5wj2lwvy",
+      "aid": "sh/naxk3mpk",
       "id": "4102",
       "name": "文本框 32",
       "bbox": [
@@ -2093,7 +1912,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4valcret",
+      "aid": "sh/m9o3uhoz",
       "id": "4103",
       "name": "文本框 33",
       "bbox": [
@@ -2103,8 +1922,8 @@
         44.14
       ],
       "geometry": "rect",
-      "text": "日常办公减负",
-      "textPreview": "日常办公减负",
+      "text": "办公减负",
+      "textPreview": "办公减负",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2119,29 +1938,25 @@
         }
       },
       "textLayout": {
-        "lineCount": 2,
+        "lineCount": 1,
         "lines": [
           {
             "index": 1,
-            "text": "日常办公减"
-          },
-          {
-            "index": 2,
-            "text": "负"
+            "text": "办公减负"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "日常办公减负",
+          "text": "办公减负",
           "resolvedTextStyle": {
             "alignment": "center"
           },
           "runs": [
             {
               "index": 1,
-              "text": "日常办公减负",
+              "text": "办公减负",
               "fontSize": 26.67,
               "typeface": "华文行楷",
               "color": "#156082"
@@ -2155,7 +1970,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rylkn6d4",
+      "aid": "sh/x0z29w72",
       "id": "4104",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2226,7 +2041,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qxs3e1wj",
+      "aid": "sh/wzql0r6h",
       "id": "4105",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2298,7 +2113,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d03mpgva",
+      "aid": "sh/byhk7mpw",
       "id": "4106",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2308,8 +2123,8 @@
         86.89
       ],
       "geometry": "ellipse",
-      "text": "鑫魔方",
-      "textPreview": "鑫魔方",
+      "text": "分析工具",
+      "textPreview": "分析工具",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -2324,18 +2139,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 1,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "鑫魔方"
+            "text": "分析工"
+          },
+          {
+            "index": 2,
+            "text": "具"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "鑫魔方",
+          "text": "分析工具",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2343,7 +2162,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "鑫魔方",
+              "text": "分析工具",
               "fontSize": 18.67,
               "typeface": "微软雅黑",
               "color": "#0D0D0D",
@@ -2366,7 +2185,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/szulgbep",
+      "aid": "sh/ax83y1ob",
       "id": "4107",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2438,7 +2257,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/72hkb2d0",
+      "aid": "sh/d4v2xc7i",
       "id": "4108",
       "name": "文本框 38",
       "bbox": [
@@ -2448,8 +2267,8 @@
         44.14
       ],
       "geometry": "rect",
-      "text": "数智百宝箱",
-      "textPreview": "数智百宝箱",
+      "text": "数智工具箱",
+      "textPreview": "数智工具箱",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2468,21 +2287,21 @@
         "lines": [
           {
             "index": 1,
-            "text": "数智百宝箱"
+            "text": "数智工具箱"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "数智百宝箱",
+          "text": "数智工具箱",
           "resolvedTextStyle": {
             "alignment": "center"
           },
           "runs": [
             {
               "index": 1,
-              "text": "数智百宝箱",
+              "text": "数智工具箱",
               "fontSize": 26.67,
               "typeface": "微软雅黑",
               "color": "#0066FF",
@@ -2497,7 +2316,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/61832hwf",
+      "aid": "sh/c3m1o76x",
       "id": "4109",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2568,7 +2387,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/w7mhc3ud",
+      "aid": "sh/ix0ri90j",
       "id": "4110",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2639,7 +2458,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x8fil8by",
+      "aid": "sh/3y98be14",
       "id": "4111",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2710,7 +2529,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/a54zadc7",
+      "aid": "sh/4zi9kjip",
       "id": "4112",
       "name": "圆角矩形 21",
       "bbox": [
@@ -2781,7 +2600,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/b6d0jits",
+      "aid": "sh/50rqdoja",
       "id": "4113",
       "name": "文本框 48",
       "bbox": [
@@ -2859,7 +2678,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/94vih8bm",
+      "aid": "sh/r2t8fy1g",
       "id": "4115",
       "name": "文本框 51",
       "bbox": [
@@ -2917,7 +2736,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/n2d0fytg",
+      "aid": "sh/d4bahoj6",
       "id": "4117",
       "name": "任意多边形: 形状 3",
       "bbox": [
@@ -2957,7 +2776,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8zq1knul",
+      "aid": "sh/65g7ap0b",
       "id": "4118",
       "name": "任意多边形: 形状 4",
       "bbox": [
@@ -2996,7 +2815,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t0zitsbq",
+      "aid": "sh/76p83u1w",
       "id": "4119",
       "name": "文本框 55",
       "bbox": [
@@ -3035,7 +2854,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gj29o3id",
+      "aid": "sh/a9cnilg3",
       "id": "4121",
       "name": "文本框 59",
       "bbox": [
@@ -3093,7 +2912,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/uhkrmt07",
+      "aid": "sh/wbe5kvy9",
       "id": "4123",
       "name": "任意多边形: 形状 3",
       "bbox": [
@@ -3133,7 +2952,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tgrqdozm",
+      "aid": "sh/n6lo7qhs",
       "id": "4124",
       "name": "任意多边形: 形状 4",
       "bbox": [
@@ -3172,7 +2991,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8fi9kjih",
+      "aid": "sh/2lcnelg7",
       "id": "4125",
       "name": "文本框 66",
       "bbox": [
@@ -3211,7 +3030,7 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7e98behw",
+      "aid": "sh/p8369gzy",
       "id": "4126",
       "name": "文本框 86",
       "bbox": [
@@ -3303,7 +3122,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6d0ri90b",
+      "aid": "sh/o7u5gbyd",
       "id": "4127",
       "name": "文本框 87",
       "bbox": [
@@ -3381,7 +3200,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lcrq9ozq",
+      "aid": "sh/72pojahw",
       "id": "4128",
       "name": "直接连接符 28",
       "bbox": [
@@ -3404,7 +3223,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kbi9gji5",
+      "aid": "sh/6hw7q5gb",
       "id": "4129",
       "name": "直接连接符 28",
       "bbox": [
@@ -3427,7 +3246,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ahwnqpg3",
+      "aid": "sh/4nql47et",
       "id": "4130",
       "name": "文本框 90",
       "bbox": [
@@ -3486,7 +3305,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bipojaxo",
+      "aid": "sh/5oz2dcfe",
       "id": "4131",
       "name": "直接连接符 28",
       "bbox": [
@@ -3509,7 +3328,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wjy5sfy9",
+      "aid": "sh/il832xwn",
       "id": "4132",
       "name": "直接连接符 28",
       "bbox": [
@@ -3532,7 +3351,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xk76lkfe",
+      "aid": "sh/3mhkb2x8",
       "id": "4133",
       "name": "文本框 100",
       "bbox": [
@@ -3591,7 +3410,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mtwnm5gr",
+      "aid": "sh/sral8re5",
       "id": "4134",
       "name": "文本框 107",
       "bbox": [
@@ -3601,8 +3420,8 @@
         43.05
       ],
       "geometry": "rect",
-      "text": "已成立代发、结算分、网金、反欺诈、价值户等主题专班。未来将围绕全行重点工作，探索产业联合研究等共创模式",
-      "textPreview": "已成立代发、结算分、网金、反欺诈、价值户等主题专班。未来将围绕全行重点工作，探索产业联合研究等共创模式",
+      "text": "围绕重点主题组建联合专班，持续沉淀可复用的共创机制。",
+      "textPreview": "围绕重点主题组建联合专班，持续沉淀可复用的共创机制。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3617,91 +3436,27 @@
         }
       },
       "textLayout": {
-        "lineCount": 4,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "已成立代发、结算分、"
+            "text": "围绕重点主题组建联合专班，持续沉"
           },
           {
             "index": 2,
-            "text": "网金、反欺诈、价值户"
-          },
-          {
-            "index": 3,
-            "text": "等主题专班。未来将围绕全行重点工"
-          },
-          {
-            "index": 4,
-            "text": "作，探索产业联合研究等共创模式"
+            "text": "淀可复用的共创机制。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "已成立代发、结算分、网金、反欺诈、价值户等主题专班。未来将围绕全行重点工作，探索产业联合研究等共创模式",
+          "text": "围绕重点主题组建联合专班，持续沉淀可复用的共创机制。",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "已成立",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 2,
-              "text": "代发",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 3,
-              "text": "、",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 4,
-              "text": "结算分",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 5,
-              "text": "、",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 6,
-              "text": "网金、反欺诈、价值户",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 7,
-              "text": "等主题专班。未来将围绕全行重点工作，探索",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#6B7280"
-            },
-            {
-              "index": 8,
-              "text": "产业联合研究",
-              "fontSize": 14,
-              "typeface": "微软雅黑",
-              "color": "#0066FF"
-            },
-            {
-              "index": 9,
-              "text": "等共创模式",
+              "text": "围绕重点主题组建联合专班，持续沉淀可复用的共创机制。",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#6B7280"
@@ -3715,18 +3470,18 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nu5ofaxc",
+      "aid": "sh/dcj2hcfq",
       "id": "4135",
       "name": "文本框 108",
       "bbox": [
         996.25,
         580.08,
         243.59,
-        76.65
+        43.05
       ],
       "geometry": "rect",
-      "text": "已开展苏州、盐城、镇江等分行驻点陪跑工作，示例支行150家，覆盖14家分行。示例支行陪跑工作，示例支行82%覆盖。",
-      "textPreview": "已开展苏州、盐城、镇江等分行驻点陪跑工作，示例支行150家，覆盖14家分行。示例支行陪跑工作，示例支行82%覆盖。",
+      "text": "选择示例区域开展陪跑，逐步扩大覆盖并形成标准化服务。",
+      "textPreview": "选择示例区域开展陪跑，逐步扩大覆盖并形成标准化服务。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3741,35 +3496,27 @@
         }
       },
       "textLayout": {
-        "lineCount": 4,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "已开展苏州、盐城、镇江等分行驻点"
+            "text": "选择示例区域开展陪跑，逐步扩大覆"
           },
           {
             "index": 2,
-            "text": "陪跑工作，示例支行150家，覆盖14"
-          },
-          {
-            "index": 3,
-            "text": "家分行。示例支行陪跑工作，示例支"
-          },
-          {
-            "index": 4,
-            "text": "行82%覆盖。"
+            "text": "盖并形成标准化服务。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "已开展苏州、盐城、镇江等分行驻点陪跑工作，示例支行150家，覆盖14家分行。示例支行陪跑工作，示例支行82%覆盖。",
+          "text": "选择示例区域开展陪跑，逐步扩大覆盖并形成标准化服务。",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "已开展苏州、盐城、镇江等分行驻点陪跑工作，示例支行150家，覆盖14家分行。示例支行陪跑工作，示例支行82%覆盖。",
+              "text": "选择示例区域开展陪跑，逐步扩大覆盖并形成标准化服务。",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#6B7280"

@@ -1,5 +1,15 @@
 {
   "version": "0.1.0",
+  "globalEditTargets": [
+    {
+      "targetId": "master:/ppt/slideMasters/slideMaster4.xml:image:42",
+      "targetKind": "master-image",
+      "masterId": "/ppt/slideMasters/slideMaster4.xml",
+      "objectId": "42",
+      "action": "delete",
+      "reason": "remove the inherited top-right source logo"
+    }
+  ],
   "outputSlides": [
     {
       "outputSlide": 1,
@@ -7,9 +17,10 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "architecture map",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/lobml0ne","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"delete","sourceElementId":"sh/yl0nql4n","reason":"remove the empty slide-number placeholder"}
+        {"targetId":"sh/lobml0ne","targetKind":"textbox","sourceSlide":3,"action":"rewrite-text","payload":{"text":"多层能力架构"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/1cj6twza","targetKind":"textbox","sourceSlide":3,"action":"rewrite-text","payload":{"text":"示例平台"},"reason":"remove source product name"},
+        {"targetId":"sh/sbixwvip","targetKind":"textbox","sourceSlide":3,"action":"rewrite-text","payload":{"text":"示例规模：若干人"},"reason":"remove source headcount value"},
+        {"targetId":"sh/yl0nql4n","targetKind":"shape","sourceSlide":3,"action":"delete","reason":"remove the empty inherited slide-number placeholder"}
       ]
     },
     {
@@ -18,10 +29,20 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "dual flywheel map",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/0f6hcba9","reason":"replace the source title with the generic template name"},
-        {"action":"rewrite","sourceElementId":"sh/h8zidwji","reason":"replace the source bank name with a neutral example"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/hgzapcr6","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/0f6hcba9","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"双飞轮运营体系"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/q54fmdgn","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"B"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/b6dgfih8","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"通过持续运营，形成约85%的需求响应闭环"},"reason":"replace source operating target with example data"},
+        {"targetId":"sh/u58zih07","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"C"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/h8zidwji","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"让约75%的员工能够便捷使用数据工具"},"reason":"remove the source institution and business value"},
+        {"targetId":"sh/94zi9wjm","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"D"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/836hgri1","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"用户问题及时响应，示例答复率为95%"},"reason":"replace source operating target with example data"},
+        {"targetId":"sh/3ul4ral8","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"A"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/ovelkf2d","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"降低使用门槛，让约65%的用户轻松上手"},"reason":"replace source operating target with example data"},
+        {"targetId":"sh/2hkfitgr","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"示例产品运营服务体系"},"reason":"remove source-specific numeric naming"},
+        {"targetId":"sh/vy5o3uhg","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"A"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/8ve5szi5","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"B"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/9wn61kza","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"C"},"reason":"replace source operating model number with a generic marker"},
+        {"targetId":"sh/mtcnqp0z","targetKind":"textbox","sourceSlide":13,"action":"rewrite-text","payload":{"text":"D"},"reason":"replace source operating model number with a generic marker"}
       ]
     },
     {
@@ -30,9 +51,12 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "business panorama map",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/w7uxoryp","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/4vyxknqp","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/w7uxoryp","targetKind":"textbox","sourceSlide":27,"action":"rewrite-text","payload":{"text":"业务全景地图"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/v6lwfmx4","targetKind":"shape","sourceSlide":27,"action":"delete","reason":"remove the empty inherited slide-number placeholder"},
+        {"targetId":"tb/4valkfax","targetKind":"table","sourceSlide":27,"action":"rewrite-table","payload":{"values":[["客户分层  多维标签体系与客群洞察"],["价值评估  识别客户潜力与成长空间"],["需求洞察  匹配差异化服务方案"],["客户概览  快速掌握关键信息"],["关系图谱  发现关联节点与机会"],["服务建议  沉淀可执行经营动作"],["工具支撑  客户洞察、客群分析等"]]},"reason":"remove source product names and specific operating copy"},
+        {"targetId":"tb/u18ju18v","targetKind":"table","sourceSlide":27,"action":"rewrite-table","payload":{"values":[["场景获客  识别机会并精准触达"],["一客一策  生成个性化服务方案"],["客户经营  挖掘客群价值并提升转化"],["线索运营  实时传递与高效跟进"],["交叉销售  发现组合营销机会"],["策略沉淀  模型与规则复用"],["工具支撑  营销平台、策略平台等"]]},"reason":"remove source product names and specific operating copy"},
+        {"targetId":"tb/v2hk36pg","targetKind":"table","sourceSlide":27,"action":"rewrite-table","payload":{"values":[["全景监控  多维风险实时监测"],["审批支持  模型辅助识别与判断"],["标准产品  通用模型体系支撑"],["合规管理  数据安全与风险合规"],["贷后预警  风险信号提前识别"],["模型管理  全生命周期持续优化"],["工具支撑  风险平台、模型平台等"]]},"reason":"remove source-specific operating copy"},
+        {"targetId":"tb/w3q1wb61","targetKind":"table","sourceSlide":27,"action":"rewrite-table","payload":{"values":[["经营驾驶舱  全景指标辅助决策"],["经营简报  关键指标快速洞察"],["资源视图  资源流向与效率分析"],["网点看板  经营问题快速定位"],["目标拆解  任务进度清晰呈现"],["穿透分析  从总部到一线精细运营"],["工具支撑  驾驶舱、分析平台等"]]},"reason":"remove source product names and specific operating copy"}
       ]
     },
     {
@@ -41,9 +65,19 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "timeline evolution map",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/kvutgny1","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"keep","sourceElementId":"sl/i5o3q10v","reason":"preserve screenshot-like references as declared visual-reference objects"}
+        {"targetId":"sh/kvutgny1","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"四阶段演进路径"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/lw3apsfm","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"能力建设沿数据整合、客群分层、洞察应用和智能协同逐步演进。"},"reason":"replace source-specific positioning with a short generic example"},
+        {"targetId":"sh/ony1o7ax","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"1200"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/vm18zulk","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"860"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/t0ri9sf2","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"多维客户洞察，定位营销切入点"},"reason":"remove source-specific numeric copy"},
+        {"targetId":"sh/w3ex8je9","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"AI智能助手"},"reason":"remove source product naming"},
+        {"targetId":"sh/x47yhovu","targetKind":"textbox","sourceSlide":29,"action":"rewrite-text","payload":{"text":"AI赋能，成为一线人员的智能伙伴"},"reason":"remove source-specific numeric copy"},
+        {"targetId":"im/lwjidc7u","targetKind":"image","sourceSlide":29,"action":"replace-image-slot","payload":{"label":"客群结构图\n图片槽"},"reason":"replace a screenshot-like raster that may expose source business data"},
+        {"targetId":"im/exozqdoz","targetKind":"image","sourceSlide":29,"action":"replace-image-slot","payload":{"label":"客户概览\n图片槽"},"reason":"replace a screenshot-like raster that may expose customer information"},
+        {"targetId":"im/fyx0zipk","targetKind":"image","sourceSlide":29,"action":"replace-image-slot","payload":{"label":"联络洞察\n图片槽"},"reason":"replace a screenshot-like raster that may expose customer information"},
+        {"targetId":"im/j2dg7e5c","targetKind":"image","sourceSlide":29,"action":"replace-image-slot","payload":{"label":"资产配置\n图片槽"},"reason":"replace a screenshot-like raster that may expose customer information"},
+        {"targetId":"im/i14fy94r","targetKind":"image","sourceSlide":29,"action":"replace-image-slot","payload":{"label":"智能助手\n图片槽"},"reason":"replace a product screenshot raster with a neutral slot"},
+        {"targetId":"im/54vy9on2","targetKind":"image","sourceSlide":29,"action":"replace-image-slot","payload":{"label":"经营分层\n图片槽"},"reason":"replace a screenshot-like raster that may expose source business data"}
       ]
     },
     {
@@ -52,9 +86,12 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "operating-loop proof",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/kn2x0fmx","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/atcnytkf","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/kn2x0fmx","targetKind":"textbox","sourceSlide":47,"action":"rewrite-text","payload":{"text":"多阶段运营闭环"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/6pkf2p43","targetKind":"textbox","sourceSlide":47,"action":"rewrite-text","payload":{"text":"数据处理 示例吞吐量\n（较基期提升约3倍）"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/9wrel03a","targetKind":"textbox","sourceSlide":47,"action":"rewrite-text","payload":{"text":"累计 36个示例事件\n（覆盖关怀、推荐等场景）"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/8vixsvm5","targetKind":"textbox","sourceSlide":47,"action":"rewrite-text","payload":{"text":"沉淀8类场景策略\n（产品与客户类）"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/0vy1sjul","targetKind":"textbox","sourceSlide":47,"action":"rewrite-text","payload":{"text":"上线策略48个\n（示例周期）"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/2hcryhwf","targetKind":"textbox","sourceSlide":47,"action":"rewrite-text","payload":{"text":"线下\n客户经理工作台、网点终端、智能柜台等"},"reason":"remove source-specific product names"}
       ]
     },
     {
@@ -63,10 +100,18 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "dual-loop mechanism map",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/ojipwbe5","reason":"replace the source title with the generic template name"},
-        {"action":"rewrite","sourceElementId":"sh/xwnep0r6","reason":"replace the source bank name with a neutral example"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/m1wv2xgv","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/ojipwbe5","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"双轨闭环机制"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/pkr65gvq","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"人才、工具与场景协同推进，形成策略落地与持续反馈的双轨闭环。"},"reason":"shorten source copy to prevent overflow"},
+        {"targetId":"sh/xwnep0r6","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"目标牵引：设置分层能力目标并纳入评价。\n资质认证：建立初级、中级和专项认证路径。"},"reason":"remove institution name and source targets while shortening copy"},
+        {"targetId":"sh/lk7et0r2","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"全员筑基：开展基础培养。\n骨干提升：通过实战孵化可落地策略。"},"reason":"replace source values and shorten copy"},
+        {"targetId":"sh/9o7yxkre","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"多元赋能：以分享和实战激发活力。\n发展通道：建立统一人才库与成长路径。"},"reason":"shorten source copy to prevent overflow"},
+        {"targetId":"sh/jq1gvuh4","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"示例平台"},"reason":"remove source product name"},
+        {"targetId":"sh/kraxozip","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"分析工具"},"reason":"remove source product name"},
+        {"targetId":"sh/nuxc3qxw","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"围绕重点主题组建联合专班，持续沉淀可复用的共创机制。"},"reason":"remove source business and branch details"},
+        {"targetId":"sh/mtovulgb","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"选择示例区域开展陪跑，逐步扩大覆盖并形成标准化服务。"},"reason":"remove source branch names and exact values"}
+        ,{"targetId":"sh/upkr6twv","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"策略支撑"},"reason":"shorten a central label to prevent wrapping"}
+        ,{"targetId":"sh/tg3y14z6","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"办公减负"},"reason":"shorten a central label to prevent wrapping"}
+        ,{"targetId":"sh/ilcfyt03","targetKind":"textbox","sourceSlide":76,"action":"rewrite-text","payload":{"text":"数智工具箱"},"reason":"shorten a central label to prevent wrapping"}
       ]
     },
     {
@@ -75,10 +120,40 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "performance scorecard proof",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/wv298f61","reason":"replace the source title with the generic template name"},
-        {"action":"replace","sourceElementIds":["im/jiho3i1w","im/snqp07id","im/doz69cjy","im/6l87yx0n"],"reason":"replace source portraits with neutral native image slots"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/vaxsvy10","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/wv298f61","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"综合经营成绩页"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/jyt8jupc","targetKind":"shape","sourceSlide":15,"action":"delete","reason":"remove the empty inherited slide-number placeholder"},
+        {"targetId":"sh/xwbqhk76","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。"},"reason":"remove product name and source business values"},
+        {"targetId":"sh/vmpg7yts","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例平台使用情况"},"reason":"remove source product name"},
+        {"targetId":"sh/3edcfylo","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"180000"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/d8fe5cn6","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"2100"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/c76xc7ml","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"320000"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/r6xw3250","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"4200"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/mxsvy5s7","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"420000"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/ni1c7a9s","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"6200"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/0v6xg7mh","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"+77.8%"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/zaxw725w","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"+100.0%"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/alcv2ps3","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"+31.3%"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/bmlcba9o","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"+47.6%"},"reason":"replace source business value with example data"},
+        {"targetId":"sh/h87y98by","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"重点部门覆盖度85%"},"reason":"replace source target with example data"},
+        {"targetId":"sh/g7yx03ud","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"网点活跃度72%"},"reason":"replace source target with a shorter example value"},
+        {"targetId":"sh/qd0z6dcf","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例分部D\n业务负责人"},"reason":"remove real branch and role"},
+        {"targetId":"sh/nat07md8","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例用户D"},"reason":"remove real person name"},
+        {"targetId":"sh/obm10ret","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"年度使用示例平台680次，创建模板24个"},"reason":"remove source product and business values"},
+        {"targetId":"sh/x0v2dwva","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例分部B\n业务负责人"},"reason":"remove real branch and role"},
+        {"targetId":"sh/r290z2d0","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例用户B"},"reason":"remove real person name"},
+        {"targetId":"sh/twzm50fi","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"年度使用示例平台760次，创建模板36个"},"reason":"remove source product and business values"},
+        {"targetId":"sh/gzqlgfy9","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例分部C\n业务负责人"},"reason":"remove real branch and role"},
+        {"targetId":"sh/ux83e5g3","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例用户C"},"reason":"remove real person name"},
+        {"targetId":"sh/x4fmxgfq","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"年度使用示例平台720次，创建模板31个"},"reason":"remove source product and business values"},
+        {"targetId":"sh/zu5gzil4","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例分部A\n业务负责人"},"reason":"remove real branch and role"},
+        {"targetId":"sh/dsnyx83e","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"示例用户A"},"reason":"remove real person name"},
+        {"targetId":"sh/q5cfmt4n","targetKind":"textbox","sourceSlide":15,"action":"rewrite-text","payload":{"text":"年度使用示例平台820次，创建模板40个"},"reason":"remove source product and business values"},
+        {"targetId":"tb/ehwbuh0r","targetKind":"table","sourceSlide":15,"action":"rewrite-table","payload":{"values":[["示例总部部门","活跃度"],["部门A","88%"],["部门B","82%"],["部门C","76%"],["部门D","71%"],["部门E","65%"]]},"reason":"replace source ranking and business values with example data"},
+        {"targetId":"tb/c36pozy9","targetKind":"table","sourceSlide":15,"action":"rewrite-table","payload":{"values":[["示例分部","活跃度"],["分部A","86%"],["分部B","80%"],["分部C","74%"],["分部D","68%"],["分部E","62%"]]},"reason":"replace source ranking and business values with example data"},
+        {"targetId":"im/jiho3i1w","targetKind":"image","sourceSlide":15,"action":"replace-image-slot","payload":{"label":"人物图片槽"},"reason":"replace a real portrait with a neutral native slot"},
+        {"targetId":"im/snqp07id","targetKind":"image","sourceSlide":15,"action":"replace-image-slot","payload":{"label":"人物图片槽"},"reason":"replace a real portrait with a neutral native slot"},
+        {"targetId":"im/doz69cjy","targetKind":"image","sourceSlide":15,"action":"replace-image-slot","payload":{"label":"人物图片槽"},"reason":"replace a real portrait with a neutral native slot"},
+        {"targetId":"im/6l87yx0n","targetKind":"image","sourceSlide":15,"action":"replace-image-slot","payload":{"label":"人物图片槽"},"reason":"replace a real portrait with a neutral native slot"}
       ]
     },
     {
@@ -87,9 +162,26 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "dual chart target proof",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/1or2tsjm","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/y5wne50z","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/1or2tsjm","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"双图表目标页"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/nq9kv21s","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"2025年新增示例人才180人，三年累计培养420人，现有储备390人。"},"reason":"replace source business values with example data"},
+        {"targetId":"sh/e9ovylwf","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"现有示例人才   共计150人"},"reason":"replace source business value"},
+        {"targetId":"sh/nehwvqxw","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"其中：2025年认证   共计45人"},"reason":"replace source business value while keeping year semantics"},
+        {"targetId":"sh/c3qd8fed","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"现有示例人才   共计240人"},"reason":"replace source business value"},
+        {"targetId":"sh/ulgf294j","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"其中：2025年认证   共计90人"},"reason":"replace source business value while keeping year semantics"},
+        {"targetId":"sh/gr2to7u1","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"+120人"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/idkbqhc7","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"+160人"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/3edszmdc","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"+200人"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/5gva1cvi","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"目标覆盖率 6%"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/qh4buhc3","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"目标覆盖率 8%"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/rids3mdo","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"目标覆盖率 11%"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/ja9gzel0","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"+140人"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/lgnep4n2","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"+180人"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/nmxsrm9w","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"+220人"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/pofatwrm","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"目标覆盖率 20%"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/on69krah","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"目标覆盖率 30%"},"reason":"replace source target with explicit example data"},
+        {"targetId":"sh/fidsnm9k","targetKind":"textbox","sourceSlide":18,"action":"rewrite-text","payload":{"text":"目标覆盖率 40%"},"reason":"replace source target with explicit example data"},
+        {"targetId":"ch/p8fepk3e","targetKind":"chart","sourceSlide":18,"action":"rewrite-chart","payload":{"categories":["分部01","分部02","分部03","分部04","分部05","分部06","分部07","分部08","分部09","分部10","分部11","分部12","分部13","分部14","分部15","分部16","分部17"],"series":[{"name":"累计","values":[96,88,80,73,66,60,55,49,44,39,35,31,27,23,19,15,11]},{"name":"本年","values":[28,25,22,20,18,16,15,13,12,11,10,9,8,7,6,5,4]}]},"reason":"replace chart labels and values with explicit example data"},
+        {"targetId":"ch/o76dwf2t","targetKind":"chart","sourceSlide":18,"action":"rewrite-chart","payload":{"categories":["部门01","部门02","部门03","部门04","部门05","部门06","部门07","部门08","部门09","部门10","部门11","部门12","部门13","部门14","部门15","部门16","部门17","部门18","部门19","部门20","部门21","部门22","部门23","部门24","部门25","部门26","部门27","部门28","部门29","部门30","部门31"],"series":[{"name":"累计","values":[72,68,64,60,56,52,48,44,41,38,35,32,29,27,25,23,21,19,17,15,14,13,12,11,10,9,8,7,6,5,4]},{"name":"本年","values":[18,17,16,15,14,13,12,11,10,9,8,8,7,7,6,6,5,5,4,4,4,3,3,3,2,2,2,2,1,1,1]}]},"reason":"replace chart labels and values with explicit example data"}
       ]
     },
     {
@@ -98,10 +190,11 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "ranking comparison analysis",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/58bydsra","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"keep","sourceElementId":"im/kfe9oz25","reason":"preserve the mobile screenshot as a declared visual-reference object"},
-        {"action":"replace","sourceElementId":"sl/69wfm9o7","reason":"replace source business values with example data while preserving layout"}
+        {"targetId":"sh/58bydsra","targetKind":"textbox","sourceSlide":25,"action":"rewrite-text","payload":{"text":"排行榜与分组对比"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/i50z2x8j","targetKind":"shape","sourceSlide":25,"action":"delete","reason":"remove the empty inherited slide-number placeholder"},
+        {"targetId":"sh/o3mhgrqt","targetKind":"textbox","sourceSlide":25,"action":"rewrite-text","payload":{"text":"示例分析显示：高活跃组在三类数字化工具上的平均使用次数高于对照组。"},"reason":"remove source ranking name, product names, year and conclusion values"},
+        {"targetId":"im/kfe9oz25","targetKind":"image","sourceSlide":25,"action":"replace-image-slot","payload":{"label":"榜单截图\n图片槽"},"reason":"replace the mobile ranking screenshot with a neutral native slot"},
+        {"targetId":"ch/1gryho3m","targetKind":"chart","sourceSlide":25,"action":"rewrite-chart","payload":{"title":"高活跃组与对照组工具平均使用次数","categories":["工具A","工具B","工具C"],"series":[{"name":"高活跃组","values":[168,210,246]},{"name":"对照组","values":[105,132,148]}]},"reason":"replace chart labels and values with explicit example data"}
       ]
     },
     {
@@ -110,9 +203,13 @@
       "reuseMode": "duplicate-slide",
       "narrativeRole": "detail table and trend analysis",
       "editTargets": [
-        {"action":"rewrite","sourceElementId":"sh/29wr6xcb","reason":"replace the source title with the generic template name"},
-        {"action":"delete","sourceElementId":"template/master//ppt/slideMasters/slideMaster4.xml/42","reason":"remove the inherited top-right source logo"},
-        {"action":"replace","sourceElementId":"sl/9kvil8fy","reason":"replace source business values and branch names with example data"}
+        {"targetId":"sh/29wr6xcb","targetKind":"textbox","sourceSlide":71,"action":"rewrite-text","payload":{"text":"明细表与趋势曲线"},"reason":"use the approved generic template title"},
+        {"targetId":"sh/3u58z2dw","targetKind":"shape","sourceSlide":71,"action":"delete","reason":"remove the empty inherited slide-number placeholder"},
+        {"targetId":"sh/czy9c7ud","targetKind":"textbox","sourceSlide":71,"action":"rewrite-text","payload":{"text":"示例分析显示：工具使用活跃度与业务成果呈正向关系，可通过分层运营持续验证。"},"reason":"remove source product, branch and business conclusion"},
+        {"targetId":"sh/qxwraxc7","targetKind":"textbox","sourceSlide":71,"action":"rewrite-text","payload":{"text":"示例工具使用次数"},"reason":"remove source product name"},
+        {"targetId":"sh/by5s32ds","targetKind":"textbox","sourceSlide":71,"action":"rewrite-text","payload":{"text":"业务成果数"},"reason":"replace source-specific result label"},
+        {"targetId":"tb/wr21sbyt","targetKind":"table","sourceSlide":71,"action":"rewrite-table","payload":{"values":[["示例网点","工具使用次数","业务成果数"],["示例网点01","1200","48"],["示例网点02","1120","45"],["示例网点03","1040","43"],["示例网点04","960","40"],["示例网点05","880","38"],["示例网点06","810","35"],["示例网点07","740","33"],["示例网点08","680","31"],["示例网点09","620","29"],["示例网点10","570","27"],["示例网点11","520","25"],["示例网点12","470","23"],["示例网点13","420","21"],["示例网点14","370","19"],["示例网点15","320","17"],["示例网点16","270","15"],["示例网点17","220","13"],["示例网点18","170","11"],["示例网点19","120","9"],["示例网点20","80","7"]]},"reason":"replace real branch ranking and business values with example data"},
+        {"targetId":"ch/2t4rqh4b","targetKind":"chart","sourceSlide":71,"action":"rewrite-chart","payload":{"title":"示例工具使用次数与业务成果关联分析","categories":["示例网点01","示例网点02","示例网点03","示例网点04","示例网点05","示例网点06","示例网点07","示例网点08","示例网点09","示例网点10","示例网点11","示例网点12","示例网点13","示例网点14","示例网点15","示例网点16","示例网点17","示例网点18","示例网点19","示例网点20"],"series":[{"name":"示例工具使用次数","values":[1200,1120,1040,960,880,810,740,680,620,570,520,470,420,370,320,270,220,170,120,80]},{"name":"业务成果数","values":[48,45,43,40,38,35,33,31,29,27,25,23,21,19,17,15,13,11,9,7]}]},"reason":"replace chart labels, branch names and values with explicit example data"}
       ]
     }
   ]

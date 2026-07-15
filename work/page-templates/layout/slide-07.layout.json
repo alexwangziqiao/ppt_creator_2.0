@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/azb01u",
-    "id": "azb01u",
+    "aid": "sl/wf3fqm",
+    "id": "wf3fqm",
     "slide": 7,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -412,7 +412,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bu18jixk",
+      "aid": "sh/gfydkzqh",
       "id": "975",
       "name": "矩形 2",
       "bbox": [
@@ -457,18 +457,18 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cvapcne5",
+      "aid": "sh/fepwbupw",
       "id": "976",
       "name": "文本框 10",
       "bbox": [
         18.26,
         73.47,
         1206.24,
-        73.45
+        41.5
       ],
       "geometry": "rect",
-      "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
-      "textPreview": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+      "text": "2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。",
+      "textPreview": "2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -483,27 +483,23 @@
         }
       },
       "textLayout": {
-        "lineCount": 2,
+        "lineCount": 1,
         "lines": [
           {
             "index": 1,
-            "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5"
-          },
-          {
-            "index": 2,
-            "text": "717人。"
+            "text": "2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+          "text": "2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "2024年示例平台全行访问量超55.04万次，用户数7358人，其中分行共计访问38.0万次，分行用户数5717人。",
+              "text": "2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。",
               "fontSize": 26.67,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -517,7 +513,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xwjqlsvq",
+      "aid": "sh/edwvip8b",
       "id": "977",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -582,7 +578,7 @@
       "order": 4,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/tkfy9kn6",
+      "aid": "tb/cjidcrqt",
       "id": "1049",
       "name": "表格 116",
       "bbox": [
@@ -591,8 +587,8 @@
         302.32,
         170.08
       ],
-      "text": "部室名称 | 使用次数\n零售信贷与信用卡部 | 26861\n零售金融部 | 21712\n财富管理与私人银行部 | 18316\n运营总中心 | 16686\n网络金融部 | 10041",
-      "textPreview": "部室名称 | 使用次数 | 零售信贷与信用卡部 | 26861 | 零售金融部 | 21712 | 财富管理与私人银行部 | 18316 | 运营总中心 | 16686 | 网络金融部 | 10041",
+      "text": "示例总部部门 | 活跃度\n部门A | 88%\n部门B | 82%\n部门C | 76%\n部门D | 71%\n部门E | 65%",
+      "textPreview": "示例总部部门 | 活跃度 | 部门A | 88% | 部门B | 82% | 部门C | 76% | 部门D | 71% | 部门E | 65%",
       "rows": 6,
       "cols": 2,
       "cells": [
@@ -606,13 +602,13 @@
             171.25,
             28.35
           ],
-          "text": "部室名称",
-          "textPreview": "部室名称",
+          "text": "示例总部部门",
+          "textPreview": "示例总部部门",
           "fillColor": "accent1",
           "paragraphs": [
             {
               "index": 1,
-              "text": "部室名称",
+              "text": "示例总部部门",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -620,7 +616,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "部室名称",
+                  "text": "示例总部部门",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1",
@@ -640,13 +636,13 @@
             131.07,
             28.35
           ],
-          "text": "使用次数",
-          "textPreview": "使用次数",
+          "text": "活跃度",
+          "textPreview": "活跃度",
           "fillColor": "accent1",
           "paragraphs": [
             {
               "index": 1,
-              "text": "使用次数",
+              "text": "活跃度",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -654,7 +650,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "使用次数",
+                  "text": "活跃度",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1",
@@ -674,12 +670,12 @@
             171.25,
             28.35
           ],
-          "text": "零售信贷与信用卡部",
-          "textPreview": "零售信贷与信用卡部",
+          "text": "部门A",
+          "textPreview": "部门A",
           "paragraphs": [
             {
               "index": 1,
-              "text": "零售信贷与信用卡部",
+              "text": "部门A",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -687,7 +683,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "零售信贷与信用卡部",
+                  "text": "部门A",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -706,12 +702,12 @@
             131.07,
             28.35
           ],
-          "text": "26861",
-          "textPreview": "26861",
+          "text": "88%",
+          "textPreview": "88%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "26861",
+              "text": "88%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -719,7 +715,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "26861",
+                  "text": "88%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -738,12 +734,12 @@
             171.25,
             28.35
           ],
-          "text": "零售金融部",
-          "textPreview": "零售金融部",
+          "text": "部门B",
+          "textPreview": "部门B",
           "paragraphs": [
             {
               "index": 1,
-              "text": "零售金融部",
+              "text": "部门B",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -751,7 +747,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "零售金融部",
+                  "text": "部门B",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -770,12 +766,12 @@
             131.07,
             28.35
           ],
-          "text": "21712",
-          "textPreview": "21712",
+          "text": "82%",
+          "textPreview": "82%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "21712",
+              "text": "82%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -783,7 +779,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "21712",
+                  "text": "82%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -802,12 +798,12 @@
             171.25,
             28.35
           ],
-          "text": "财富管理与私人银行部",
-          "textPreview": "财富管理与私人银行部",
+          "text": "部门C",
+          "textPreview": "部门C",
           "paragraphs": [
             {
               "index": 1,
-              "text": "财富管理与私人银行部",
+              "text": "部门C",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -815,7 +811,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "财富管理与私人银行部",
+                  "text": "部门C",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -834,12 +830,12 @@
             131.07,
             28.35
           ],
-          "text": "18316",
-          "textPreview": "18316",
+          "text": "76%",
+          "textPreview": "76%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "18316",
+              "text": "76%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -847,7 +843,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "18316",
+                  "text": "76%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -866,12 +862,12 @@
             171.25,
             28.35
           ],
-          "text": "运营总中心",
-          "textPreview": "运营总中心",
+          "text": "部门D",
+          "textPreview": "部门D",
           "paragraphs": [
             {
               "index": 1,
-              "text": "运营总中心",
+              "text": "部门D",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -879,7 +875,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "运营总中心",
+                  "text": "部门D",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -898,12 +894,12 @@
             131.07,
             28.35
           ],
-          "text": "16686",
-          "textPreview": "16686",
+          "text": "71%",
+          "textPreview": "71%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "16686",
+              "text": "71%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -911,7 +907,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "16686",
+                  "text": "71%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -930,12 +926,12 @@
             171.25,
             28.35
           ],
-          "text": "网络金融部",
-          "textPreview": "网络金融部",
+          "text": "部门E",
+          "textPreview": "部门E",
           "paragraphs": [
             {
               "index": 1,
-              "text": "网络金融部",
+              "text": "部门E",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -943,7 +939,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "网络金融部",
+                  "text": "部门E",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -962,12 +958,12 @@
             131.07,
             28.35
           ],
-          "text": "10041",
-          "textPreview": "10041",
+          "text": "65%",
+          "textPreview": "65%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "10041",
+              "text": "65%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -975,7 +971,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "10041",
+                  "text": "65%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -990,7 +986,7 @@
       "order": 5,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/3e10zep8",
+      "aid": "tb/2pgrmxob",
       "id": "1050",
       "name": "表格 6",
       "bbox": [
@@ -999,8 +995,8 @@
         302.36,
         170.08
       ],
-      "text": "分行名称 | 使用次数\n南京分行 | 114430\n泰州分行 | 33780\n杭州分行 | 31244\n盐城分行 | 31072\n上海分行 | 29602",
-      "textPreview": "分行名称 | 使用次数 | 南京分行 | 114430 | 泰州分行 | 33780 | 杭州分行 | 31244 | 盐城分行 | 31072 | 上海分行 | 29602",
+      "text": "示例分部 | 活跃度\n分部A | 86%\n分部B | 80%\n分部C | 74%\n分部D | 68%\n分部E | 62%",
+      "textPreview": "示例分部 | 活跃度 | 分部A | 86% | 分部B | 80% | 分部C | 74% | 分部D | 68% | 分部E | 62%",
       "rows": 6,
       "cols": 2,
       "cells": [
@@ -1014,13 +1010,13 @@
             151.18,
             28.35
           ],
-          "text": "分行名称",
-          "textPreview": "分行名称",
+          "text": "示例分部",
+          "textPreview": "示例分部",
           "fillColor": "accent1",
           "paragraphs": [
             {
               "index": 1,
-              "text": "分行名称",
+              "text": "示例分部",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1028,7 +1024,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "分行名称",
+                  "text": "示例分部",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1",
@@ -1048,13 +1044,13 @@
             151.18,
             28.35
           ],
-          "text": "使用次数",
-          "textPreview": "使用次数",
+          "text": "活跃度",
+          "textPreview": "活跃度",
           "fillColor": "accent1",
           "paragraphs": [
             {
               "index": 1,
-              "text": "使用次数",
+              "text": "活跃度",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1062,7 +1058,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "使用次数",
+                  "text": "活跃度",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1",
@@ -1082,12 +1078,12 @@
             151.18,
             28.35
           ],
-          "text": "南京分行",
-          "textPreview": "南京分行",
+          "text": "分部A",
+          "textPreview": "分部A",
           "paragraphs": [
             {
               "index": 1,
-              "text": "南京分行",
+              "text": "分部A",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1095,7 +1091,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "南京分行",
+                  "text": "分部A",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1114,12 +1110,12 @@
             151.18,
             28.35
           ],
-          "text": "114430",
-          "textPreview": "114430",
+          "text": "86%",
+          "textPreview": "86%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "114430",
+              "text": "86%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1127,7 +1123,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "114430",
+                  "text": "86%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1146,12 +1142,12 @@
             151.18,
             28.35
           ],
-          "text": "泰州分行",
-          "textPreview": "泰州分行",
+          "text": "分部B",
+          "textPreview": "分部B",
           "paragraphs": [
             {
               "index": 1,
-              "text": "泰州分行",
+              "text": "分部B",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1159,7 +1155,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "泰州分行",
+                  "text": "分部B",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1178,12 +1174,12 @@
             151.18,
             28.35
           ],
-          "text": "33780",
-          "textPreview": "33780",
+          "text": "80%",
+          "textPreview": "80%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "33780",
+              "text": "80%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1191,7 +1187,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "33780",
+                  "text": "80%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1210,12 +1206,12 @@
             151.18,
             28.35
           ],
-          "text": "杭州分行",
-          "textPreview": "杭州分行",
+          "text": "分部C",
+          "textPreview": "分部C",
           "paragraphs": [
             {
               "index": 1,
-              "text": "杭州分行",
+              "text": "分部C",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1223,7 +1219,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "杭州分行",
+                  "text": "分部C",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1242,12 +1238,12 @@
             151.18,
             28.35
           ],
-          "text": "31244",
-          "textPreview": "31244",
+          "text": "74%",
+          "textPreview": "74%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "31244",
+              "text": "74%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1255,7 +1251,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "31244",
+                  "text": "74%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1274,12 +1270,12 @@
             151.18,
             28.35
           ],
-          "text": "盐城分行",
-          "textPreview": "盐城分行",
+          "text": "分部D",
+          "textPreview": "分部D",
           "paragraphs": [
             {
               "index": 1,
-              "text": "盐城分行",
+              "text": "分部D",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1287,7 +1283,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "盐城分行",
+                  "text": "分部D",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1306,12 +1302,12 @@
             151.18,
             28.35
           ],
-          "text": "31072",
-          "textPreview": "31072",
+          "text": "68%",
+          "textPreview": "68%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "31072",
+              "text": "68%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1319,7 +1315,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "31072",
+                  "text": "68%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1338,12 +1334,12 @@
             151.18,
             28.35
           ],
-          "text": "上海分行",
-          "textPreview": "上海分行",
+          "text": "分部E",
+          "textPreview": "分部E",
           "paragraphs": [
             {
               "index": 1,
-              "text": "上海分行",
+              "text": "分部E",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1351,7 +1347,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "上海分行",
+                  "text": "分部E",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1370,12 +1366,12 @@
             151.18,
             28.35
           ],
-          "text": "29602",
-          "textPreview": "29602",
+          "text": "62%",
+          "textPreview": "62%",
           "paragraphs": [
             {
               "index": 1,
-              "text": "29602",
+              "text": "62%",
               "lineSpacingPercent": 100000,
               "resolvedTextStyle": {
                 "alignment": "center"
@@ -1383,7 +1379,7 @@
               "runs": [
                 {
                   "index": 1,
-                  "text": "29602",
+                  "text": "62%",
                   "fontSize": 16,
                   "typeface": "微软雅黑",
                   "color": "dk1"
@@ -1398,7 +1394,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hk7q1svy",
+      "aid": "sh/mhsz6tgn",
       "id": "982",
       "name": "文本框 120",
       "bbox": [
@@ -1459,7 +1455,7 @@
       "order": 7,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/adwzqx87",
+      "aid": "im/vqpgf650",
       "id": "1051",
       "name": "图形 118",
       "bbox": [
@@ -1485,7 +1481,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jmp832d4",
+      "aid": "sh/0fqh4jyh",
       "id": "984",
       "name": "文本框 7",
       "bbox": [
@@ -1546,7 +1542,7 @@
       "order": 9,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/x0nylc7y",
+      "aid": "im/wryh8b65",
       "id": "1052",
       "name": "图形 8",
       "bbox": [
@@ -1572,7 +1568,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4ni9wnu9",
+      "aid": "sh/zeh0behc",
       "id": "987",
       "name": "矩形: 圆角 8",
       "bbox": [
@@ -1619,7 +1615,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zq58rydk",
+      "aid": "sh/kbu1gny1",
       "id": "988",
       "name": "圆角矩形 79",
       "bbox": [
@@ -1665,7 +1661,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ypw7itwz",
+      "aid": "sh/lc3ipsfm",
       "id": "989",
       "name": "文本框 33",
       "bbox": [
@@ -1676,8 +1672,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "207685",
-      "textPreview": "207685",
+      "text": "180000",
+      "textPreview": "180000",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1696,14 +1692,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "207685"
+            "text": "180000"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "207685",
+          "text": "180000",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1711,7 +1707,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "207685",
+              "text": "180000",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#262626"
@@ -1725,7 +1721,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ojqxcv6l",
+      "aid": "sh/f65kfm1o",
       "id": "990",
       "name": "文本框 34",
       "bbox": [
@@ -1736,8 +1732,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "2493",
-      "textPreview": "2493",
+      "text": "2100",
+      "textPreview": "2100",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1756,14 +1752,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "2493"
+            "text": "2100"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "2493",
+          "text": "2100",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1771,7 +1767,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "2493",
+              "text": "2100",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#262626"
@@ -1785,7 +1781,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pkje5076",
+      "aid": "sh/u5w36h03",
       "id": "991",
       "name": "文本框 35",
       "bbox": [
@@ -1796,8 +1792,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "455941",
-      "textPreview": "455941",
+      "text": "320000",
+      "textPreview": "320000",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1816,14 +1812,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "455941"
+            "text": "320000"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "455941",
+          "text": "320000",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1831,7 +1827,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "455941",
+              "text": "320000",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#262626"
@@ -1845,7 +1841,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2h8fa5ov",
+      "aid": "sh/h872hwju",
       "id": "992",
       "name": "文本框 36",
       "bbox": [
@@ -1856,8 +1852,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "4876",
-      "textPreview": "4876",
+      "text": "4200",
+      "textPreview": "4200",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1876,14 +1872,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "4876"
+            "text": "4200"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "4876",
+          "text": "4200",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1891,7 +1887,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "4876",
+              "text": "4200",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#262626"
@@ -1905,7 +1901,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3ihw3ap0",
+      "aid": "sh/g7yl8ri9",
       "id": "993",
       "name": "直接箭头连接符 21",
       "bbox": [
@@ -1923,7 +1919,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gvqx8v6p",
+      "aid": "sh/3apkjmhk",
       "id": "994",
       "name": "直接箭头连接符 22",
       "bbox": [
@@ -1941,7 +1937,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1wze107a",
+      "aid": "sh/29g3ah0z",
       "id": "995",
       "name": "文本框 39",
       "bbox": [
@@ -1952,8 +1948,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "+98.0%",
-      "textPreview": "+98.0%",
+      "text": "+77.8%",
+      "textPreview": "+77.8%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -1972,14 +1968,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "+98.0%"
+            "text": "+77.8%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "+98.0%",
+          "text": "+77.8%",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1987,7 +1983,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "+98.0%",
+              "text": "+77.8%",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#FF0000",
@@ -2002,7 +1998,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ut8f6l8j",
+      "aid": "sh/pc7mlwzq",
       "id": "996",
       "name": "文本框 40",
       "bbox": [
@@ -2013,8 +2009,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "+78.4%",
-      "textPreview": "+78.4%",
+      "text": "+100.0%",
+      "textPreview": "+100.0%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2033,14 +2029,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "+78.4%"
+            "text": "+100.0%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "+78.4%",
+          "text": "+100.0%",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2048,7 +2044,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "+78.4%",
+              "text": "+100.0%",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#FF0000",
@@ -2063,7 +2059,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fuhwzqp4",
+      "aid": "sh/4bylcri5",
       "id": "997",
       "name": "文本框 41",
       "bbox": [
@@ -2124,78 +2120,11 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0ruxkz6t",
+      "aid": "sh/jelk721g",
       "id": "998",
       "name": "紫荆的职场Point17",
       "bbox": [
         144.08,
-        233.73,
-        86.89,
-        33.98
-      ],
-      "rotation": 0,
-      "geometry": "roundRect",
-      "text": "1659",
-      "textPreview": "1659",
-      "resolvedFontSize": 18.67,
-      "resolvedTextStyle": {
-        "anchor": 2,
-        "fontSize": 18.67,
-        "verticalAlignment": "middle",
-        "autoFit": "none",
-        "insets": {
-          "top": 4.72,
-          "right": 9.45,
-          "bottom": 4.72,
-          "left": 9.45
-        }
-      },
-      "textLayout": {
-        "lineCount": 1,
-        "lines": [
-          {
-            "index": 1,
-            "text": "1659"
-          }
-        ]
-      },
-      "paragraphs": [
-        {
-          "index": 1,
-          "text": "1659",
-          "lineSpacingPercent": 100000,
-          "resolvedTextStyle": {
-            "alignment": "center"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "1659",
-              "fontSize": 21.33,
-              "typeface": "微软雅黑",
-              "color": "#FFFFFF"
-            }
-          ]
-        }
-      ],
-      "lineColor": {
-        "type": "theme",
-        "value": "accent1",
-        "transform": {
-          "darken": 0.25
-        }
-      },
-      "lineWidth": 0.34
-    },
-    {
-      "order": 22,
-      "kind": "shape",
-      "scope": "slide",
-      "aid": "sh/lc3ydk7e",
-      "id": "999",
-      "name": "紫荆的职场Point17",
-      "bbox": [
-        358.71,
         233.73,
         86.89,
         33.98
@@ -2255,10 +2184,77 @@
       "lineWidth": 0.34
     },
     {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ydcjyx0v",
+      "id": "999",
+      "name": "紫荆的职场Point17",
+      "bbox": [
+        358.71,
+        233.73,
+        86.89,
+        33.98
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "text": "2024",
+      "textPreview": "2024",
+      "resolvedFontSize": 18.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18.67,
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 4.72,
+          "right": 9.45,
+          "bottom": 4.72,
+          "left": 9.45
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2024"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2024",
+          "lineSpacingPercent": 100000,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2024",
+              "fontSize": 21.33,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ]
+        }
+      ],
+      "lineColor": {
+        "type": "theme",
+        "value": "accent1",
+        "transform": {
+          "darken": 0.25
+        }
+      },
+      "lineWidth": 0.34
+    },
+    {
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nq1ozepg",
+      "aid": "sh/6dwbqp4f",
       "id": "1000",
       "name": "紫荆的职场Point13-4",
       "bbox": [
@@ -2320,7 +2316,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2ps7q9ov",
+      "aid": "sh/7e5sjul0",
       "id": "1001",
       "name": "紫荆的职场Point13-4",
       "bbox": [
@@ -2382,7 +2378,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ps361476",
+      "aid": "sh/sfetszml",
       "id": "1002",
       "name": "文本框 68",
       "bbox": [
@@ -2393,8 +2389,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "550418",
-      "textPreview": "550418",
+      "text": "420000",
+      "textPreview": "420000",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2413,14 +2409,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "550418"
+            "text": "420000"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "550418",
+          "text": "420000",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2428,7 +2424,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "550418",
+              "text": "420000",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#262626"
@@ -2442,7 +2438,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/orapsz61",
+      "aid": "sh/tg7alk3q",
       "id": "1003",
       "name": "文本框 69",
       "bbox": [
@@ -2453,8 +2449,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "7358",
-      "textPreview": "7358",
+      "text": "6200",
+      "textPreview": "6200",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2473,14 +2469,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "7358"
+            "text": "6200"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "7358",
+          "text": "6200",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2488,7 +2484,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "7358",
+              "text": "6200",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#262626"
@@ -2502,7 +2498,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fm1ovup4",
+      "aid": "sh/ipwrm543",
       "id": "1004",
       "name": "直接箭头连接符 21",
       "bbox": [
@@ -2520,7 +2516,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/els7mpoj",
+      "aid": "sh/jq5sfalo",
       "id": "1005",
       "name": "直接箭头连接符 22",
       "bbox": [
@@ -2538,7 +2534,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1oj6x47a",
+      "aid": "sh/kre9ofm9",
       "id": "1006",
       "name": "文本框 72",
       "bbox": [
@@ -2549,8 +2545,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "+17.0%",
-      "textPreview": "+17.0%",
+      "text": "+31.3%",
+      "textPreview": "+31.3%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2569,14 +2565,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "+17.0%"
+            "text": "+31.3%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "+17.0%",
+          "text": "+31.3%",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2584,7 +2580,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "+17.0%",
+              "text": "+31.3%",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#FF0000",
@@ -2599,7 +2595,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0napoz6p",
+      "aid": "sh/5snahk3u",
       "id": "1007",
       "name": "文本框 73",
       "bbox": [
@@ -2610,8 +2606,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "+41.7%",
-      "textPreview": "+41.7%",
+      "text": "+47.6%",
+      "textPreview": "+47.6%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2630,14 +2626,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "+41.7%"
+            "text": "+47.6%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "+41.7%",
+          "text": "+47.6%",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2645,7 +2641,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "+41.7%",
+              "text": "+47.6%",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#FF0000",
@@ -2660,7 +2656,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ryhorap8",
+      "aid": "sh/2lgby94n",
       "id": "1008",
       "name": "文本框 74",
       "bbox": [
@@ -2721,7 +2717,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qx8nipon",
+      "aid": "sh/3mpsrel8",
       "id": "1009",
       "name": "紫荆的职场Point17",
       "bbox": [
@@ -2732,8 +2728,8 @@
       ],
       "rotation": 0,
       "geometry": "roundRect",
-      "text": "2024",
-      "textPreview": "2024",
+      "text": "2025",
+      "textPreview": "2025",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -2752,14 +2748,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "2024"
+            "text": "2025"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "2024",
+          "text": "2025",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2767,7 +2763,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "2024",
+              "text": "2025",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#FFFFFF"
@@ -2788,7 +2784,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g36lsbml",
+      "aid": "sh/dgbeh8na",
       "id": "1010",
       "name": "文本框 78",
       "bbox": [
@@ -2799,8 +2795,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "全行示例平台使用情况",
-      "textPreview": "全行示例平台使用情况",
+      "text": "示例平台使用情况",
+      "textPreview": "示例平台使用情况",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2819,14 +2815,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "全行示例平台使用情况"
+            "text": "示例平台使用情况"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "全行示例平台使用情况",
+          "text": "示例平台使用情况",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2834,7 +2830,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "全行示例平台使用情况",
+              "text": "示例平台使用情况",
               "fontSize": 24,
               "typeface": "微软雅黑",
               "color": "#000000",
@@ -2849,7 +2845,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h4fm1gn6",
+      "aid": "sh/cf2do36p",
       "id": "1011",
       "name": "文本框 16",
       "bbox": [
@@ -2911,7 +2907,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u143ql4f",
+      "aid": "sh/be9cfy54",
       "id": "1012",
       "name": "文本框 17",
       "bbox": [
@@ -2922,8 +2918,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "分行部室覆盖度82%",
-      "textPreview": "分行部室覆盖度82%",
+      "text": "重点部门覆盖度85%",
+      "textPreview": "重点部门覆盖度85%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -2942,14 +2938,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "分行部室覆盖度82%"
+            "text": "重点部门覆盖度85%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "分行部室覆盖度82%",
+          "text": "重点部门覆盖度85%",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -2957,7 +2953,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "分行部室覆盖度82%",
+              "text": "重点部门覆盖度85%",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -2971,7 +2967,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/v2x4zq50",
+      "aid": "sh/qd0vmtoj",
       "id": "1013",
       "name": "文本框 18",
       "bbox": [
@@ -2982,8 +2978,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "支行活跃度82%",
-      "textPreview": "支行活跃度82%",
+      "text": "网点活跃度72%",
+      "textPreview": "网点活跃度72%",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3002,14 +2998,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "支行活跃度82%"
+            "text": "网点活跃度72%"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "支行活跃度82%",
+          "text": "网点活跃度72%",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3017,7 +3013,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "支行活跃度82%",
+              "text": "网点活跃度72%",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -3031,7 +3027,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5sfm50n2",
+      "aid": "sh/obidk36t",
       "id": "1015",
       "name": "图形 42",
       "bbox": [
@@ -3070,7 +3066,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i5o3ul4b",
+      "aid": "sh/3a9cby58",
       "id": "1016",
       "name": "矩形 9",
       "bbox": [
@@ -3128,7 +3124,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lwvmtwny",
+      "aid": "sh/87mdwnmx",
       "id": "1019",
       "name": "文本框 14",
       "bbox": [
@@ -3139,8 +3135,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "示例支行\n行长助理",
-      "textPreview": "示例支行 | 行长助理",
+      "text": "示例分部D\n业务负责人",
+      "textPreview": "示例分部D | 业务负责人",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3160,18 +3156,18 @@
         "lines": [
           {
             "index": 1,
-            "text": "示例支行"
+            "text": "示例分部D"
           },
           {
             "index": 2,
-            "text": "行长助理"
+            "text": "业务负责人"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "示例支行",
+          "text": "示例分部D",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3179,7 +3175,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "示例支行",
+              "text": "示例分部D",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -3188,7 +3184,7 @@
         },
         {
           "index": 2,
-          "text": "行长助理",
+          "text": "业务负责人",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3196,7 +3192,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "行长助理",
+              "text": "业务负责人",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -3210,7 +3206,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1sn2hsfm",
+      "aid": "sh/8buxsru9",
       "id": "1020",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -3256,7 +3252,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0re1ony1",
+      "aid": "sh/tc3y1wvu",
       "id": "1021",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -3267,8 +3263,8 @@
       ],
       "rotation": 0,
       "geometry": "roundRect",
-      "text": "叶淑臣",
-      "textPreview": "叶淑臣",
+      "text": "示例用户D",
+      "textPreview": "示例用户D",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -3283,18 +3279,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 1,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "叶淑臣"
+            "text": "示例用"
+          },
+          {
+            "index": 2,
+            "text": "户D"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "叶淑臣",
+          "text": "示例用户D",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3302,7 +3302,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "叶淑臣",
+              "text": "示例用户D",
               "fontSize": 18.67,
               "typeface": "微软雅黑",
               "color": "#FFFFFF",
@@ -3324,7 +3324,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zq5kfixg",
+      "aid": "sh/69sfq1c3",
       "id": "1022",
       "name": "圆角矩形标注 20",
       "bbox": [
@@ -3335,8 +3335,8 @@
       ],
       "rotation": 0,
       "geometry": "wedgeRoundRectCallout",
-      "text": "21年使用示例平台731次，创建模板25个",
-      "textPreview": "21年使用示例平台731次，创建模板25个",
+      "text": "年度使用示例平台680次，创建模板24个",
+      "textPreview": "年度使用示例平台680次，创建模板24个",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -3355,23 +3355,23 @@
         "lines": [
           {
             "index": 1,
-            "text": "21年使用示例平台731次，创"
+            "text": "年度使用示例平台680次，创"
           },
           {
             "index": 2,
-            "text": "建模板25个"
+            "text": "建模板24个"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "21年使用示例平台731次，创建模板25个",
+          "text": "年度使用示例平台680次，创建模板24个",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "21年使用示例平台731次，创建模板25个",
+              "text": "年度使用示例平台680次，创建模板24个",
               "fontSize": 13.33,
               "typeface": "微软雅黑",
               "color": "#404040"
@@ -3393,7 +3393,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/epcjmdgv",
+      "aid": "sh/7a1gzmdo",
       "id": "1023",
       "name": "圆角矩形标注 21",
       "bbox": [
@@ -3480,19 +3480,19 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mtwjqxg7",
+      "aid": "sh/jm1gvmdc",
       "id": "1027",
       "name": "文本框 59",
       "bbox": [
         1110.65,
         256.37,
         81.64,
-        53.1
+        53.13
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "淮安分行零售金融部\n总经理助理",
-      "textPreview": "淮安分行零售金融部 | 总经理助理",
+      "text": "示例分部B\n业务负责人",
+      "textPreview": "示例分部B | 业务负责人",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3512,18 +3512,18 @@
         "lines": [
           {
             "index": 1,
-            "text": "淮安分行零售金融部"
+            "text": "示例分部B"
           },
           {
             "index": 2,
-            "text": "总经理助理"
+            "text": "业务负责人"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "淮安分行零售金融部",
+          "text": "示例分部B",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3531,7 +3531,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "淮安分行零售金融部",
+              "text": "示例分部B",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -3540,7 +3540,7 @@
         },
         {
           "index": 2,
-          "text": "总经理助理",
+          "text": "业务负责人",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3548,7 +3548,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "总经理助理",
+              "text": "业务负责人",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -3562,7 +3562,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xk72pcfu",
+      "aid": "sh/wjaxk7u1",
       "id": "1028",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -3608,7 +3608,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wjy1w7y9",
+      "aid": "sh/xkjetcvm",
       "id": "1029",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -3619,8 +3619,8 @@
       ],
       "rotation": 0,
       "geometry": "roundRect",
-      "text": "韩轩",
-      "textPreview": "韩轩",
+      "text": "示例用户B",
+      "textPreview": "示例用户B",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -3635,18 +3635,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 1,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "韩轩"
+            "text": "示例用"
+          },
+          {
+            "index": 2,
+            "text": "户B"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "韩轩",
+          "text": "示例用户B",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3654,7 +3658,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "韩轩",
+              "text": "示例用户B",
               "fontSize": 18.67,
               "typeface": "微软雅黑",
               "color": "#FFFFFF",
@@ -3676,7 +3680,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/uto7u5sf",
+      "aid": "sh/zehg32x8",
       "id": "1030",
       "name": "圆角矩形标注 65",
       "bbox": [
@@ -3687,8 +3691,8 @@
       ],
       "rotation": 0,
       "geometry": "wedgeRoundRectCallout",
-      "text": "21年使用示例平台918次，创建模板180个",
-      "textPreview": "21年使用示例平台918次，创建模板180个",
+      "text": "年度使用示例平台760次，创建模板36个",
+      "textPreview": "年度使用示例平台760次，创建模板36个",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -3707,23 +3711,23 @@
         "lines": [
           {
             "index": 1,
-            "text": "21年使用示例平台918次，创"
+            "text": "年度使用示例平台760次，创"
           },
           {
             "index": 2,
-            "text": "建模板180个"
+            "text": "建模板36个"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "21年使用示例平台918次，创建模板180个",
+          "text": "年度使用示例平台760次，创建模板36个",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "21年使用示例平台918次，创建模板180个",
+              "text": "年度使用示例平台760次，创建模板36个",
               "fontSize": 13.33,
               "typeface": "微软雅黑",
               "color": "#404040"
@@ -3745,7 +3749,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vuh83a90",
+      "aid": "sh/ed8zuxgn",
       "id": "1031",
       "name": "圆角矩形标注 79",
       "bbox": [
@@ -3854,19 +3858,19 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3ih87u9c",
+      "aid": "sh/mh8zyhgz",
       "id": "1035",
       "name": "文本框 25",
       "bbox": [
         857.5,
         497.42,
         67.73,
-        53.1
+        53.13
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "无锡分行营业部\n副总经理",
-      "textPreview": "无锡分行营业部 | 副总经理",
+      "text": "示例分部C\n业务负责人",
+      "textPreview": "示例分部C | 业务负责人",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3886,18 +3890,18 @@
         "lines": [
           {
             "index": 1,
-            "text": "无锡分行营业部"
+            "text": "示例分部C"
           },
           {
             "index": 2,
-            "text": "副总经理"
+            "text": "业务负责人"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "无锡分行营业部",
+          "text": "示例分部C",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3905,7 +3909,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "无锡分行营业部",
+              "text": "示例分部C",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -3914,7 +3918,7 @@
         },
         {
           "index": 2,
-          "text": "副总经理",
+          "text": "业务负责人",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -3922,7 +3926,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "副总经理",
+              "text": "业务负责人",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -3936,7 +3940,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4jqp0zah",
+      "aid": "sh/9kjy9wfa",
       "id": "1036",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -3982,7 +3986,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5kzq94r2",
+      "aid": "sh/ojqh0ryp",
       "id": "1037",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -3993,8 +3997,8 @@
       ],
       "rotation": 0,
       "geometry": "roundRect",
-      "text": "勇瑜峥",
-      "textPreview": "勇瑜峥",
+      "text": "示例用户C",
+      "textPreview": "示例用户C",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -4009,18 +4013,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 1,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "勇瑜峥"
+            "text": "示例用"
+          },
+          {
+            "index": 2,
+            "text": "户C"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "勇瑜峥",
+          "text": "示例用户C",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -4028,7 +4036,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "勇瑜峥",
+              "text": "示例用户C",
               "fontSize": 18.67,
               "typeface": "微软雅黑",
               "color": "#FFFFFF",
@@ -4050,7 +4058,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qls72psn",
+      "aid": "sh/bm1gbmxg",
       "id": "1038",
       "name": "圆角矩形标注 28",
       "bbox": [
@@ -4061,8 +4069,8 @@
       ],
       "rotation": 0,
       "geometry": "wedgeRoundRectCallout",
-      "text": "21年使用示例平台904次，创建模板76个",
-      "textPreview": "21年使用示例平台904次，创建模板76个",
+      "text": "年度使用示例平台720次，创建模板31个",
+      "textPreview": "年度使用示例平台720次，创建模板31个",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -4081,23 +4089,23 @@
         "lines": [
           {
             "index": 1,
-            "text": "21年使用示例平台904次，创"
+            "text": "年度使用示例平台720次，创"
           },
           {
             "index": 2,
-            "text": "建模板76个"
+            "text": "建模板31个"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "21年使用示例平台904次，创建模板76个",
+          "text": "年度使用示例平台720次，创建模板31个",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "21年使用示例平台904次，创建模板76个",
+              "text": "年度使用示例平台720次，创建模板31个",
               "fontSize": 13.33,
               "typeface": "微软雅黑",
               "color": "#404040"
@@ -4119,7 +4127,7 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rm18bu98",
+      "aid": "sh/alsz2hgv",
       "id": "1039",
       "name": "圆角矩形标注 29",
       "bbox": [
@@ -4210,7 +4218,7 @@
       "order": 54,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/036pozix",
+      "aid": "sh/h4bap4ru",
       "id": "1043",
       "name": "文本框 47",
       "bbox": [
@@ -4221,8 +4229,8 @@
       ],
       "rotation": 0,
       "geometry": "rect",
-      "text": "示例支行\n副行长",
-      "textPreview": "示例支行 | 副行长",
+      "text": "示例分部A\n业务负责人",
+      "textPreview": "示例分部A | 业务负责人",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -4242,18 +4250,18 @@
         "lines": [
           {
             "index": 1,
-            "text": "示例支行"
+            "text": "示例分部A"
           },
           {
             "index": 2,
-            "text": "副行长"
+            "text": "业务负责人"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "示例支行",
+          "text": "示例分部A",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -4261,7 +4269,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "示例支行",
+              "text": "示例分部A",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -4270,7 +4278,7 @@
         },
         {
           "index": 2,
-          "text": "副行长",
+          "text": "业务负责人",
           "lineSpacingPercent": 130000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -4278,7 +4286,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "副行长",
+              "text": "业务负责人",
               "fontSize": 14,
               "typeface": "微软雅黑",
               "color": "#0061F4"
@@ -4292,7 +4300,7 @@
       "order": 55,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/n6x8ze1o",
+      "aid": "sh/i5kry98f",
       "id": "1044",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -4338,7 +4346,7 @@
       "order": 56,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m5o7q903",
+      "aid": "sh/3qtsre90",
       "id": "1045",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -4349,8 +4357,8 @@
       ],
       "rotation": 0,
       "geometry": "roundRect",
-      "text": "江丽妮",
-      "textPreview": "江丽妮",
+      "text": "示例用户A",
+      "textPreview": "示例用户A",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -4365,18 +4373,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 1,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "江丽妮"
+            "text": "示例用"
+          },
+          {
+            "index": 2,
+            "text": "户A"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "江丽妮",
+          "text": "示例用户A",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -4384,7 +4396,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "江丽妮",
+              "text": "示例用户A",
               "fontSize": 18.67,
               "typeface": "微软雅黑",
               "color": "#FFFFFF",
@@ -4406,7 +4418,7 @@
       "order": 57,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/98zq14je",
+      "aid": "sh/4r290zql",
       "id": "1046",
       "name": "圆角矩形标注 51",
       "bbox": [
@@ -4417,8 +4429,8 @@
       ],
       "rotation": 0,
       "geometry": "wedgeRoundRectCallout",
-      "text": "21年使用示例平台1509次，创建模板143个",
-      "textPreview": "21年使用示例平台1509次，创建模板143个",
+      "text": "年度使用示例平台820次，创建模板40个",
+      "textPreview": "年度使用示例平台820次，创建模板40个",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -4437,23 +4449,23 @@
         "lines": [
           {
             "index": 1,
-            "text": "21年使用示例平台1509次，"
+            "text": "年度使用示例平台820次，创"
           },
           {
             "index": 2,
-            "text": "创建模板143个"
+            "text": "建模板40个"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "21年使用示例平台1509次，创建模板143个",
+          "text": "年度使用示例平台820次，创建模板40个",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "21年使用示例平台1509次，创建模板143个",
+              "text": "年度使用示例平台820次，创建模板40个",
               "fontSize": 13.33,
               "typeface": "微软雅黑",
               "color": "#404040"
@@ -4475,7 +4487,7 @@
       "order": 58,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o76psjit",
+      "aid": "sh/5svat4r6",
       "id": "1047",
       "name": "圆角矩形标注 52",
       "bbox": [
@@ -4486,8 +4498,8 @@
       ],
       "rotation": 0,
       "geometry": "wedgeRoundRectCallout",
-      "text": "“示例支行理财、存款业绩，追踪客户升降流失”",
-      "textPreview": "“示例支行理财、存款业绩，追踪客户升降流失”",
+      "text": "“掌握支行理财、存款业绩，追踪客户升降流失”",
+      "textPreview": "“掌握支行理财、存款业绩，追踪客户升降流失”",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 2,
@@ -4506,23 +4518,45 @@
         "lines": [
           {
             "index": 1,
-            "text": "“示例支行理财、存款业绩，"
+            "text": "“掌握支行理财、存款业绩"
           },
           {
             "index": 2,
-            "text": "追踪客户升降流失”"
+            "text": "，追踪客户升降流失”"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "“示例支行理财、存款业绩，追踪客户升降流失”",
+          "text": "“掌握支行理财、存款业绩，追踪客户升降流失”",
           "lineSpacingPercent": 100000,
           "runs": [
             {
               "index": 1,
-              "text": "“示例支行理财、存款业绩，追踪客户升降流失”",
+              "text": "“",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 2,
+              "text": "掌握支行",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#000000"
+            },
+            {
+              "index": 3,
+              "text": "理财、存款业绩",
+              "fontSize": 13.33,
+              "typeface": "微软雅黑",
+              "color": "#C00000",
+              "bold": true
+            },
+            {
+              "index": 4,
+              "text": "，追踪客户升降流失”",
               "fontSize": 13.33,
               "typeface": "微软雅黑",
               "color": "#000000"
@@ -4544,7 +4578,7 @@
       "order": 59,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3adona14",
+      "aid": "sh/y90rm5sb",
       "id": "1048",
       "name": "矩形 91",
       "bbox": [
@@ -4584,8 +4618,9 @@
       "order": 60,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jq94r6h0",
+      "aid": "sh/mpovudsj",
       "id": "1057",
+      "name": "image-slot::im/jiho3i1w",
       "bbox": [
         1009.36,
         446.89,
@@ -4593,11 +4628,16 @@
         105.79
       ],
       "geometry": "roundRect",
-      "text": "图片槽",
-      "textPreview": "图片槽",
-      "resolvedFontSize": 18.67,
+      "text": "人物图片槽",
+      "textPreview": "人物图片槽",
+      "resolvedFontSize": 15.11,
       "resolvedTextStyle": {
-        "fontSize": 18.67,
+        "anchor": 2,
+        "fontSize": 15.11,
+        "typeface": "微软雅黑",
+        "color": "#4E78B8",
+        "alignment": "center",
+        "verticalAlignment": "middle",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4610,22 +4650,32 @@
         "lines": [
           {
             "index": 1,
-            "text": "图片"
+            "text": "人物图"
           },
           {
             "index": 2,
-            "text": "槽"
+            "text": "片槽"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "图片槽",
+          "text": "人物图片槽",
+          "resolvedTextStyle": {
+            "fontSize": 15.11,
+            "typeface": "微软雅黑",
+            "color": "#4E78B8",
+            "alignment": "center"
+          },
           "runs": [
             {
               "index": 1,
-              "text": "图片槽"
+              "text": "人物图片槽",
+              "fontSize": 15.11,
+              "typeface": "微软雅黑",
+              "color": "#4E78B8",
+              "alignment": "center"
             }
           ]
         }
@@ -4638,8 +4688,9 @@
       "order": 61,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4n25wvyp",
+      "aid": "sh/pwvudob6",
       "id": "1058",
+      "name": "image-slot::im/snqp07id",
       "bbox": [
         1009.89,
         204.7,
@@ -4647,11 +4698,16 @@
         105.79
       ],
       "geometry": "roundRect",
-      "text": "图片槽",
-      "textPreview": "图片槽",
-      "resolvedFontSize": 18.67,
+      "text": "人物图片槽",
+      "textPreview": "人物图片槽",
+      "resolvedFontSize": 15.11,
       "resolvedTextStyle": {
-        "fontSize": 18.67,
+        "anchor": 2,
+        "fontSize": 15.11,
+        "typeface": "微软雅黑",
+        "color": "#4E78B8",
+        "alignment": "center",
+        "verticalAlignment": "middle",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4664,22 +4720,32 @@
         "lines": [
           {
             "index": 1,
-            "text": "图片"
+            "text": "人物图"
           },
           {
             "index": 2,
-            "text": "槽"
+            "text": "片槽"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "图片槽",
+          "text": "人物图片槽",
+          "resolvedTextStyle": {
+            "fontSize": 15.11,
+            "typeface": "微软雅黑",
+            "color": "#4E78B8",
+            "alignment": "center"
+          },
           "runs": [
             {
               "index": 1,
-              "text": "图片槽"
+              "text": "人物图片槽",
+              "fontSize": 15.11,
+              "typeface": "微软雅黑",
+              "color": "#4E78B8",
+              "alignment": "center"
             }
           ]
         }
@@ -4692,8 +4758,9 @@
       "order": 62,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/povm50za",
+      "aid": "sh/4vmtkjal",
       "id": "1059",
+      "name": "image-slot::im/doz69cjy",
       "bbox": [
         750.39,
         446.02,
@@ -4701,11 +4768,16 @@
         105.79
       ],
       "geometry": "roundRect",
-      "text": "图片槽",
-      "textPreview": "图片槽",
-      "resolvedFontSize": 18.67,
+      "text": "人物图片槽",
+      "textPreview": "人物图片槽",
+      "resolvedFontSize": 15.11,
       "resolvedTextStyle": {
-        "fontSize": 18.67,
+        "anchor": 2,
+        "fontSize": 15.11,
+        "typeface": "微软雅黑",
+        "color": "#4E78B8",
+        "alignment": "center",
+        "verticalAlignment": "middle",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4718,22 +4790,32 @@
         "lines": [
           {
             "index": 1,
-            "text": "图片"
+            "text": "人物图"
           },
           {
             "index": 2,
-            "text": "槽"
+            "text": "片槽"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "图片槽",
+          "text": "人物图片槽",
+          "resolvedTextStyle": {
+            "fontSize": 15.11,
+            "typeface": "微软雅黑",
+            "color": "#4E78B8",
+            "alignment": "center"
+          },
           "runs": [
             {
               "index": 1,
-              "text": "图片槽"
+              "text": "人物图片槽",
+              "fontSize": 15.11,
+              "typeface": "微软雅黑",
+              "color": "#4E78B8",
+              "alignment": "center"
             }
           ]
         }
@@ -4746,8 +4828,9 @@
       "order": 63,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d4rm90re",
+      "aid": "sh/wzqd032h",
       "id": "1060",
+      "name": "image-slot::im/6l87yx0n",
       "bbox": [
         750.27,
         220.38,
@@ -4755,11 +4838,16 @@
         90.67
       ],
       "geometry": "roundRect",
-      "text": "图片槽",
-      "textPreview": "图片槽",
-      "resolvedFontSize": 18.67,
+      "text": "人物图片槽",
+      "textPreview": "人物图片槽",
+      "resolvedFontSize": 12.95,
       "resolvedTextStyle": {
-        "fontSize": 18.67,
+        "anchor": 2,
+        "fontSize": 12.95,
+        "typeface": "微软雅黑",
+        "color": "#4E78B8",
+        "alignment": "center",
+        "verticalAlignment": "middle",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4772,22 +4860,32 @@
         "lines": [
           {
             "index": 1,
-            "text": "图片"
+            "text": "人物图"
           },
           {
             "index": 2,
-            "text": "槽"
+            "text": "片槽"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "图片槽",
+          "text": "人物图片槽",
+          "resolvedTextStyle": {
+            "fontSize": 12.95,
+            "typeface": "微软雅黑",
+            "color": "#4E78B8",
+            "alignment": "center"
+          },
           "runs": [
             {
               "index": 1,
-              "text": "图片槽"
+              "text": "人物图片槽",
+              "fontSize": 12.95,
+              "typeface": "微软雅黑",
+              "color": "#4E78B8",
+              "alignment": "center"
             }
           ]
         }

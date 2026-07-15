@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/vxxpjy",
-    "id": "vxxpjy",
+    "aid": "sl/olpqzl",
+    "id": "olpqzl",
     "slide": 5,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -412,7 +412,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3itwz6xw",
+      "aid": "sh/e90fqtc7",
       "id": "2571",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -477,7 +477,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/oj2xsbyh",
+      "aid": "sh/1crylovi",
       "id": "2572",
       "name": "米菲PPT48",
       "bbox": [
@@ -523,7 +523,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4be1gf2",
+      "aid": "sh/0bixsjud",
       "id": "2573",
       "name": "米菲PPT49",
       "bbox": [
@@ -561,7 +561,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ed0vm1gf",
+      "aid": "sh/ne9gnyto",
       "id": "2574",
       "name": "米菲PPT50",
       "bbox": [
@@ -599,7 +599,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fe9wvmx0",
+      "aid": "sh/md0futc3",
       "id": "2575",
       "name": "米菲PPT51",
       "bbox": [
@@ -637,7 +637,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gfidory5",
+      "aid": "sh/9gbyp8bu",
       "id": "2576",
       "name": "米菲PPT52",
       "bbox": [
@@ -675,7 +675,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1gbexwfq",
+      "aid": "sh/of2xw3u9",
       "id": "2577",
       "name": "米菲PPT53",
       "bbox": [
@@ -685,8 +685,8 @@
         67.09
       ],
       "geometry": "rect",
-      "text": "数据处理 亿级吞吐量\n（较以往提升10倍）",
-      "textPreview": "数据处理 亿级吞吐量 | （较以往提升10倍）",
+      "text": "数据处理 示例吞吐量\n（较基期提升约3倍）",
+      "textPreview": "数据处理 示例吞吐量 | （较基期提升约3倍）",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -705,18 +705,18 @@
         "lines": [
           {
             "index": 1,
-            "text": "数据处理 亿级吞吐量"
+            "text": "数据处理 示例吞吐量"
           },
           {
             "index": 2,
-            "text": "（较以往提升10倍）"
+            "text": "（较基期提升约3倍）"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "数据处理 亿级吞吐量",
+          "text": "数据处理 示例吞吐量",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -724,31 +724,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "数据处理",
-              "fontSize": 21.33,
-              "typeface": "微软雅黑",
-              "color": "#1A2988",
-              "italic": true
-            },
-            {
-              "index": 2,
-              "text": " ",
-              "fontSize": 24,
-              "typeface": "微软雅黑",
-              "color": "#1A2988",
-              "italic": true
-            },
-            {
-              "index": 3,
-              "text": "亿",
-              "fontSize": 32,
-              "typeface": "微软雅黑",
-              "color": "#C00000",
-              "italic": true
-            },
-            {
-              "index": 4,
-              "text": "级吞吐量",
+              "text": "数据处理 示例吞吐量",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -758,7 +734,7 @@
         },
         {
           "index": 2,
-          "text": "（较以往提升10倍）",
+          "text": "（较基期提升约3倍）",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -766,23 +742,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "（较以往提升",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "#1A2988",
-              "italic": true
-            },
-            {
-              "index": 2,
-              "text": "10",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "#1A2988",
-              "italic": true
-            },
-            {
-              "index": 3,
-              "text": "倍）",
+              "text": "（较基期提升约3倍）",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -797,18 +757,18 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/690vihg3",
+      "aid": "sh/3ipwbudk",
       "id": "2578",
       "name": "米菲PPT54",
       "bbox": [
         328.93,
         611.19,
         308.75,
-        73.45
+        67.09
       ],
       "geometry": "rect",
-      "text": "累计 85个事件\n（覆盖断点追销、客户关怀、智能推荐等）",
-      "textPreview": "累计 85个事件 | （覆盖断点追销、客户关怀、智能推荐等）",
+      "text": "累计 36个示例事件\n（覆盖关怀、推荐等场景）",
+      "textPreview": "累计 36个示例事件 | （覆盖关怀、推荐等场景）",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -823,26 +783,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "累计 85个事件"
+            "text": "累计 36个示例事件"
           },
           {
             "index": 2,
-            "text": "（覆盖断点追销、客户关怀、智能推荐等"
-          },
-          {
-            "index": 3,
-            "text": "）"
+            "text": "（覆盖关怀、推荐等场景）"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "累计 85个事件",
+          "text": "累计 36个示例事件",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -850,7 +806,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "累计 85个事件",
+              "text": "累计 36个示例事件",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -860,7 +816,7 @@
         },
         {
           "index": 2,
-          "text": "（覆盖断点追销、客户关怀、智能推荐等）",
+          "text": "（覆盖关怀、推荐等场景）",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -868,7 +824,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "（覆盖断点追销、客户关怀、智能推荐等）",
+              "text": "（覆盖关怀、推荐等场景）",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -883,7 +839,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ra9wrmho",
+      "aid": "sh/2hgfi9cz",
       "id": "2579",
       "name": "米菲PPT55",
       "bbox": [
@@ -893,8 +849,8 @@
         92.67
       ],
       "geometry": "rect",
-      "text": "沉淀12类场景策略\n（产品+重点客户类 ）\n",
-      "textPreview": "沉淀12类场景策略 | （产品+重点客户类 ） |",
+      "text": "沉淀8类场景策略\n（产品与客户类）",
+      "textPreview": "沉淀8类场景策略 | （产品与客户类）",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -909,26 +865,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "沉淀12类场景策略"
+            "text": "沉淀8类场景策略"
           },
           {
             "index": 2,
-            "text": "（产品+重点客户类 ）"
-          },
-          {
-            "index": 3,
-            "text": ""
+            "text": "（产品与客户类）"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "沉淀12类场景策略",
+          "text": "沉淀8类场景策略",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -936,7 +888,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "沉淀12类场景策略",
+              "text": "沉淀8类场景策略",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -946,7 +898,7 @@
         },
         {
           "index": 2,
-          "text": "（产品+重点客户类 ）",
+          "text": "（产品与客户类）",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -954,7 +906,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "（产品+重点客户类 ）",
+              "text": "（产品与客户类）",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -969,7 +921,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vytozudg",
+      "aid": "sh/6tcnmd0z",
       "id": "2580",
       "name": "米菲PPT56",
       "bbox": [
@@ -979,8 +931,8 @@
         86.29
       ],
       "geometry": "rect",
-      "text": "上线策略148个\n（系统上线16天）\n",
-      "textPreview": "上线策略148个 | （系统上线16天） |",
+      "text": "上线策略48个\n（示例周期）",
+      "textPreview": "上线策略48个 | （示例周期）",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -995,26 +947,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 3,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "上线策略148个"
+            "text": "上线策略48个"
           },
           {
             "index": 2,
-            "text": "（系统上线16天）"
-          },
-          {
-            "index": 3,
-            "text": ""
+            "text": "（示例周期）"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "上线策略148个",
+          "text": "上线策略48个",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1022,7 +970,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "上线策略148个",
+              "text": "上线策略48个",
               "fontSize": 21.33,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -1032,7 +980,7 @@
         },
         {
           "index": 2,
-          "text": "（系统上线16天）",
+          "text": "（示例周期）",
           "lineSpacingPercent": 100000,
           "resolvedTextStyle": {
             "alignment": "center"
@@ -1040,7 +988,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "（系统上线16天）",
+              "text": "（示例周期）",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "#1A2988",
@@ -1055,7 +1003,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/udk76pwb",
+      "aid": "sh/rulovihk",
       "id": "2581",
       "name": "米菲PPT58",
       "bbox": [
@@ -1093,7 +1041,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h0b614vm",
+      "aid": "sh/svu5oni5",
       "id": "2582",
       "name": "米菲PPT59",
       "bbox": [
@@ -1131,7 +1079,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wz2p8ze1",
+      "aid": "sh/twn6xsza",
       "id": "2583",
       "name": "米菲PPT60",
       "bbox": [
@@ -1169,7 +1117,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7atovadk",
+      "aid": "sh/exwnqd0v",
       "id": "2584",
       "name": "米菲PPT61",
       "bbox": [
@@ -1207,7 +1155,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m9072pwz",
+      "aid": "sh/fy5ozihg",
       "id": "2585",
       "name": "文本框 202",
       "bbox": [
@@ -1263,7 +1211,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8b2p4fe5",
+      "aid": "sh/10n61szm",
       "id": "2587",
       "name": "文本框 2",
       "bbox": [
@@ -1362,7 +1310,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/r6d87edo",
+      "aid": "sh/u1snet0r",
       "id": "2588",
       "name": "文本框 50",
       "bbox": [
@@ -1443,7 +1391,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/6547e9wj",
+      "aid": "sh/v214nyhc",
       "id": "2589",
       "name": "文本框 66",
       "bbox": [
@@ -1524,7 +1472,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/obyl8bul",
+      "aid": "sh/dwrqtwju",
       "id": "2590",
       "name": "文本框 77",
       "bbox": [
@@ -1602,7 +1550,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pc7m1gb6",
+      "aid": "sh/cvipkr29",
       "id": "2591",
       "name": "肘形连接符 290",
       "bbox": [
@@ -1626,7 +1574,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/29w361cv",
+      "aid": "sh/bup8rm1o",
       "id": "2592",
       "name": "肘形连接符 87",
       "bbox": [
@@ -1650,7 +1598,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nap4z6tg",
+      "aid": "sh/qtg7ihk3",
       "id": "2593",
       "name": "文本框 88",
       "bbox": [
@@ -1718,7 +1666,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cfylcbux",
+      "aid": "sh/lkrqxgjq",
       "id": "2594",
       "name": "文本框 89",
       "bbox": [
@@ -1786,7 +1734,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xg7m5gbi",
+      "aid": "sh/0ji9ob2l",
       "id": "2595",
       "name": "文本框 90",
       "bbox": [
@@ -1854,7 +1802,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/adg3alcr",
+      "aid": "sh/zy98v610",
       "id": "2596",
       "name": "文本框 91",
       "bbox": [
@@ -1922,7 +1870,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bep43qtc",
+      "aid": "sh/yx07m1kf",
       "id": "2597",
       "name": "直接箭头连接符 92",
       "bbox": [
@@ -1946,7 +1894,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kji5gvut",
+      "aid": "sh/1o7qlcjm",
       "id": "2598",
       "name": "直接箭头连接符 93",
       "bbox": [
@@ -1970,7 +1918,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l4rm90be",
+      "aid": "sh/gnepc721",
       "id": "2599",
       "name": "文本框 95",
       "bbox": [
@@ -2031,7 +1979,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kjy5wjy1",
+      "aid": "sh/xob2dgj2",
       "id": "2600",
       "name": "直接箭头连接符 186",
       "bbox": [
@@ -2055,7 +2003,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lk7mpofm",
+      "aid": "sh/cn2lkb2h",
       "id": "2601",
       "name": "直接箭头连接符 96",
       "bbox": [
@@ -2079,7 +2027,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yxgnutgv",
+      "aid": "sh/bmtkb61w",
       "id": "2602",
       "name": "米菲PPT109",
       "bbox": [
@@ -2118,7 +2066,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jip4nyxg",
+      "aid": "sh/alk3i1kb",
       "id": "2603",
       "name": "米菲PPT108",
       "bbox": [
@@ -2157,7 +2105,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wve5sjyp",
+      "aid": "sh/lsv2hgje",
       "id": "2604",
       "name": "米菲PPT111",
       "bbox": [
@@ -2217,7 +2165,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xw7mlofa",
+      "aid": "sh/krmlob2t",
       "id": "2605",
       "name": "文本框 108",
       "bbox": [
@@ -2313,7 +2261,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/atwnq9gz",
+      "aid": "sh/zqdkf618",
       "id": "2606",
       "name": "米菲PPT109",
       "bbox": [
@@ -2352,7 +2300,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bu54jex4",
+      "aid": "sh/ypk3mlkn",
       "id": "2607",
       "name": "米菲PPT108",
       "bbox": [
@@ -2391,7 +2339,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gri543y9",
+      "aid": "sh/1wr25wju",
       "id": "2608",
       "name": "米菲PPT111",
       "bbox": [
@@ -2451,7 +2399,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hsr6x8fu",
+      "aid": "sh/0vi1cr29",
       "id": "2609",
       "name": "文本框 115",
       "bbox": [
@@ -2528,7 +2476,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bydgj6l8",
+      "aid": "sh/q1gzmx07",
       "id": "2610",
       "name": "米菲PPT109",
       "bbox": [
@@ -2567,7 +2515,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qx4za14n",
+      "aid": "sh/r2p0f2hs",
       "id": "2611",
       "name": "米菲PPT108",
       "bbox": [
@@ -2606,7 +2554,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dkfylg3y",
+      "aid": "sh/s3yhonid",
       "id": "2612",
       "name": "米菲PPT111",
       "bbox": [
@@ -2666,7 +2614,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cjmhcbmd",
+      "aid": "sh/d47ihszy",
       "id": "2613",
       "name": "文本框 121",
       "bbox": [
@@ -2743,7 +2691,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zmx0nql4",
+      "aid": "sh/e5gzqx03",
       "id": "2614",
       "name": "米菲PPT109",
       "bbox": [
@@ -2782,7 +2730,7 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ylozel4j",
+      "aid": "sh/f690j2ho",
       "id": "2615",
       "name": "米菲PPT108",
       "bbox": [
@@ -2821,7 +2769,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lofipg3a",
+      "aid": "sh/0rihs7i9",
       "id": "2616",
       "name": "米菲PPT111",
       "bbox": [
@@ -2881,7 +2829,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0n6hgbmp",
+      "aid": "sh/1srilczu",
       "id": "2617",
       "name": "文本框 159",
       "bbox": [
@@ -2986,7 +2934,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fqtgbml0",
+      "aid": "sh/u9wzed0z",
       "id": "2618",
       "name": "米菲PPT109",
       "bbox": [
@@ -3025,7 +2973,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/epkz2h4f",
+      "aid": "sh/va5g7yhk",
       "id": "2619",
       "name": "米菲PPT108",
       "bbox": [
@@ -3064,7 +3012,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ilsjapo3",
+      "aid": "sh/z21ozat0",
       "id": "2620",
       "name": "米菲PPT111",
       "bbox": [
@@ -3124,7 +3072,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jm1kju58",
+      "aid": "sh/y18nq5cf",
       "id": "2621",
       "name": "文本框 171",
       "bbox": [
@@ -3237,7 +3185,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/58j2l4ne",
+      "aid": "sh/03a5sful",
       "id": "2623",
       "name": "米菲PPT81-2",
       "bbox": [
@@ -3248,8 +3196,8 @@
       ],
       "rotation": 0,
       "geometry": "flowChartProcess",
-      "text": "线下\n鑫e伴、鑫云财资、大零售PC、一体化平台、柜面、智能柜台等",
-      "textPreview": "线下 | 鑫e伴、鑫云财资、大零售PC、一体化平台、柜面、智能柜台等",
+      "text": "线下\n客户经理工作台、网点终端、智能柜台等",
+      "textPreview": "线下 | 客户经理工作台、网点终端、智能柜台等",
       "resolvedFontSize": 18.67,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -3272,11 +3220,11 @@
           },
           {
             "index": 2,
-            "text": "鑫e伴、鑫云财资、大零售PC"
+            "text": "客户经理工作台、网点终端、智能柜"
           },
           {
             "index": 3,
-            "text": "、一体化平台、柜面、智能柜台等"
+            "text": "台等"
           }
         ]
       },
@@ -3301,44 +3249,12 @@
         },
         {
           "index": 2,
-          "text": "鑫e伴、鑫云财资、大零售PC、一体化平台、柜面、智能柜台等",
+          "text": "客户经理工作台、网点终端、智能柜台等",
           "lineSpacingPercent": 120000,
           "runs": [
             {
               "index": 1,
-              "text": "鑫",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "dk1",
-              "italic": true
-            },
-            {
-              "index": 2,
-              "text": "e",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "dk1",
-              "italic": true
-            },
-            {
-              "index": 3,
-              "text": "伴、鑫云财资、大零售",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "dk1",
-              "italic": true
-            },
-            {
-              "index": 4,
-              "text": "PC",
-              "fontSize": 16,
-              "typeface": "微软雅黑",
-              "color": "dk1",
-              "italic": true
-            },
-            {
-              "index": 5,
-              "text": "、一体化平台、柜面、智能柜台等",
+              "text": "客户经理工作台、网点终端、智能柜台等",
               "fontSize": 16,
               "typeface": "微软雅黑",
               "color": "dk1",
@@ -3353,7 +3269,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ah8j6por",
+      "aid": "sh/byhovat4",
       "id": "2624",
       "name": "米菲PPT81-3",
       "bbox": [
@@ -3371,7 +3287,7 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wja18f6x",
+      "aid": "sh/d0z6x0ba",
       "id": "2626",
       "name": "米菲PPT81-2",
       "bbox": [
@@ -3498,7 +3414,7 @@
       "order": 54,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xkj2hkni",
+      "aid": "sh/czq5ovup",
       "id": "2627",
       "name": "米菲PPT81-3",
       "bbox": [
@@ -3516,7 +3432,7 @@
       "order": 55,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/md8j25ov",
+      "aid": "sh/vulo7ut8",
       "id": "2628",
       "name": "米菲PPT109",
       "bbox": [
@@ -3555,7 +3471,7 @@
       "order": 56,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nehkba5g",
+      "aid": "sh/ats7ypcn",
       "id": "2629",
       "name": "米菲PPT108",
       "bbox": [
@@ -3594,7 +3510,7 @@
       "order": 57,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p8nmh87y",
+      "aid": "sh/sfmlsra5",
       "id": "2630",
       "name": "米菲PPT111",
       "bbox": [
@@ -3654,7 +3570,7 @@
       "order": 58,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o7e5o3qd",
+      "aid": "sh/tgv21wrq",
       "id": "2631",
       "name": "文本框 210",
       "bbox": [
@@ -3850,7 +3766,7 @@
       "order": 59,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/k3i1oji1",
+      "aid": "im/5oned8n2",
       "id": "2632",
       "name": "图片 211",
       "bbox": [
@@ -3875,7 +3791,7 @@
       "order": 60,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/54rihojm",
+      "aid": "im/knedk36h",
       "id": "2633",
       "name": "图片 212",
       "bbox": [
@@ -3900,7 +3816,7 @@
       "order": 61,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/650jqt07",
+      "aid": "im/vylc7y5k",
       "id": "2634",
       "name": "图片 213",
       "bbox": [
@@ -3925,7 +3841,7 @@
       "order": 62,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/76t0jy1s",
+      "aid": "im/axcvetof",
       "id": "2635",
       "name": "图片 216",
       "bbox": [
@@ -3950,7 +3866,7 @@
       "order": 63,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/s721s3id",
+      "aid": "im/x0nu98nq",
       "id": "2636",
       "name": "图片 217",
       "bbox": [
@@ -3975,7 +3891,7 @@
       "order": 64,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/t8bil8ji",
+      "aid": "im/wzudg365",
       "id": "2637",
       "name": "图片 218",
       "bbox": [
