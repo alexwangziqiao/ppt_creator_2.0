@@ -336,6 +336,19 @@ const PROCESS_AND_EVOLUTION_IDS = new Set([
   "process-loop-node-ring-001",
 ]);
 
+const DATA_AND_OPERATING_IDS = new Set([
+  "data-kpi-row-001",
+  "data-year-over-year-001",
+  "data-ranking-table-001",
+  "data-person-score-card-001",
+  "data-dual-stacked-bar-001",
+  "data-three-year-target-001",
+  "data-ranking-chart-split-001",
+  "data-grouped-bar-001",
+  "data-detail-table-001",
+  "data-dual-trend-001",
+]);
+
 const MANIFEST_FIELD_OPTION_KEYS = Object.freeze({
   title: "title",
   "fill-color": "fill",
@@ -370,6 +383,26 @@ const MANIFEST_FIELD_OPTION_KEYS = Object.freeze({
   "upper-nodes": "upperNodes",
   "lower-nodes": "lowerNodes",
   "loop-labels": "loopLabels",
+  metrics: "metrics",
+  values: "values",
+  units: "units",
+  "comparison-basis": "comparisonBasis",
+  categories: "categories",
+  "current-values": "currentValues",
+  "comparison-values": "comparisonValues",
+  "rank-labels": "rankLabels",
+  names: "names",
+  "image-slot": "imageSlot",
+  name: "name",
+  role: "role",
+  series: "series",
+  years: "years",
+  "target-values": "targetValues",
+  annotations: "annotations",
+  "rank-data": "rankData",
+  "chart-data": "chartData",
+  columns: "columns",
+  rows: "rows",
 });
 
 const RENDERER_OPTION_CASES = {
@@ -502,6 +535,115 @@ const PROCESS_RENDERER_OPTION_CASES = {
   },
 };
 
+const DATA_RENDERER_OPTION_CASES = {
+  "data-kpi-row-001": {
+    options: {
+      metrics: ["新增客户", "活跃客户", "触达次数", "转化客户"],
+      values: [1201, 2302, 3403, 4504],
+      units: ["户", "户", "次", "户"],
+      comparisonBasis: "合同口径：上年同期",
+    },
+    markers: ["新增客户", "4504", "合同口径：上年同期"],
+  },
+  "data-year-over-year-001": {
+    options: {
+      categories: ["客户规模", "访问次数", "业务转化"],
+      currentValues: [5101, 6202, 7303],
+      comparisonValues: [4101, 5202, 6303],
+      units: ["户", "次", "户"],
+    },
+    markers: ["客户规模", "5101", "4101", "单位：户 / 次 / 户"],
+  },
+  "data-ranking-table-001": {
+    options: {
+      rankLabels: ["甲", "乙", "丙", "丁", "戊"],
+      names: ["区域一", "区域二", "区域三", "区域四", "区域五"],
+      values: [8101, 8202, 8303, 8404, 8505],
+      units: ["户", "户", "户", "户", "户"],
+    },
+    markers: ["甲", "区域五", "8505 户"],
+  },
+  "data-person-score-card-001": {
+    options: {
+      imageSlot: { alt: "合同人物图片占位符", prompt: "替换为通用人物图片" },
+      name: "示例员工",
+      role: "客户经营岗位",
+      metrics: [
+        { label: "服务客户", value: 9101, unit: "户" },
+        { label: "触达次数", value: 9202, unit: "次" },
+        { label: "转化客户", value: 9303, unit: "户" },
+      ],
+    },
+    markers: ["合同人物图片占位符", "示例员工", "客户经营岗位", "9303"],
+  },
+  "data-dual-stacked-bar-001": {
+    options: {
+      categories: ["第一阶段", "第二阶段", "第三阶段"],
+      series: ["基础目标", "进阶目标"],
+      values: [[1011, 1022, 1033], [2011, 2022, 2033]],
+      units: ["人", "人", "人"],
+    },
+    markers: ["第一阶段", "基础目标", "2033", "单位：人"],
+  },
+  "data-three-year-target-001": {
+    options: {
+      years: ["甲年", "乙年", "丙年"],
+      targetValues: [3011, 3022, 3033],
+      units: ["人", "人", "人"],
+      annotations: ["完成基础覆盖", "扩大骨干规模", "形成持续梯队"],
+    },
+    markers: ["甲年", "3033", "形成持续梯队", "单位：人"],
+  },
+  "data-ranking-chart-split-001": {
+    options: {
+      rankData: [
+        { name: "团队一", value: 4011 },
+        { name: "团队二", value: 4022 },
+        { name: "团队三", value: 4033 },
+        { name: "团队四", value: 4044 },
+        { name: "团队五", value: 4055 },
+      ],
+      chartData: [5011, 5022, 5033, 5044, 5055],
+      categories: ["区域一", "区域二", "区域三", "区域四", "区域五"],
+      units: ["户", "户", "户", "户", "户"],
+    },
+    markers: ["团队一", "4055 户", "区域五", "5055"],
+  },
+  "data-grouped-bar-001": {
+    options: {
+      categories: ["区域一", "区域二", "区域三"],
+      series: ["本期", "对比期"],
+      values: [[168, 234, 292], [117, 133, 114]],
+      units: ["户", "户", "户"],
+    },
+    markers: ["区域一", "本期", "292", "对比期", "114", "单位：户"],
+  },
+  "data-detail-table-001": {
+    options: {
+      columns: ["区域", "使用次数", "新增客户", "转化率"],
+      rows: ["区域一", "区域二", "区域三", "区域四", "区域五"],
+      values: [
+        [6101, 7101, 11],
+        [6202, 7202, 12],
+        [6303, 7303, 13],
+        [6404, 7404, 14],
+        [6505, 7505, 15],
+      ],
+      units: ["次", "户", "%"],
+    },
+    markers: ["使用次数", "区域五", "6505 次", "15 %"],
+  },
+  "data-dual-trend-001": {
+    options: {
+      categories: ["一月", "二月", "三月", "四月", "五月", "六月"],
+      series: ["产品使用", "业务结果"],
+      values: [[1101, 1102, 1103, 1104, 1105, 1106], [2101, 2102, 2103, 2104, 2105, 2106]],
+      units: ["次", "次", "次", "次", "次", "次"],
+    },
+    markers: ["一月", "六月", "产品使用", "1106", "业务结果", "2106", "单位：次"],
+  },
+};
+
 async function loadArtifactTool() {
   const { loadArtifactTool: loadResolvedArtifactTool } = await import("../scripts/resolve_artifact_tool.mjs");
   return loadResolvedArtifactTool();
@@ -517,7 +659,7 @@ function assertBoundsInsideSlide(layout, componentId) {
     assert.ok(width >= 0 && height >= 0, `${element.name} has negative dimensions`);
     assert.ok(left + width <= TOKENS.slide.width + 0.5, `${element.name} overflows horizontally`);
     assert.ok(top + height <= TOKENS.slide.height + 0.5, `${element.name} overflows vertically`);
-    if (element.text) {
+    if (element.text && element.kind !== "table") {
       assert.equal(element.resolvedTextStyle?.typeface, TOKENS.typeface, `${element.name} must use the approved typeface`);
       const lines = element.textLayout?.lines ?? [];
       assert.equal(lines.length, element.textLayout?.lineCount, `${element.name} must expose every rendered line`);
@@ -860,6 +1002,312 @@ test("process manifest fields have real hyphen-to-camelCase renderer contracts",
       }
     }
   }
+});
+
+function pngDimensions(bytes) {
+  assert.deepEqual([...bytes.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  return { width: view.getUint32(16), height: view.getUint32(20) };
+}
+
+test("ten data manifest renderers create editable native previews at full slide size", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => DATA_AND_OPERATING_IDS.has(record.component_id));
+  assert.equal(records.length, 10);
+
+  const nativeKinds = {
+    "data-year-over-year-001": ["chart"],
+    "data-ranking-table-001": ["table"],
+    "data-person-score-card-001": ["image"],
+    "data-dual-stacked-bar-001": ["chart"],
+    "data-three-year-target-001": ["chart"],
+    "data-ranking-chart-split-001": ["table", "chart"],
+    "data-grouped-bar-001": ["chart"],
+    "data-detail-table-001": ["table"],
+    "data-dual-trend-001": ["chart"],
+  };
+  const qaDir = path.resolve("work/qa/data-components");
+  await mkdir(qaDir, { recursive: true });
+
+  for (const record of records) {
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    assert.equal(typeof module[record.target_export], "function", `${record.target_module}#${record.target_export}`);
+    const testCase = DATA_RENDERER_OPTION_CASES[record.component_id];
+    assert.ok(testCase, `missing data fixture for ${record.component_id}`);
+
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    const slide = presentation.slides.add();
+    slide.background.fill = "#FFFFFF";
+    const result = module[record.target_export](slide, testCase.options);
+    assert.equal(result.componentId, record.component_id);
+    assert.ok(result.objectNames.length >= 2);
+    assert.equal(new Set(result.objectNames).size, result.objectNames.length);
+    assert.ok(result.objectNames.every((name) => name.startsWith(`component:${record.component_id}:`)));
+    if (record.component_id === "data-grouped-bar-001") assert.equal(result.seriesCount, 2);
+
+    const png = await presentation.export({ slide, format: "png", scale: 1 });
+    const pngBytes = new Uint8Array(await png.arrayBuffer());
+    assert.deepEqual(pngDimensions(pngBytes), TOKENS.slide, `${record.component_id} must render at 1280x720`);
+    await writeFile(path.join(qaDir, `${record.component_id}.png`), pngBytes);
+
+    const layoutText = await (await slide.export({ format: "layout" })).text();
+    await writeFile(path.join(qaDir, `${record.component_id}.layout.json`), layoutText, "utf8");
+    const layout = JSON.parse(layoutText);
+    assertBoundsInsideSlide(layout, record.component_id);
+    assert.deepEqual(
+      layout.elements.map((element) => element.name).sort(),
+      [...result.objectNames].sort(),
+      `${record.component_id} must name and return every native object`,
+    );
+    for (const kind of nativeKinds[record.component_id] ?? []) {
+      assert.ok(layout.elements.some((element) => element.kind === kind), `${record.component_id} needs a native ${kind}`);
+    }
+    for (const tableElement of layout.elements.filter((element) => element.kind === "table")) {
+      const table = presentation.resolve(tableElement.aid);
+      for (let row = 0; row < tableElement.rows; row += 1) {
+        for (let column = 0; column < tableElement.cols; column += 1) {
+          assert.equal(
+            table.getCell(row, column).text.typeface,
+            TOKENS.typeface,
+            `${record.component_id} table cell ${row}:${column} must use the approved typeface`,
+          );
+        }
+      }
+    }
+    assert.ok(
+      layout.elements.filter((element) => element.text && element.kind !== "table")
+        .every((element) => element.resolvedTextStyle?.typeface === TOKENS.typeface),
+      `${record.component_id} shape text must use the approved typeface`,
+    );
+    const serialized = JSON.stringify({ proto: presentation.toProto(), layout });
+    assert.doesNotMatch(serialized, /南京银行|徐小锋|数据消费驱动业务增长/u);
+    assert.ok(
+      layout.elements.filter((element) => element.kind === "image").every((element) => element.isPlaceholder === true),
+      `${record.component_id} must not embed a screenshot or portrait`,
+    );
+  }
+});
+
+test("data manifest fields have real hyphen-to-camelCase renderer contracts", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => DATA_AND_OPERATING_IDS.has(record.component_id));
+  assert.equal(Object.keys(DATA_RENDERER_OPTION_CASES).length, 10);
+
+  for (const record of records) {
+    const testCase = DATA_RENDERER_OPTION_CASES[record.component_id];
+    assert.ok(testCase, `missing data option contract case for ${record.component_id}`);
+    for (const field of record.replaceable_fields) {
+      const optionKey = MANIFEST_FIELD_OPTION_KEYS[field];
+      assert.ok(optionKey, `manifest field ${field} has no explicit camelCase mapping`);
+      assert.ok(Object.hasOwn(testCase.options, optionKey), `${record.component_id}.${field} must set options.${optionKey}`);
+    }
+
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    const slide = presentation.slides.add();
+    module[record.target_export](slide, testCase.options);
+    const serialized = JSON.stringify({
+      proto: presentation.toProto(),
+      layout: JSON.parse(await (await slide.export({ format: "layout" })).text()),
+    });
+    for (const marker of testCase.markers) {
+      assert.ok(serialized.includes(String(marker)), `${record.component_id} ignored ${marker}`);
+    }
+  }
+});
+
+test("grouped bar accepts the approved two-series alias and preserves the comparison basis", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const { renderGroupedBar } = await import("../components/data/ranking-comparison.mjs");
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const slide = presentation.slides.add();
+  const example = {
+    categories: ["区域一", "区域二", "区域三"],
+    current: [168, 234, 292],
+    comparison: [117, 133, 114],
+    units: ["户", "户", "户"],
+    comparisonBasis: "对比口径：上年同期",
+  };
+  const result = renderGroupedBar(slide, example);
+  assert.equal(result.componentId, "data-grouped-bar-001");
+  assert.equal(result.seriesCount, 2);
+  const serialized = JSON.stringify(presentation.toProto());
+  assert.ok(serialized.includes("292"));
+  assert.ok(serialized.includes("114"));
+  assert.ok(serialized.includes("对比口径：上年同期"));
+});
+
+test("data renderers reject empty, short, long, mismatched, and non-numeric arrays", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const modules = {
+    ...(await import("../components/data/performance-scorecard.mjs")),
+    ...(await import("../components/data/target-charts.mjs")),
+    ...(await import("../components/data/ranking-comparison.mjs")),
+    ...(await import("../components/data/detail-trend.mjs")),
+  };
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => DATA_AND_OPERATING_IDS.has(record.component_id));
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const nextSlide = () => presentation.slides.add();
+  const primaryArray = {
+    "data-kpi-row-001": "metrics",
+    "data-year-over-year-001": "categories",
+    "data-ranking-table-001": "rankLabels",
+    "data-person-score-card-001": "metrics",
+    "data-dual-stacked-bar-001": "categories",
+    "data-three-year-target-001": "years",
+    "data-ranking-chart-split-001": "rankData",
+    "data-grouped-bar-001": "categories",
+    "data-detail-table-001": "rows",
+    "data-dual-trend-001": "categories",
+  };
+
+  for (const record of records) {
+    const render = modules[record.target_export];
+    const fixture = DATA_RENDERER_OPTION_CASES[record.component_id].options;
+    const key = primaryArray[record.component_id];
+    const valid = fixture[key];
+    for (const invalid of [[], valid.slice(0, -1), [...valid, valid.at(-1)]]) {
+      assert.throws(
+        () => render(nextSlide(), { ...fixture, [key]: invalid }),
+        /exactly|non-empty|length/i,
+        `${record.component_id} must reject ${key} length ${invalid.length}`,
+      );
+    }
+  }
+
+  assert.throws(() => modules.renderKpiRow(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-kpi-row-001"].options,
+    values: [1201, Number.NaN, 3403, 4504],
+  }), /finite number/i);
+  assert.throws(() => modules.renderYearOverYear(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-year-over-year-001"].options,
+    comparisonValues: [4101, 5202],
+  }), /exactly|length/i);
+  assert.throws(() => modules.renderYearOverYear(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-year-over-year-001"].options,
+    currentValues: [5101, Number.NaN, 7303],
+  }), /finite number/i);
+  assert.throws(() => modules.renderRankingTable(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-ranking-table-001"].options,
+    values: [8101, 8202, "bad", 8404, 8505],
+  }), /finite number/i);
+  assert.throws(() => modules.renderRankingTable(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-ranking-table-001"].options,
+    names: ["区域一", "区域二", "区域三", "区域四"],
+  }), /exactly|length/i);
+  assert.throws(() => modules.renderPersonScoreCard(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-person-score-card-001"].options,
+    imageSlot: { alt: "不允许的人物", dataUrl: "data:image/png;base64,AA==" },
+  }), /placeholder.*concrete|concrete.*image/i);
+  assert.throws(() => modules.renderPersonScoreCard(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-person-score-card-001"].options,
+    metrics: [
+      { label: "服务客户", value: 1, unit: "户" },
+      { label: "触达次数", value: Infinity, unit: "次" },
+      { label: "转化客户", value: 3, unit: "户" },
+    ],
+  }), /finite number/i);
+  assert.throws(() => modules.renderDualStackedBar(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-dual-stacked-bar-001"].options,
+    values: [[1011, 1022, 1033], [2011, 2022]],
+  }), /exactly|length/i);
+  for (const series of [["基础目标"], ["基础目标", "进阶目标", "额外目标"]]) {
+    assert.throws(() => modules.renderDualStackedBar(nextSlide(), {
+      ...DATA_RENDERER_OPTION_CASES["data-dual-stacked-bar-001"].options,
+      series,
+    }), /exactly|length/i);
+  }
+  assert.throws(() => modules.renderDualStackedBar(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-dual-stacked-bar-001"].options,
+    values: [[1011, 1022, 1033], [2011, Number.NaN, 2033]],
+  }), /finite number/i);
+  assert.throws(() => modules.renderThreeYearTarget(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-three-year-target-001"].options,
+    targetValues: [3011, "bad", 3033],
+  }), /finite number/i);
+  assert.throws(() => modules.renderThreeYearTarget(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-three-year-target-001"].options,
+    annotations: ["完成基础覆盖", "扩大骨干规模"],
+  }), /exactly|length/i);
+  assert.throws(() => modules.renderRankingChartSplit(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-ranking-chart-split-001"].options,
+    chartData: [5011, 5022, 5033, 5044],
+  }), /exactly|length/i);
+  assert.throws(() => modules.renderRankingChartSplit(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-ranking-chart-split-001"].options,
+    rankData: [
+      { name: "团队一", value: 4011 },
+      { name: "团队二", value: 4022 },
+      { name: "团队三", value: Number.NaN },
+      { name: "团队四", value: 4044 },
+      { name: "团队五", value: 4055 },
+    ],
+  }), /finite number/i);
+  assert.throws(() => modules.renderGroupedBar(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-grouped-bar-001"].options,
+    values: [[168, 234, 292], [117, Number.POSITIVE_INFINITY, 114]],
+  }), /finite number/i);
+  for (const series of [["本期"], ["本期", "对比期", "额外系列"]]) {
+    assert.throws(() => modules.renderGroupedBar(nextSlide(), {
+      ...DATA_RENDERER_OPTION_CASES["data-grouped-bar-001"].options,
+      series,
+    }), /exactly|length/i);
+  }
+  assert.throws(() => modules.renderDetailTable(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-detail-table-001"].options,
+    values: [
+      [6101, 7101, 11],
+      [6202, 7202, 12],
+      [6303, 7303],
+      [6404, 7404, 14],
+      [6505, 7505, 15],
+    ],
+  }), /row.*exactly|length/i);
+  assert.throws(() => modules.renderDetailTable(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-detail-table-001"].options,
+    values: [
+      [6101, 7101, 11],
+      [6202, 7202, 12],
+      [6303, Number.NaN, 13],
+      [6404, 7404, 14],
+      [6505, 7505, 15],
+    ],
+  }), /finite number/i);
+  assert.throws(() => modules.renderDualTrend(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-dual-trend-001"].options,
+    values: [[1101, 1102, 1103, 1104, 1105, 1106], [2101, 2102, 2103, 2104, 2105]],
+  }), /exactly|length/i);
+  for (const series of [["产品使用"], ["产品使用", "业务结果", "额外系列"]]) {
+    assert.throws(() => modules.renderDualTrend(nextSlide(), {
+      ...DATA_RENDERER_OPTION_CASES["data-dual-trend-001"].options,
+      series,
+    }), /exactly|length/i);
+  }
+  assert.throws(() => modules.renderDualTrend(nextSlide(), {
+    ...DATA_RENDERER_OPTION_CASES["data-dual-trend-001"].options,
+    values: [[1101, 1102, 1103, 1104, 1105, 1106], [2101, 2102, "bad", 2104, 2105, 2106]],
+  }), /finite number/i);
+});
+
+test("person score card uses an alt-text prompt slot and never embeds a portrait", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const { renderPersonScoreCard } = await import("../components/data/performance-scorecard.mjs");
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const slide = presentation.slides.add();
+  renderPersonScoreCard(slide, DATA_RENDERER_OPTION_CASES["data-person-score-card-001"].options);
+  const layout = JSON.parse(await (await slide.export({ format: "layout" })).text());
+  const imageSlots = layout.elements.filter((element) => element.kind === "image");
+  assert.equal(imageSlots.length, 1);
+  assert.equal(imageSlots[0].name, "component:data-person-score-card-001:image-slot");
+  assert.equal(imageSlots[0].alt, "合同人物图片占位符");
+  assert.equal(imageSlots[0].isPlaceholder, true);
+  assert.equal(imageSlots[0].asset?.prompt, "替换为通用人物图片");
+  assert.equal(imageSlots[0].asset?.dataUrl, undefined);
+  assert.equal(imageSlots[0].asset?.blob, undefined);
+  assert.equal(imageSlots[0].asset?.uri, undefined);
 });
 
 test("artifact-tool resolver loads the bundled module without ignored work directories", async () => {
