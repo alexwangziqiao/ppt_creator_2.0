@@ -1,0 +1,641 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/tdpagz",
+    "id": "tdpagz",
+    "slide": 18,
+    "layoutId": "7df5f319-52f9-4157-b992-355a5a71d081",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "7df5f319-52f9-4157-b992-355a5a71d081",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "41d7a4d5-be08-46cc-9b81-7fd8b45055db",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzud8rm1",
+      "id": "1",
+      "name": "component:process-loop-node-ring-001:title",
+      "bbox": [
+        190,
+        38,
+        900,
+        58
+      ],
+      "geometry": "rect",
+      "text": "环形路径推动持续改进",
+      "textPreview": "环形路径推动持续改进",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "环形路径推动持续改进"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "环形路径推动持续改进",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "环形路径推动持续改进",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jylwf65g",
+      "id": "2",
+      "name": "component:process-loop-node-ring-001:connector:ring",
+      "bbox": [
+        336,
+        168,
+        608,
+        384
+      ],
+      "geometry": "ellipse",
+      "lineColor": "#EAF3FF",
+      "lineWidth": 18
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ydcv614b",
+      "id": "3",
+      "name": "component:process-loop-node-ring-001:connector:1",
+      "bbox": [
+        748,
+        202,
+        210,
+        44
+      ],
+      "rotation": 30,
+      "geometry": "rightArrow",
+      "fillColor": "#006EFF",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xcjedwnq",
+      "id": "4",
+      "name": "component:process-loop-node-ring-001:connector:2",
+      "bbox": [
+        748,
+        474,
+        210,
+        44
+      ],
+      "rotation": 150,
+      "geometry": "rightArrow",
+      "fillColor": "#006EFF",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wbad4rm5",
+      "id": "5",
+      "name": "component:process-loop-node-ring-001:connector:3",
+      "bbox": [
+        322,
+        474,
+        210,
+        44
+      ],
+      "rotation": 210,
+      "geometry": "rightArrow",
+      "fillColor": "#006EFF",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ba1cbm5k",
+      "id": "6",
+      "name": "component:process-loop-node-ring-001:connector:4",
+      "bbox": [
+        322,
+        202,
+        210,
+        44
+      ],
+      "rotation": 330,
+      "geometry": "rightArrow",
+      "fillColor": "#ED7D31",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9sv2h4z",
+      "id": "7",
+      "name": "component:process-loop-node-ring-001:center",
+      "bbox": [
+        500,
+        258,
+        280,
+        204
+      ],
+      "geometry": "ellipse",
+      "text": "持续运营",
+      "textPreview": "持续运营",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "持续运营"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "持续运营",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "持续运营",
+              "fontSize": 30,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#0048BF",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/98ju9cne",
+      "id": "8",
+      "name": "component:process-loop-node-ring-001:node:1:card",
+      "bbox": [
+        530,
+        112,
+        220,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#006EFF",
+      "lineWidth": 2
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o7ad07mt",
+      "id": "9",
+      "name": "component:process-loop-node-ring-001:node:1:node-title:text",
+      "bbox": [
+        548,
+        132,
+        184,
+        52
+      ],
+      "geometry": "rect",
+      "text": "规划",
+      "textPreview": "规划",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "规划"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "规划",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "规划",
+              "fontSize": 21,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/61032lsv",
+      "id": "10",
+      "name": "component:process-loop-node-ring-001:node:2:card",
+      "bbox": [
+        882,
+        314,
+        220,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#006EFF",
+      "lineWidth": 2
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7294vq9g",
+      "id": "11",
+      "name": "component:process-loop-node-ring-001:node:2:node-title:text",
+      "bbox": [
+        900,
+        334,
+        184,
+        52
+      ],
+      "geometry": "rect",
+      "text": "执行",
+      "textPreview": "执行",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "执行"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "执行",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "执行",
+              "fontSize": 21,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/832l4va1",
+      "id": "12",
+      "name": "component:process-loop-node-ring-001:node:3:card",
+      "bbox": [
+        530,
+        516,
+        220,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#006EFF",
+      "lineWidth": 2
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t4bmx0rm",
+      "id": "13",
+      "name": "component:process-loop-node-ring-001:node:3:node-title:text",
+      "bbox": [
+        548,
+        536,
+        184,
+        52
+      ],
+      "geometry": "rect",
+      "text": "评估",
+      "textPreview": "评估",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "评估"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "评估",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "评估",
+              "fontSize": 21,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yx03ylsz",
+      "id": "14",
+      "name": "component:process-loop-node-ring-001:node:4:card",
+      "bbox": [
+        178,
+        314,
+        220,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#ED7D31",
+      "lineWidth": 2
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zy94rq94",
+      "id": "15",
+      "name": "component:process-loop-node-ring-001:node:4:node-title:text",
+      "bbox": [
+        196,
+        334,
+        184,
+        52
+      ],
+      "geometry": "rect",
+      "text": "改进",
+      "textPreview": "改进",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "微软雅黑",
+        "color": "#ED7D31",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "改进"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "改进",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "微软雅黑",
+            "color": "#ED7D31",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "改进",
+              "fontSize": 21,
+              "typeface": "微软雅黑",
+              "color": "#ED7D31",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

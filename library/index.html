@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数智化 PPT 组件库 v0.1.0</title>
+  <style>
+    :root { color-scheme: light; font-family: "微软雅黑", "Microsoft YaHei", Arial, sans-serif; color: #2e2e38; background: #f5f8fc; }
+    * { box-sizing: border-box; } body { margin: 0; }
+    header { padding: 40px clamp(24px, 6vw, 88px) 24px; background: #006eff; color: white; }
+    header h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 46px); } header p { margin: 0; opacity: .88; }
+    main { padding: 30px clamp(20px, 5vw, 72px) 64px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; max-width: 1600px; margin: 0 auto; }
+    .card { overflow: hidden; border: 1px solid #d8e2f0; border-radius: 16px; background: white; box-shadow: 0 8px 24px rgba(0,72,191,.08); }
+    .card img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; background: white; border-bottom: 1px solid #d8e2f0; }
+    .card-body { padding: 20px; } .kind { margin: 0 0 8px; color: #197ed9; font-weight: 700; }
+    h2 { margin: 0 0 8px; font-size: 24px; } code { color: #0048bf; overflow-wrap: anywhere; }
+    .keywords { color: #697386; } dl { margin: 16px 0; } dl div { display: grid; grid-template-columns: 78px 1fr; gap: 12px; margin: 6px 0; }
+    dt { color: #697386; } dd { margin: 0; } .source { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid #e7edf6; font-size: 14px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <header><h1>数智化 PPT 组件库</h1><p>v0.1.0 · 28 个可编辑组件 · 10 个整页模板</p></header>
+  <main><section class="grid">
+      <article class="card" data-category="frame">
+        <img src="previews/components/frame-titlebar-blue-001.png" alt="蓝色标题栏预览">
+        <div class="card-body">
+          <p class="kind">组件 · frame</p>
+          <h2>蓝色标题栏</h2>
+          <code>frame-titlebar-blue-001</code>
+          <p class="keywords">标题栏 · 页眉</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="frame">
+        <img src="previews/components/frame-section-divider-001.png" alt="章节分隔页预览">
+        <div class="card-body">
+          <p class="kind">组件 · frame</p>
+          <h2>章节分隔页</h2>
+          <code>frame-section-divider-001</code>
+          <p class="keywords">章节页 · 分隔</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="frame">
+        <img src="previews/components/frame-conclusion-strip-001.png" alt="结论强调条预览">
+        <div class="card-body">
+          <p class="kind">组件 · frame</p>
+          <h2>结论强调条</h2>
+          <code>frame-conclusion-strip-001</code>
+          <p class="keywords">结论条 · 强调</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="information">
+        <img src="previews/components/info-number-highlight-001.png" alt="数字强调卡预览">
+        <div class="card-body">
+          <p class="kind">组件 · information</p>
+          <h2>数字强调卡</h2>
+          <code>info-number-highlight-001</code>
+          <p class="keywords">数字强调 · 指标</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="information">
+        <img src="previews/components/info-label-pill-001.png" alt="信息标签胶囊预览">
+        <div class="card-body">
+          <p class="kind">组件 · information</p>
+          <h2>信息标签胶囊</h2>
+          <code>info-label-pill-001</code>
+          <p class="keywords">标签 · 胶囊</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-multilayer-foundation-001.png" alt="多层能力底座预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>多层能力底座</h2>
+          <code>relation-multilayer-foundation-001</code>
+          <p class="keywords">多层架构 · 能力底座</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-capability-flywheel-001.png" alt="能力建设飞轮预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>能力建设飞轮</h2>
+          <code>relation-capability-flywheel-001</code>
+          <p class="keywords">能力飞轮 · 循环关系</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-three-layer-architecture-001.png" alt="三层能力架构预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>三层能力架构</h2>
+          <code>relation-three-layer-architecture-001</code>
+          <p class="keywords">三层架构 · 分层能力</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-dual-flywheel-001.png" alt="双飞轮运营体系预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>双飞轮运营体系</h2>
+          <code>relation-dual-flywheel-001</code>
+          <p class="keywords">双飞轮 · 运营体系</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-value-chain-001.png" alt="价值链协同路径预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>价值链协同路径</h2>
+          <code>relation-value-chain-001</code>
+          <p class="keywords">价值链 · 协同路径</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-business-panorama-001.png" alt="业务实践全景图预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>业务实践全景图</h2>
+          <code>relation-business-panorama-001</code>
+          <p class="keywords">业务全景 · 能力地图</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="architecture">
+        <img src="previews/components/relation-four-domain-foundation-001.png" alt="四域一底座架构预览">
+        <div class="card-body">
+          <p class="kind">组件 · architecture</p>
+          <h2>四域一底座架构</h2>
+          <code>relation-four-domain-foundation-001</code>
+          <p class="keywords">四大领域 · 共同底座</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="process-evolution">
+        <img src="previews/components/evolution-four-stage-cards-001.png" alt="四阶段演进卡片预览">
+        <div class="card-body">
+          <p class="kind">组件 · process-evolution</p>
+          <h2>四阶段演进卡片</h2>
+          <code>evolution-four-stage-cards-001</code>
+          <p class="keywords">四阶段演进 · 阶段卡片</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="process-evolution">
+        <img src="previews/components/evolution-progress-arrow-001.png" alt="阶段推进箭头预览">
+        <div class="card-body">
+          <p class="kind">组件 · process-evolution</p>
+          <h2>阶段推进箭头</h2>
+          <code>evolution-progress-arrow-001</code>
+          <p class="keywords">推进箭头 · 演进路径</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="process-evolution">
+        <img src="previews/components/process-four-stage-loop-001.png" alt="四阶段运营闭环预览">
+        <div class="card-body">
+          <p class="kind">组件 · process-evolution</p>
+          <h2>四阶段运营闭环</h2>
+          <code>process-four-stage-loop-001</code>
+          <p class="keywords">运营闭环 · 四阶段</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="process-evolution">
+        <img src="previews/components/process-result-strip-001.png" alt="运营结果条预览">
+        <div class="card-body">
+          <p class="kind">组件 · process-evolution</p>
+          <h2>运营结果条</h2>
+          <code>process-result-strip-001</code>
+          <p class="keywords">结果条 · 运营成果</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="process-evolution">
+        <img src="previews/components/process-dual-loop-001.png" alt="双轨工作闭环预览">
+        <div class="card-body">
+          <p class="kind">组件 · process-evolution</p>
+          <h2>双轨工作闭环</h2>
+          <code>process-dual-loop-001</code>
+          <p class="keywords">双轨闭环 · 工作机制</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="process-evolution">
+        <img src="previews/components/process-loop-node-ring-001.png" alt="环形节点路径预览">
+        <div class="card-body">
+          <p class="kind">组件 · process-evolution</p>
+          <h2>环形节点路径</h2>
+          <code>process-loop-node-ring-001</code>
+          <p class="keywords">环形节点 · 闭环路径</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-kpi-row-001.png" alt="经营指标行预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>经营指标行</h2>
+          <code>data-kpi-row-001</code>
+          <p class="keywords">KPI · 指标行</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-year-over-year-001.png" alt="同比对比指标预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>同比对比指标</h2>
+          <code>data-year-over-year-001</code>
+          <p class="keywords">同比 · 指标对比</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-ranking-table-001.png" alt="经营排行榜预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>经营排行榜</h2>
+          <code>data-ranking-table-001</code>
+          <p class="keywords">经营排行 · 排行榜</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-person-score-card-001.png" alt="人员成绩卡预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>人员成绩卡</h2>
+          <code>data-person-score-card-001</code>
+          <p class="keywords">人员卡 · 成绩卡</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-dual-stacked-bar-001.png" alt="双堆叠柱状图预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>双堆叠柱状图</h2>
+          <code>data-dual-stacked-bar-001</code>
+          <p class="keywords">堆叠柱状图 · 目标对比</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-three-year-target-001.png" alt="三年目标路径预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>三年目标路径</h2>
+          <code>data-three-year-target-001</code>
+          <p class="keywords">三年目标 · 目标路径</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-ranking-chart-split-001.png" alt="排行与图表分栏预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>排行与图表分栏</h2>
+          <code>data-ranking-chart-split-001</code>
+          <p class="keywords">排行图表 · 分栏对比</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-grouped-bar-001.png" alt="分组柱状图预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>分组柱状图</h2>
+          <code>data-grouped-bar-001</code>
+          <p class="keywords">分组柱状图 · 业务对比</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-detail-table-001.png" alt="经营明细表预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>经营明细表</h2>
+          <code>data-detail-table-001</code>
+          <p class="keywords">明细表 · 经营数据</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="data-operations">
+        <img src="previews/components/data-dual-trend-001.png" alt="双序列趋势曲线预览">
+        <div class="card-body">
+          <p class="kind">组件 · data-operations</p>
+          <h2>双序列趋势曲线</h2>
+          <code>data-dual-trend-001</code>
+          <p class="keywords">趋势曲线 · 双序列</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-01.png" alt="多层能力架构预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>多层能力架构</h2>
+          <code>layout-multilayer-architecture-001</code>
+          <p class="keywords">多层架构 · 能力底座</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 3 页｜部门整体工作框架</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-02.png" alt="双飞轮运营体系预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>双飞轮运营体系</h2>
+          <code>layout-dual-flywheel-system-001</code>
+          <p class="keywords">双飞轮 · 运营体系</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 13 页｜全面打造数字化产品运营体系</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-03.png" alt="业务全景地图预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>业务全景地图</h2>
+          <code>layout-business-panorama-001</code>
+          <p class="keywords">业务全景 · 能力地图</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 27 页｜数字化产品赋能业务实践全景图</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-04.png" alt="四阶段演进路径预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>四阶段演进路径</h2>
+          <code>layout-four-stage-evolution-001</code>
+          <p class="keywords">四阶段 · 演进路径</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 29 页｜零售客户画像产品形态的演变进程</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-05.png" alt="多阶段运营闭环预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>多阶段运营闭环</h2>
+          <code>layout-multistage-operating-loop-001</code>
+          <p class="keywords">运营闭环 · 精准触达</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 47 页｜营销大脑——全域运营，精准触达时机</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-06.png" alt="双轨闭环机制预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>双轨闭环机制</h2>
+          <code>layout-dual-loop-mechanism-001</code>
+          <p class="keywords">双轨闭环 · 工作机制</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 76 页｜三类工作机制全面保障全行数据消费</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-07.png" alt="综合经营成绩页预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>综合经营成绩页</h2>
+          <code>layout-performance-scorecard-001</code>
+          <p class="keywords">经营成绩 · 指标排行</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 15 页｜魔数师访问量与用户数据</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-08.png" alt="双图表目标页预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>双图表目标页</h2>
+          <code>layout-dual-target-charts-001</code>
+          <p class="keywords">目标图表 · 培养计划</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 18 页｜“数据先锋”培养计划</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-09.png" alt="排行榜与分组对比预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>排行榜与分组对比</h2>
+          <code>layout-ranking-group-comparison-001</code>
+          <p class="keywords">排行榜 · 分组对比</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 25 页｜数字化产品与人才匹配</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="page-template">
+        <img src="previews/templates/slide-10.png" alt="明细表与趋势曲线预览">
+        <div class="card-body">
+          <p class="kind">整页模板 · page-template</p>
+          <h2>明细表与趋势曲线</h2>
+          <code>layout-detail-trend-001</code>
+          <p class="keywords">明细表 · 趋势曲线</p>
+          <dl>
+            <div><dt>可编辑性</dt><dd>native-editable</dd></div>
+            <div><dt>兼容性</dt><dd>pending-validation</dd></div>
+          </dl>
+          <p class="source">来源：《数据消费驱动业务增长——数智化产品赋能全行业务实践》｜数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx｜第 71 页｜产品使用次数和业务结果关联分析</p>
+        </div>
+      </article></section></main>
+</body>
+</html>
