@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+import path from "node:path";
 import test from "node:test";
+import { pathToFileURL } from "node:url";
 
 import {
   addArrow,
@@ -293,4 +296,108 @@ test("every shared primitive explicitly assigns the approved typeface", () => {
     textShapes.every((shape) => shape.text.style.typeface === TOKENS.typeface),
     "each text-bearing primitive shape must set text.style.typeface",
   );
+});
+
+const ARCHITECTURE_AND_BASE_IDS = new Set([
+  "frame-titlebar-blue-001",
+  "frame-section-divider-001",
+  "frame-conclusion-strip-001",
+  "info-number-highlight-001",
+  "info-label-pill-001",
+  "relation-multilayer-foundation-001",
+  "relation-capability-flywheel-001",
+  "relation-three-layer-architecture-001",
+  "relation-dual-flywheel-001",
+  "relation-value-chain-001",
+  "relation-business-panorama-001",
+  "relation-four-domain-foundation-001",
+]);
+
+async function loadArtifactTool() {
+  if (process.env.ARTIFACT_TOOL_MODULE) {
+    return import(pathToFileURL(path.resolve(process.env.ARTIFACT_TOOL_MODULE)).href);
+  }
+  const runtimeRequire = createRequire(path.resolve("work/page-templates/package.json"));
+  return import(pathToFileURL(runtimeRequire.resolve("@oai/artifact-tool")).href);
+}
+
+function assertBoundsInsideSlide(layout, componentId) {
+  const elements = Array.isArray(layout.elements) ? layout.elements : [];
+  assert.ok(elements.length >= 2, `${componentId} must export at least two layout elements`);
+  for (const element of elements) {
+    const [left, top, width, height] = element.bbox ?? [];
+    assert.ok([left, top, width, height].every(Number.isFinite), `${element.name} needs a finite bbox`);
+    assert.ok(left >= 0 && top >= 0, `${element.name} begins outside the slide`);
+    assert.ok(width >= 0 && height >= 0, `${element.name} has negative dimensions`);
+    assert.ok(left + width <= TOKENS.slide.width + 0.5, `${element.name} overflows horizontally`);
+    assert.ok(top + height <= TOKENS.slide.height + 0.5, `${element.name} overflows vertically`);
+    if (element.text) {
+      assert.equal(element.resolvedTextStyle?.typeface, TOKENS.typeface, `${element.name} must use the approved typeface`);
+    }
+  }
+}
+
+test("architecture and base manifest renderers create named native objects inside a blank 1280x720 slide", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const manifest = await loadYamlFile("config/first-release.yaml");
+  const records = manifest.components.filter((record) => ARCHITECTURE_AND_BASE_IDS.has(record.component_id));
+  assert.equal(records.length, 12);
+
+  const qaDir = path.resolve("work/qa/architecture-components");
+  await mkdir(qaDir, { recursive: true });
+  for (const record of records) {
+    const module = await import(pathToFileURL(path.resolve(record.target_module)).href);
+    assert.equal(typeof module[record.target_export], "function", `${record.target_module}#${record.target_export}`);
+
+    const presentation = Presentation.create({ slideSize: TOKENS.slide });
+    const slide = presentation.slides.add();
+    slide.background.fill = "#FFFFFF";
+    const result = module[record.target_export](slide, {});
+    assert.equal(result.componentId, record.component_id);
+    assert.ok(result.objectNames.length >= 2);
+    assert.ok(result.objectNames.every((name) => typeof name === "string"));
+    assert.equal(new Set(result.objectNames).size, result.objectNames.length);
+    assert.ok(result.objectNames.every((name) => name.startsWith(`component:${record.component_id}:`)));
+
+    const png = await presentation.export({ slide, format: "png", scale: 1 });
+    await writeFile(path.join(qaDir, `${record.component_id}.png`), new Uint8Array(await png.arrayBuffer()));
+    const layoutBlob = await slide.export({ format: "layout" });
+    const layoutText = await layoutBlob.text();
+    await writeFile(path.join(qaDir, `${record.component_id}.layout.json`), layoutText, "utf8");
+    const layout = JSON.parse(layoutText);
+    assertBoundsInsideSlide(layout, record.component_id);
+    assert.deepEqual(
+      layout.elements.map((element) => element.name).sort(),
+      [...result.objectNames].sort(),
+      `${record.component_id} must name and return every native object`,
+    );
+    if (record.category === "architecture") {
+      const connectors = layout.elements.filter((element) => element.name.includes(":connector:"));
+      const nodes = layout.elements.filter((element) => element.name.includes(":node:"));
+      if (connectors.length && nodes.length) {
+        assert.ok(
+          Math.max(...connectors.map((element) => element.order)) < Math.min(...nodes.map((element) => element.order)),
+          `${record.component_id} connectors must be authored before nodes`,
+        );
+      }
+    }
+  }
+});
+
+test("architecture renderers honor labels, color overrides, and optional logo slots", async () => {
+  const { Presentation } = await loadArtifactTool();
+  const { renderBusinessPanorama } = await import("../components/architecture/business-panorama.mjs");
+  const presentation = Presentation.create({ slideSize: TOKENS.slide });
+  const slide = presentation.slides.add();
+  const labels = ["增长域", "服务域", "风控域", "协同域"];
+  const result = renderBusinessPanorama(slide, {
+    labels,
+    colors: { primary: "663399" },
+    logoSlot: true,
+  });
+  const layout = JSON.parse(await (await slide.export({ format: "layout" })).text());
+  const text = layout.elements.map((element) => element.text ?? "").join("|");
+  assert.ok(labels.every((label) => text.includes(label)));
+  assert.ok(layout.elements.some((element) => element.fillColor === "#663399"));
+  assert.ok(result.objectNames.includes("component:relation-business-panorama-001:logo-slot"));
 });
