@@ -1,0 +1,1447 @@
+{
+  "counts": {
+    "component_slides": 28,
+    "components": 28,
+    "template_slides": 10,
+    "templates": 10,
+    "visual_qa_slides": 38
+  },
+  "decks": {
+    "editable-components.pptx": {
+      "expected_slide_count": 28,
+      "external_relationship_count": 0,
+      "notes_verified": 28,
+      "path": "/Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx",
+      "slide_count": 28,
+      "visible_forbidden_matches": [],
+      "zip_crc": "pass"
+    },
+    "page-templates.pptx": {
+      "expected_slide_count": 10,
+      "external_relationship_count": 0,
+      "notes_verified": 10,
+      "path": "/Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx",
+      "slide_count": 10,
+      "visible_forbidden_matches": [],
+      "zip_crc": "pass"
+    }
+  },
+  "errors": [],
+  "gates": [
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "required_assets",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "library_editable-components.pptx",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "library_page-templates.pptx",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "library_registry",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "skill_package",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "skill_editable-components.pptx",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "skill_page-templates.pptx",
+      "status": "pass"
+    },
+    {
+      "command": "independent ZIP/registry/path audit",
+      "errors": [],
+      "evidence": {},
+      "name": "skill_registry",
+      "status": "pass"
+    },
+    {
+      "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --input-type=module -e import {resolveArtifactToolModule} from './scripts/resolve_artifact_tool.mjs';console.log(await resolveArtifactToolModule({projectRoot:process.cwd()})); && /Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/scripts/artifact_import_smoke.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx --expected-slides 28 && /Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/scripts/artifact_import_smoke.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx --expected-slides 10 && /Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --input-type=module -e \nconst {FileBlob, PresentationFile} = await import(process.env.ARTIFACT_TOOL_MODULE);\nconst input = process.argv[1];\nconst output = process.argv[2];\nconst expected = Number(process.argv[3]);\nconst imported = await PresentationFile.importPptx(await FileBlob.load(input));\nawait (await PresentationFile.exportPptx(imported)).save(output);\nconst reopened = await PresentationFile.importPptx(await FileBlob.load(output));\nconsole.log(JSON.stringify({before: imported.slides.items.length, after: reopened.slides.items.length}));\nif (imported.slides.items.length !== expected || reopened.slides.items.length !== expected) process.exitCode = 2;\n /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/artifact-cycle.pptx 10",
+      "errors": [],
+      "evidence": {
+        "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --input-type=module -e import {resolveArtifactToolModule} from './scripts/resolve_artifact_tool.mjs';console.log(await resolveArtifactToolModule({projectRoot:process.cwd()})); && /Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/scripts/artifact_import_smoke.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx --expected-slides 28 && /Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/scripts/artifact_import_smoke.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx --expected-slides 10 && /Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --input-type=module -e \nconst {FileBlob, PresentationFile} = await import(process.env.ARTIFACT_TOOL_MODULE);\nconst input = process.argv[1];\nconst output = process.argv[2];\nconst expected = Number(process.argv[3]);\nconst imported = await PresentationFile.importPptx(await FileBlob.load(input));\nawait (await PresentationFile.exportPptx(imported)).save(output);\nconst reopened = await PresentationFile.importPptx(await FileBlob.load(output));\nconsole.log(JSON.stringify({before: imported.slides.items.length, after: reopened.slides.items.length}));\nif (imported.slides.items.length !== expected || reopened.slides.items.length !== expected) process.exitCode = 2;\n /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/artifact-cycle.pptx 10",
+        "export_import_cycle": "pass",
+        "imports": {
+          "editable-components.pptx": 28,
+          "page-templates.pptx": 10
+        },
+        "runs": [
+          {
+            "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --input-type=module -e import {resolveArtifactToolModule} from './scripts/resolve_artifact_tool.mjs';console.log(await resolveArtifactToolModule({projectRoot:process.cwd()}));",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "file:///Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/.pnpm/@oai+artifact-tool@file+local-deps+-oai-artifact-tool-oai-artifact_tool-2.8.22.tgz/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs"
+          },
+          {
+            "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/scripts/artifact_import_smoke.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx --expected-slides 28",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "{\"slideCount\":28}"
+          },
+          {
+            "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/scripts/artifact_import_smoke.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx --expected-slides 10",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "{\"slideCount\":10}"
+          },
+          {
+            "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --input-type=module -e \nconst {FileBlob, PresentationFile} = await import(process.env.ARTIFACT_TOOL_MODULE);\nconst input = process.argv[1];\nconst output = process.argv[2];\nconst expected = Number(process.argv[3]);\nconst imported = await PresentationFile.importPptx(await FileBlob.load(input));\nawait (await PresentationFile.exportPptx(imported)).save(output);\nconst reopened = await PresentationFile.importPptx(await FileBlob.load(output));\nconsole.log(JSON.stringify({before: imported.slides.items.length, after: reopened.slides.items.length}));\nif (imported.slides.items.length !== expected || reopened.slides.items.length !== expected) process.exitCode = 2;\n /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/artifact-cycle.pptx 10",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "Inspect result written to file: /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/artifact-cycle.pptx.inspect.ndjson\n{\"before\":10,\"after\":10}"
+          }
+        ],
+        "status": "pass"
+      },
+      "name": "artifact_tool",
+      "status": "pass"
+    },
+    {
+      "command": "/opt/homebrew/bin/soffice -env:UserInstallation=file:///Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice-profile --headless --convert-to pdf --outdir /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx && pdftoppm -png -r 144 /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/editable-components.pdf /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide && /opt/homebrew/bin/soffice -env:UserInstallation=file:///Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice-profile --headless --convert-to pdf --outdir /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx && pdftoppm -png -r 144 /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/page-templates.pdf /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide",
+      "errors": [],
+      "evidence": {
+        "command": "/opt/homebrew/bin/soffice -env:UserInstallation=file:///Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice-profile --headless --convert-to pdf --outdir /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx && pdftoppm -png -r 144 /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/editable-components.pdf /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide && /opt/homebrew/bin/soffice -env:UserInstallation=file:///Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice-profile --headless --convert-to pdf --outdir /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx && pdftoppm -png -r 144 /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/page-templates.pdf /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide",
+        "rendered_slides": 38,
+        "runs": [
+          {
+            "command": "/opt/homebrew/bin/soffice -env:UserInstallation=file:///Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice-profile --headless --convert-to pdf --outdir /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx",
+            "exit_code": 0,
+            "stderr": "2026-07-16 10:20:34.458 soffice[18677:1854383] Task policy set failed: 4 ((os/kern) invalid argument)",
+            "stdout": "convert /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx as a Impress document -> /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/editable-components.pdf using filter : impress_pdf_Export"
+          },
+          {
+            "command": "pdftoppm -png -r 144 /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/editable-components.pdf /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": ""
+          },
+          {
+            "command": "/opt/homebrew/bin/soffice -env:UserInstallation=file:///Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice-profile --headless --convert-to pdf --outdir /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "convert /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx as a Impress document -> /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/page-templates.pdf using filter : impress_pdf_Export"
+          },
+          {
+            "command": "pdftoppm -png -r 144 /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/page-templates.pdf /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/.superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": ""
+          }
+        ],
+        "status": "pass"
+      },
+      "name": "libreoffice",
+      "status": "pass"
+    },
+    {
+      "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/.codex/plugins/cache/openai-primary-runtime/presentations/26.709.11516/skills/presentations/container_tools/slides_test.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx && /Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/.codex/plugins/cache/openai-primary-runtime/presentations/26.709.11516/skills/presentations/container_tools/slides_test.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx",
+      "errors": [],
+      "evidence": {
+        "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/.codex/plugins/cache/openai-primary-runtime/presentations/26.709.11516/skills/presentations/container_tools/slides_test.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx && /Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/.codex/plugins/cache/openai-primary-runtime/presentations/26.709.11516/skills/presentations/container_tools/slides_test.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx",
+        "decks": {
+          "editable-components.pptx": "pass",
+          "page-templates.pptx": "pass"
+        },
+        "runs": [
+          {
+            "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/.codex/plugins/cache/openai-primary-runtime/presentations/26.709.11516/skills/presentations/container_tools/slides_test.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/editable-components.pptx",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "Test passed. No overflow detected."
+          },
+          {
+            "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/.codex/plugins/cache/openai-primary-runtime/presentations/26.709.11516/skills/presentations/container_tools/slides_test.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/library/page-templates.pptx",
+            "exit_code": 0,
+            "stderr": "",
+            "stdout": "Test passed. No overflow detected."
+          }
+        ],
+        "status": "pass"
+      },
+      "name": "overflow",
+      "status": "pass"
+    },
+    {
+      "command": "/Users/alexwang/.local/bin/uv run --no-project --with pyyaml python /Users/alexwang/.codex/skills/.system/skill-creator/scripts/quick_validate.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components",
+      "errors": [],
+      "evidence": {
+        "command": "/Users/alexwang/.local/bin/uv run --no-project --with pyyaml python /Users/alexwang/.codex/skills/.system/skill-creator/scripts/quick_validate.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components",
+        "run": {
+          "command": "/Users/alexwang/.local/bin/uv run --no-project --with pyyaml python /Users/alexwang/.codex/skills/.system/skill-creator/scripts/quick_validate.py /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components",
+          "exit_code": 0,
+          "stderr": "Installed 1 package in 1ms",
+          "stdout": "Skill is valid!"
+        },
+        "status": "pass"
+      },
+      "name": "skill_quick_validate",
+      "status": "pass"
+    },
+    {
+      "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components/scripts/validate_library.py --skill-root /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components",
+      "errors": [],
+      "evidence": {
+        "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components/scripts/validate_library.py --skill-root /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components",
+        "run": {
+          "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components/scripts/validate_library.py --skill-root /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/skill/digital-business-ppt-components",
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"component_slides\": 28, \"components\": 28, \"external_relationships\": 0, \"status\": \"ok\", \"template_slides\": 10, \"templates\": 10}"
+        },
+        "status": "pass"
+      },
+      "name": "skill_packaged_validator",
+      "status": "pass"
+    },
+    {
+      "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python -m pytest -v",
+      "errors": [],
+      "evidence": {
+        "command": "/Users/alexwang/.cache/uv/builds-v0/.tmpM9Dgdl/bin/python -m pytest -v",
+        "exit_code": 0,
+        "status": "pass",
+        "stderr": "",
+        "summary": "============================= 101 passed in 6.00s =============================="
+      },
+      "name": "python_tests",
+      "status": "pass"
+    },
+    {
+      "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --test /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/artifact_import_smoke.test.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/components-deck.test.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/components.test.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/page-templates.test.mjs",
+      "errors": [],
+      "evidence": {
+        "command": "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --test /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/artifact_import_smoke.test.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/components-deck.test.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/components.test.mjs /Users/alexwang/Documents/ppt_creator/.worktrees/ppt-components-v0-1/tests/page-templates.test.mjs",
+        "exit_code": 0,
+        "status": "pass",
+        "stderr": "",
+        "summary": "ℹ duration_ms 22859.621583"
+      },
+      "name": "node_tests",
+      "status": "pass"
+    },
+    {
+      "command": "git diff --check",
+      "errors": [],
+      "evidence": {
+        "command": "git diff --check",
+        "run": {
+          "command": "git diff --check",
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "status": "pass"
+      },
+      "name": "git_diff_check",
+      "status": "pass"
+    },
+    {
+      "command": "git tag --list ppt-components-v0.1.0",
+      "errors": [],
+      "evidence": {
+        "command": "git tag --list ppt-components-v0.1.0",
+        "exists": false,
+        "run": {
+          "command": "git tag --list ppt-components-v0.1.0",
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "status": "pass"
+      },
+      "name": "release_tag",
+      "status": "pass"
+    },
+    {
+      "command": "",
+      "errors": [],
+      "evidence": [
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-01.png",
+          "slide_number": 1,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-02.png",
+          "slide_number": 2,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-03.png",
+          "slide_number": 3,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-04.png",
+          "slide_number": 4,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-05.png",
+          "slide_number": 5,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-06.png",
+          "slide_number": 6,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-07.png",
+          "slide_number": 7,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-08.png",
+          "slide_number": 8,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-09.png",
+          "slide_number": 9,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-10.png",
+          "slide_number": 10,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-11.png",
+          "slide_number": 11,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-12.png",
+          "slide_number": 12,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-13.png",
+          "slide_number": 13,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-14.png",
+          "slide_number": 14,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-15.png",
+          "slide_number": 15,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-16.png",
+          "slide_number": 16,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-17.png",
+          "slide_number": 17,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-18.png",
+          "slide_number": 18,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-19.png",
+          "slide_number": 19,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-20.png",
+          "slide_number": 20,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-21.png",
+          "slide_number": 21,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-22.png",
+          "slide_number": 22,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-23.png",
+          "slide_number": 23,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-24.png",
+          "slide_number": 24,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-25.png",
+          "slide_number": 25,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-26.png",
+          "slide_number": 26,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-27.png",
+          "slide_number": 27,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "editable-components.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-28.png",
+          "slide_number": 28,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-01.png",
+          "slide_number": 1,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-02.png",
+          "slide_number": 2,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-03.png",
+          "slide_number": 3,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-04.png",
+          "slide_number": 4,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-05.png",
+          "slide_number": 5,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-06.png",
+          "slide_number": 6,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-07.png",
+          "slide_number": 7,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-08.png",
+          "slide_number": 8,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-09.png",
+          "slide_number": 9,
+          "status": "pass"
+        },
+        {
+          "checked_conditions": [
+            "chart-table-content",
+            "clipping",
+            "connectors",
+            "font-fallback",
+            "legibility",
+            "overlap",
+            "source-brand-person-text"
+          ],
+          "deck": "page-templates.pptx",
+          "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-10.png",
+          "slide_number": 10,
+          "status": "pass"
+        }
+      ],
+      "name": "visual_qa",
+      "status": "pass"
+    }
+  ],
+  "git_commit_under_validation": "110a9c603c13700271cc6e56d053c58df1de1f5f",
+  "manual_actions_required": [
+    "Open library/editable-components.pptx in Microsoft PowerPoint; confirm no repair prompt, all 28 slides render correctly, and representative text/shapes/charts remain editable.",
+    "Open library/page-templates.pptx in Microsoft PowerPoint; confirm no repair prompt, all 10 slides render correctly, and representative template elements remain editable."
+  ],
+  "missing": [],
+  "powerpoint_open_check": "not-run",
+  "powerpoint_open_check_reason": "Microsoft PowerPoint and WPS Office are unavailable in this environment",
+  "release_version": "0.1.0",
+  "status": "pass-with-manual-powerpoint-check",
+  "tag_created": false,
+  "validated_at": "2026-07-16T02:21:41.519704+00:00",
+  "visual_qa": [
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-01.png",
+      "slide_number": 1,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-02.png",
+      "slide_number": 2,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-03.png",
+      "slide_number": 3,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-04.png",
+      "slide_number": 4,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-05.png",
+      "slide_number": 5,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-06.png",
+      "slide_number": 6,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-07.png",
+      "slide_number": 7,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-08.png",
+      "slide_number": 8,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-09.png",
+      "slide_number": 9,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-10.png",
+      "slide_number": 10,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-11.png",
+      "slide_number": 11,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-12.png",
+      "slide_number": 12,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-13.png",
+      "slide_number": 13,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-14.png",
+      "slide_number": 14,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-15.png",
+      "slide_number": 15,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-16.png",
+      "slide_number": 16,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-17.png",
+      "slide_number": 17,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-18.png",
+      "slide_number": 18,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-19.png",
+      "slide_number": 19,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-20.png",
+      "slide_number": 20,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-21.png",
+      "slide_number": 21,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-22.png",
+      "slide_number": 22,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-23.png",
+      "slide_number": 23,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-24.png",
+      "slide_number": 24,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-25.png",
+      "slide_number": 25,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-26.png",
+      "slide_number": 26,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-27.png",
+      "slide_number": 27,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "editable-components.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/editable-components/slide-28.png",
+      "slide_number": 28,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-01.png",
+      "slide_number": 1,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-02.png",
+      "slide_number": 2,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-03.png",
+      "slide_number": 3,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-04.png",
+      "slide_number": 4,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-05.png",
+      "slide_number": 5,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-06.png",
+      "slide_number": 6,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-07.png",
+      "slide_number": 7,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-08.png",
+      "slide_number": 8,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-09.png",
+      "slide_number": 9,
+      "status": "pass"
+    },
+    {
+      "checked_conditions": [
+        "chart-table-content",
+        "clipping",
+        "connectors",
+        "font-fallback",
+        "legibility",
+        "overlap",
+        "source-brand-person-text"
+      ],
+      "deck": "page-templates.pptx",
+      "rendered_path": ".superpowers/sdd/task-12-release-qa/libreoffice/page-templates/slide-10.png",
+      "slide_number": 10,
+      "status": "pass"
+    }
+  ]
+}
