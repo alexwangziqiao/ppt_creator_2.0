@@ -20,7 +20,7 @@
 
 优点是自动化程度最高。缺点是页面精选和去重包含视觉与业务判断，完全自动化会削弱用户确认门禁。本轮不采用；后续可以在 Skill 稳定后增加确定性编排脚本。
 
-## 安装位置与项目定位
+## 存放位置与项目定位
 
 维护 Skill 的源文件保存在：
 
@@ -28,11 +28,7 @@
 skill/digital-business-ppt-library-maintainer/
 ```
 
-Claude Code 个人安装副本保存在：
-
-```text
-~/.claude/skills/digital-business-ppt-library-maintainer/
-```
+本轮不安装到 Claude Code 个人目录，也不写入 `~/.claude/skills/`。项目内 Skill 通过标准 Agent Skills 结构完成兼容性验证；用户以后明确要求时再单独安装。
 
 Skill 不硬编码当前 worktree 的绝对路径。按以下顺序定位组件库项目：
 
@@ -112,7 +108,7 @@ work/qa/<deck-id>/contact-sheet.png
 8. 重建组件 PPT、模板 PPT、预览、登记表和网页目录；
 9. 运行测试、逐页视觉检查、溢出检查、关系检查和重新导入检查；
 10. 发布新版消费 Skill；
-11. 同步 Claude Code 的个人 Skill 副本；
+11. 验证项目内维护 Skill 与新版消费 Skill；
 12. Microsoft PowerPoint 未人工打开确认时，不创建正式版本标签。
 
 ## 写入边界
@@ -174,7 +170,7 @@ digital-business-ppt-library-maintainer/
 4. 用户未明确选择时，拒绝进入第二阶段；
 5. 用户明确选择并继续时，才允许修改正式目录；
 6. 项目根目录无法定位时，不在错误目录创建新项目；
-7. Skill 通过结构校验，并能被 Claude Code 从个人 Skills 目录发现。
+7. Skill 通过结构校验，并符合 Claude Code 的标准 Skills 目录结构，但本轮不安装到个人 Skills 目录。
 
 ## 成功标准
 
@@ -183,4 +179,4 @@ digital-business-ppt-library-maintainer/
 - 候选报告包含三类候选、完整来源和重复判断；
 - 第二阶段必须经过用户显式选择；
 - 新版组件库通过完整验证后才发布并同步消费 Skill；
-- 维护 Skill 可在 Claude Code 中通过 `/digital-business-ppt-library-maintainer` 调用。
+- 维护 Skill 保存在项目中；以后复制到 Claude Code Skills 目录后，可通过 `/digital-business-ppt-library-maintainer` 调用。
