@@ -63,7 +63,6 @@ def test_maintainer_skill_has_standard_project_local_structure() -> None:
     assert (SKILL / "agents" / "openai.yaml").is_file()
     assert (SKILL / "references" / "project-contract.md").is_file()
     assert (SKILL / "references" / "candidate-report-contract.md").is_file()
-    assert not Path("/Users/alexwang/.claude/skills/digital-business-ppt-library-maintainer").exists()
 
 
 def test_skill_frontmatter_and_trigger_are_portable() -> None:
@@ -340,4 +339,3 @@ test ! -e /Users/alexwang/.claude/skills/digital-business-ppt-library-maintainer
 ```
 
 Expected: Skill valid, no whitespace errors, no unintended changes, and no personal installation.
-
