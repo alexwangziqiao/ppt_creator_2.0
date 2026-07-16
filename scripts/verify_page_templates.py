@@ -176,6 +176,11 @@ def audit(deck: Path, frame_map_path: Path, manifest_path: Path) -> dict:
             typeface: typeface_counts.get(typeface, 0)
             for typeface in FORBIDDEN_TYPEFACES
         },
+        "nonPortableTypefaceCounts": {
+            typeface: count
+            for typeface, count in sorted(typeface_counts.items())
+            if typeface != PORTABLE_TYPEFACE and count
+        },
     }
     if len(slides) != 10:
         raise ValueError(f"expected 10 slides, found {len(slides)}")
@@ -196,6 +201,10 @@ def audit(deck: Path, frame_map_path: Path, manifest_path: Path) -> dict:
         raise ValueError(f"forbidden non-portable typefaces remain: {forbidden_counts}")
     if not result["portableTypefaceCount"]:
         raise ValueError(f"portable typeface is not explicit: {PORTABLE_TYPEFACE}")
+    if result["nonPortableTypefaceCounts"]:
+        raise ValueError(
+            f"non-portable typefaces remain: {result['nonPortableTypefaceCounts']}"
+        )
     if auto_fit_shape_count:
         raise ValueError(f"found {auto_fit_shape_count} text frames with shape auto-fit enabled")
     return result

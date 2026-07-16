@@ -51,6 +51,7 @@ test("page template deck contains the ten approved source pages", async () => {
     "华文行楷": 0,
     "仿宋": 0,
   });
+  assert.deepEqual(report.nonPortableTypefaceCounts, {});
 });
 
 test("published page templates explicitly use the portable typeface", async () => {
@@ -59,6 +60,10 @@ test("published page templates explicitly use the portable typeface", async () =
     ["ppt/slides/", "ppt/charts/"],
   );
   const xml = xmlParts.join("\n");
+  const declaredTypefaces = [...xml.matchAll(/typeface="([^"]+)"/gu)]
+    .map((match) => match[1]);
+  assert.ok(declaredTypefaces.length > 0);
+  assert.deepEqual([...new Set(declaredTypefaces)], [portableTypeface]);
   for (const typeface of forbiddenTypefaces) {
     assert.doesNotMatch(xml, new RegExp(`typeface="${typeface}"`, "u"));
   }

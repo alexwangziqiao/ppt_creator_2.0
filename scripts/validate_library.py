@@ -15,7 +15,7 @@ from typing import Any, Mapping, Sequence
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
-from ppt_components.validate import DECKS, VISUAL_CONDITIONS, validate_release  # noqa: E402
+from ppt_components.validate import DECKS, validate_release  # noqa: E402
 
 
 DEFAULT_NODE = Path(
@@ -227,7 +227,6 @@ def _visual_qa_evidence(
             {
                 **record,
                 "rendered_path": rendered_paths.get((deck, slide), ""),
-                "checked_conditions": record.get("checked_conditions", sorted(VISUAL_CONDITIONS)),
             }
         )
     return result

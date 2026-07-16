@@ -228,6 +228,9 @@ function normalizePortableFonts(slide, typeface = PORTABLE_TYPEFACE) {
     setTypeface(chart.yAxis?.textStyle, typeface);
     for (const series of chart.series.items) {
       setTypeface(series.dataLabels?.textStyle, typeface);
+      for (const override of series.dataLabelOverrides?.toProto?.() ?? []) {
+        setTypeface(series.dataLabelOverrides.add(override.idx)?.textStyle, typeface);
+      }
     }
     charts += 1;
   }
@@ -424,6 +427,7 @@ export async function buildPageTemplate(options) {
     portableTypefaceCount: 0,
     autoFitShapeCount: 0,
     forbiddenTypefaceCounts: Object.fromEntries(FORBIDDEN_TYPEFACES.map((typeface) => [typeface, 0])),
+    nonPortableTypefaceCounts: {},
     fontNormalization: selected.map(({ plan, fontNormalization }) => ({
       outputSlide: plan.outputSlide,
       ...fontNormalization,
@@ -455,6 +459,7 @@ export async function buildPageTemplate(options) {
     portableTypefaceCount: packageAudit.portableTypefaceCount,
     autoFitShapeCount: packageAudit.autoFitShapeCount,
     forbiddenTypefaceCounts: packageAudit.forbiddenTypefaceCounts,
+    nonPortableTypefaceCounts: packageAudit.nonPortableTypefaceCounts,
     provenanceInSpeakerNotes: packageAudit.provenanceNotesVerified === 10,
   });
   await writeJson(manifestPath, manifest);

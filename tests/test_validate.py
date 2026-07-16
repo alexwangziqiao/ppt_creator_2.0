@@ -142,6 +142,48 @@ def test_release_cli_entrypoint_exists() -> None:
     assert result.returncode == 0, result.stderr
 
 
+def test_visual_qa_evidence_never_invents_checked_conditions(tmp_path: Path) -> None:
+    from scripts.validate_library import _visual_qa_evidence
+
+    source = tmp_path / "visual-qa.json"
+    source.write_text(
+        json.dumps(
+            {
+                "visual_qa": [
+                    {
+                        "deck": "editable-components.pptx",
+                        "slide_number": 1,
+                        "status": "pass",
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    records = _visual_qa_evidence(
+        source,
+        {("editable-components.pptx", 1): "qa/editable-components/slide-1.png"},
+    )
+
+    assert len(records) == 1
+    assert "checked_conditions" not in records[0]
+
+
+def test_release_rejects_visual_qa_with_incomplete_conditions(valid_release: Path) -> None:
+    evidence = _passing_evidence(valid_release)
+    evidence["visual_qa"][0]["checked_conditions"].pop()
+
+    report = _validate_release(
+        valid_release,
+        evidence=evidence,
+        powerpoint_available=False,
+    )
+
+    assert report.status == "fail"
+    assert any("visual QA conditions incomplete" in error for error in report.errors)
+
+
 def test_release_rejects_wrong_deck_slide_count(valid_release: Path) -> None:
     deck = valid_release / "library" / "editable-components.pptx"
 

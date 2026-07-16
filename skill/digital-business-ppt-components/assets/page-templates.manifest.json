@@ -21,13 +21,14 @@
   "visualReferenceSlides": [],
   "provenanceInSpeakerNotes": true,
   "portableTypeface": "Arial",
-  "portableTypefaceCount": 1932,
+  "portableTypefaceCount": 2001,
   "autoFitShapeCount": 0,
   "forbiddenTypefaceCounts": {
     "楷体": 0,
     "华文行楷": 0,
     "仿宋": 0
   },
+  "nonPortableTypefaceCounts": {},
   "fontNormalization": [
     {
       "outputSlide": 1,
