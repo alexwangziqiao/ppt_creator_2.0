@@ -1,0 +1,85 @@
+---
+name: digital-business-ppt-library-maintainer
+description: Use when importing, scanning, extracting, deduplicating, extending, or releasing a reusable PowerPoint component library from new PPTX source decks, especially for architecture, process, evolution, operating-data, chart, table, or whole-page candidates.
+---
+
+# Digital Business PPT Library Maintainer
+
+## Overview
+
+Maintain an existing reusable PowerPoint component library through a fail-closed two-phase workflow. Preserve source provenance, editability, stable component IDs, release history, and the separation between working artifacts and formal library assets.
+
+Use the repository's existing scripts as the execution layer. Do not create a replacement project, duplicate the pipeline, flatten editable content into screenshots, or discard source lineage.
+
+## Start
+
+Read [references/project-contract.md](references/project-contract.md) before running commands. Resolve and validate the existing project using that contract; never hardcode a checkout or worktree path. If no PPTX path was supplied, ask only for the path and do not guess a file.
+
+Validate that the input is a readable PPTX. Capture the formal-directory baseline before any source processing. Read [references/candidate-report-contract.md](references/candidate-report-contract.md) before writing the Phase 1 report.
+
+Treat the phases as a permission boundary:
+
+- Phase 1 permits only source archival, inspection, rendering, deduplication analysis, and reports in the allowed working directories.
+- Phase 2 requires both explicit selection of candidate IDs or source pages and an explicit instruction to continue.
+- Hurry, obvious candidates, or a promise to confirm later never authorizes writes to formal directories.
+
+## Phase 1
+
+Perform every step in order:
+
+1. Resolve the existing project and capture the formal-directory baseline.
+2. Validate the source and archive it by content hash without modifying the original.
+3. Scan every slide, including shapes, pictures, charts, connectors, SmartArt, and embedded objects.
+4. Create a normalized working copy only when compatibility requires one; preserve the archived source unchanged.
+5. Classify candidates under all three categories: `architecture-relations`, `process-evolution`, and `data-operations`.
+6. Render candidate previews and a contact sheet.
+7. Compare structural and visual fingerprints against the existing registry; record `new`, `merge-variant`, or `review` with evidence.
+8. Write the candidate report using the complete provenance contract.
+9. Compare the formal directories against the captured baseline. If any differ, STOP and report the diff.
+10. Present provenance-complete candidate cards to the user.
+11. **STOP.** Wait for explicit selection and a separate instruction to continue.
+
+Do not enter Phase 2 on implied approval, a best-effort interpretation, an empty selection, or deferred confirmation. Phase 1 writes are limited to `source-decks/`, `work/`, and `.superpowers/` as defined by the project contract.
+
+## Phase 2
+
+Enter only when the user gives explicit selection of candidate IDs or source pages **and** explicitly says to continue. Before modifying formal directories, surface any pre-existing formal-directory changes and resolve conflicts without overwriting user work.
+
+Then:
+
+1. Decide whether each selection is new, a merged variant, a replacement, a coexistence case, or abandoned.
+2. Preserve component IDs and history. Never reuse a retired or existing ID for a different component, and append complete provenance for every source.
+3. Remove visible brands, logos, people, and sensitive operating data.
+4. Implement parameterized native editable components for dynamic nodes, stages, arrays, data series, charts, and tables. Do not substitute screenshots for editable shapes, text, connectors, charts, or tables.
+5. Create a new version configuration without overwriting prior release configuration.
+6. Before the first expanded release, remove the fixed v0.1 assumptions through tests: 28 components, 10 templates, and `release-0.1.0` report paths.
+7. Rebuild component decks, template decks, previews, registry, and catalog.
+8. Run automated tests, release validation, overflow checks, relationship checks, round-trip re-import checks, and visual inspection of every page.
+9. Publish the project-local consumer Skill only after all gates pass. Do not install to `~/.claude/skills` within this workflow.
+10. Do not create a formal version tag until Microsoft PowerPoint has been opened for human confirmation.
+
+If any release gate fails, preserve working evidence, stop publication, and report the failure without installation or synchronization.
+
+## Quick reference
+
+| Situation | Required action |
+|---|---|
+| PPTX path missing | Ask once for the path; do not guess |
+| Project not resolved | Follow the three-step resolution order; do not initialize a project |
+| Formal baseline already dirty | Phase 1 may scan read-only; protect changes and require conflict handling before Phase 2 |
+| WPS or OOXML compatibility issue | Normalize a working copy; preserve the source |
+| Candidate cannot be safely editable | Mark `visual-reference-only`; never flatten silently |
+| Dedupe result is uncertain | Mark `review` and defer to the user |
+| Selection or “continue” is missing | Remain in Phase 1 and STOP |
+| Phase 1 changes a formal directory | STOP and report the baseline diff |
+| Release validation fails | Keep work artifacts and stop publishing |
+
+## Common mistakes
+
+- Treating “scan first” as permission to edit the library. It authorizes Phase 1 only.
+- Showing attractive previews without source deck, filename, page, editability, and dedupe evidence. Use the complete candidate report contract.
+- Using a normalized file as the new source of record. Preserve the archived original and label the working copy.
+- Reusing an old ID or overwriting a prior release configuration. Keep stable identities and append history.
+- Flattening content because native reconstruction takes longer. Mark limitations explicitly and keep editability truthful.
+- Editing the existing consumer Skill before explicit selection plus “continue.” Consumer publishing belongs at the end of Phase 2.
+- Installing to `~/.claude/skills`. Personal installation is outside scope unless separately requested by the user.
