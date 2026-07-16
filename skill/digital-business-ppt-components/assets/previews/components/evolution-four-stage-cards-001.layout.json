@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/cmgp19",
-    "id": "cmgp19",
+    "aid": "sl/mghxct",
+    "id": "mghxct",
     "slide": 13,
-    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
+    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
+      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lsn6pgzi",
+      "aid": "sh/fit4bqd8",
       "id": "1",
       "name": "component:evolution-four-stage-cards-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y5wnul07",
+      "aid": "sh/gjm5kvut",
       "id": "2",
       "name": "component:evolution-four-stage-cards-001:connector:1",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zq5onqhs",
+      "aid": "sh/1kvmd0ve",
       "id": "3",
       "name": "component:evolution-four-stage-cards-001:connector:2",
       "bbox": [
@@ -167,7 +167,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8vy50vi9",
+      "aid": "sh/254nm5cj",
       "id": "4",
       "name": "component:evolution-four-stage-cards-001:connector:3",
       "bbox": [
@@ -184,7 +184,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9w76t0zu",
+      "aid": "sh/36d4fad4",
       "id": "5",
       "name": "component:evolution-four-stage-cards-001:node:1:card",
       "bbox": [
@@ -202,7 +202,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mtgnyl03",
+      "aid": "sh/o7m58vup",
       "id": "6",
       "name": "component:evolution-four-stage-cards-001:node:1:number",
       "bbox": [
@@ -271,7 +271,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7uporqho",
+      "aid": "sh/p8vmh0va",
       "id": "7",
       "name": "component:evolution-four-stage-cards-001:node:1:stage-title:text",
       "bbox": [
@@ -340,7 +340,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ozu5ori5",
+      "aid": "sh/q94na5cv",
       "id": "8",
       "name": "component:evolution-four-stage-cards-001:node:1:icon",
       "bbox": [
@@ -410,7 +410,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p036hwzq",
+      "aid": "sh/bad4jadg",
       "id": "9",
       "name": "component:evolution-four-stage-cards-001:node:1:description",
       "bbox": [
@@ -477,7 +477,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9ovatw72",
+      "aid": "sh/jadoreh8",
       "id": "10",
       "name": "component:evolution-four-stage-cards-001:node:2:card",
       "bbox": [
@@ -495,7 +495,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8nm9kbqh",
+      "aid": "sh/i94ny9g3",
       "id": "11",
       "name": "component:evolution-four-stage-cards-001:node:2:number",
       "bbox": [
@@ -564,7 +564,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nmdsr6pc",
+      "aid": "sh/5cf6t4ze",
       "id": "12",
       "name": "component:evolution-four-stage-cards-001:node:2:stage-title:text",
       "bbox": [
@@ -633,7 +633,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ml4ri18r",
+      "aid": "sh/4b650zyt",
       "id": "13",
       "name": "component:evolution-four-stage-cards-001:node:2:icon",
       "bbox": [
@@ -703,7 +703,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xcfaxg7e",
+      "aid": "sh/v6donuhc",
       "id": "14",
       "name": "component:evolution-four-stage-cards-001:node:2:description",
       "bbox": [
@@ -770,7 +770,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wb6tobqt",
+      "aid": "sh/u54nupgr",
       "id": "15",
       "name": "component:evolution-four-stage-cards-001:node:3:card",
       "bbox": [
@@ -788,7 +788,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vaxsv6p8",
+      "aid": "sh/h8v6p4zi",
       "id": "16",
       "name": "component:evolution-four-stage-cards-001:node:3:number",
       "bbox": [
@@ -857,7 +857,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/a9orm18n",
+      "aid": "sh/w7m5wzyx",
       "id": "17",
       "name": "component:evolution-four-stage-cards-001:node:3:stage-title:text",
       "bbox": [
@@ -926,7 +926,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5gza1g7a",
+      "aid": "sh/f2xozyhg",
       "id": "18",
       "name": "component:evolution-four-stage-cards-001:node:3:icon",
       "bbox": [
@@ -996,7 +996,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kf6tsvqp",
+      "aid": "sh/e1o76tgv",
       "id": "19",
       "name": "component:evolution-four-stage-cards-001:node:3:description",
       "bbox": [
@@ -1063,7 +1063,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4vylkjid",
+      "aid": "sh/axsryx03",
       "id": "20",
       "name": "component:evolution-four-stage-cards-001:node:4:card",
       "bbox": [
@@ -1081,7 +1081,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pw7mdojy",
+      "aid": "sh/by18r21o",
       "id": "21",
       "name": "component:evolution-four-stage-cards-001:node:4:number",
       "bbox": [
@@ -1150,7 +1150,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2tg3it07",
+      "aid": "sh/cza90ni9",
       "id": "22",
       "name": "component:evolution-four-stage-cards-001:node:4:stage-title:text",
       "bbox": [
@@ -1219,7 +1219,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3up4by1s",
+      "aid": "sh/x0jatsju",
       "id": "23",
       "name": "component:evolution-four-stage-cards-001:node:4:icon",
       "bbox": [
@@ -1289,7 +1289,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/czilo3i9",
+      "aid": "sh/y1sr2x0f",
       "id": "24",
       "name": "component:evolution-four-stage-cards-001:node:4:description",
       "bbox": [
@@ -1356,7 +1356,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d0rmh8ju",
+      "aid": "sh/z2lsv210",
       "id": "25",
       "name": "catalog-label:evolution-four-stage-cards-001",
       "bbox": [

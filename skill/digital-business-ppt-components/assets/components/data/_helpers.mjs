@@ -208,7 +208,7 @@ export function chartTextStyle(color = TOKENS.colors.mutedText, fontSize = TOKEN
   // artifact-tool chart font sizes are pixel-like and serialize at 0.75pt/px.
   // Keep every chart label at or above the approved 16pt presentation minimum.
   const exportSafeFontSize = Math.max(22, Math.ceil(fontSize * 4 / 3));
-  return { fill: hex(color), fontSize: exportSafeFontSize, typeface: TOKENS.typeface };
+  return { fill: hex(color), fontSize: exportSafeFontSize, typeface: "Arial" };
 }
 
 export function standardChartFrame() {

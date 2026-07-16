@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/ae2iy1",
-    "id": "ae2iy1",
+    "aid": "sl/8nkg65",
+    "id": "8nkg65",
     "slide": 23,
-    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
+    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
+      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/10jmlgvy",
+      "aid": "sh/hgvilsfy",
       "id": "1",
       "name": "component:data-dual-stacked-bar-001:title",
       "bbox": [
@@ -134,7 +134,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/exs3q1w7",
+      "aid": "sh/udkzadgn",
       "id": "2",
       "name": "component:data-dual-stacked-bar-001:subtitle",
       "bbox": [
@@ -201,7 +201,7 @@
       "order": 3,
       "kind": "chart",
       "scope": "slide",
-      "aid": "ch/76dkv6ds",
+      "aid": "ch/by1o32t0",
       "id": "3",
       "name": "component:data-dual-stacked-bar-001:chart",
       "bbox": [
@@ -216,7 +216,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o3ulwbep",
+      "aid": "sh/sr2h83yh",
       "id": "4",
       "name": "catalog-label:data-dual-stacked-bar-001",
       "bbox": [

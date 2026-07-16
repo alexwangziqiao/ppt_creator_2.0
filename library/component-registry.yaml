@@ -1625,8 +1625,8 @@
       "deck_path": "page-templates.pptx",
       "deck_slide_number": 1,
       "layout_path": "layouts/templates/layout-multilayer-architecture-001.layout.json",
-      "structural_fingerprint": "v2|arc:2,custom:19,ellipse:16,homeplate:11,image:6,rect:1,straightconnector1:3,text:rect:33,text:round2diagrect:2,text:roundrect:5|sha256:aeb6ce88c8ca4a13c778581a77c04cf5dd08f48e1cc2fa1fdb64f8d6139e11e9",
-      "visual_fingerprint": "c80d11a8aa3baa17",
+      "structural_fingerprint": "v2|arc:2,custom:19,ellipse:16,homeplate:11,image:6,rect:1,straightconnector1:3,text:rect:33,text:round2diagrect:2,text:roundrect:5|sha256:8a017f429e236f82c08d39f4b8855b89ba70935888460bf8a63503ecf5e799f8",
+      "visual_fingerprint": "c82f11a8aa3baa17",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -1683,8 +1683,8 @@
       "deck_path": "page-templates.pptx",
       "deck_slide_number": 2,
       "layout_path": "layouts/templates/layout-dual-flywheel-system-001.layout.json",
-      "structural_fingerprint": "v2|custom:29,ellipse:19,rect:5,roundrect:4,straightconnector1:8,text:rect:37,text:roundrect:16|sha256:7f99db38969f1dbeca097020301a632348103eb40ac0e8933db41bc732405216",
-      "visual_fingerprint": "5227575567676763",
+      "structural_fingerprint": "v2|custom:29,ellipse:19,rect:5,roundrect:4,straightconnector1:8,text:rect:37,text:roundrect:16|sha256:b1ec54fc4ff7873f6c575cedfe066ccdae6ec249860c194af57eb8801f76fd35",
+      "visual_fingerprint": "5225575765676763",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -1742,7 +1742,7 @@
       "deck_slide_number": 3,
       "layout_path": "layouts/templates/layout-business-panorama-001.layout.json",
       "structural_fingerprint": "v2|arrow:leftarrow:2,image:7,roundrect:11,snip1rect:2,table:4,text:rect:22,text:roundrect:4|sha256:085fb721158f664b088e0a28af7e19f97d900ae32b97c4ad2e266e1194acbe92",
-      "visual_fingerprint": "4c1f5555553d6b8a",
+      "visual_fingerprint": "4c1f5555553d6b0a",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -1799,8 +1799,8 @@
       "deck_path": "page-templates.pptx",
       "deck_slide_number": 4,
       "layout_path": "layouts/templates/layout-four-stage-evolution-001.layout.json",
-      "structural_fingerprint": "v2|custom:3,ellipse:3,image:7,rect:2,roundrect:10,text:homeplate:1,text:rect:38,text:roundrect:13,trapezoid:2|sha256:58b57d27ad93ca637774bc9a0a90d83d245f96cbc42f241a6aa1425a189b6df4",
-      "visual_fingerprint": "d855555555590103",
+      "structural_fingerprint": "v2|custom:3,ellipse:3,image:7,rect:2,roundrect:10,text:homeplate:1,text:rect:38,text:roundrect:9,trapezoid:2|sha256:a026edc1527f569913d453da65f1d90ea79d9f4a94c1d8b5da07f081d7c78712",
+      "visual_fingerprint": "585d555555554103",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -1858,7 +1858,7 @@
       "deck_slide_number": 5,
       "layout_path": "layouts/templates/layout-multistage-operating-loop-001.layout.json",
       "structural_fingerprint": "v2|bentconnector3:2,custom:4,image:6,rect:12,roundrect:4,straightconnector1:6,text:flowchartprocess:2,text:rect:23,text:roundrect:4,trapezoid:1|sha256:035387573e620ee05fb1b31f971c5f0813295db70a72d8352c91bf36ec261d69",
-      "visual_fingerprint": "602b555959595555",
+      "visual_fingerprint": "6055555959594d55",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -1915,8 +1915,8 @@
       "deck_path": "page-templates.pptx",
       "deck_slide_number": 6,
       "layout_path": "layouts/templates/layout-dual-loop-mechanism-001.layout.json",
-      "structural_fingerprint": "v2|custom:4,ellipse:2,rect:4,straightconnector1:7,text:ellipse:8,text:rect:28|sha256:04f18ec067a2012c20fd9cd3e9c0ba07e185ab2fb0cd273e8926a4285c15c0a2",
-      "visual_fingerprint": "4c4dc9498949c949",
+      "structural_fingerprint": "v2|custom:4,ellipse:2,rect:4,straightconnector1:7,text:ellipse:8,text:rect:28|sha256:c4e9535acef003b5977c7ddf23beea6499c01c466c8bdc8ac26b16f8abc7db7a",
+      "visual_fingerprint": "4c4dc949c949c949",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -1974,7 +1974,7 @@
       "deck_slide_number": 7,
       "layout_path": "layouts/templates/layout-performance-scorecard-001.layout.json",
       "structural_fingerprint": "v2|custom:1,image:2,rect:2,roundrect:6,straightconnector1:4,table:2,text:rect:27,text:roundrect:11,text:wedgeroundrectcallout:8|sha256:61572998f111ac2237403fe033afab58ca50d77bb0883e29c5f586c9fb1e87c8",
-      "visual_fingerprint": "56372a35355a5d55",
+      "visual_fingerprint": "76372b35b55a5d55",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -2031,8 +2031,8 @@
       "deck_path": "page-templates.pptx",
       "deck_slide_number": 8,
       "layout_path": "layouts/templates/layout-dual-target-charts-001.layout.json",
-      "structural_fingerprint": "v2|chart:2,rect:2,roundrect:6,straightconnector1:4,text:rect:22,text:roundrect:6|sha256:742fdc2e0f4a4bf8dae208183ce8351688afd01fb3bbc896542b3529cea0f79f",
-      "visual_fingerprint": "c8298d671177d3d2",
+      "structural_fingerprint": "v2|chart:2,rect:2,roundrect:6,straightconnector1:4,text:rect:22,text:roundrect:6|sha256:42f6ea63aab592c6dad719d6a180f1478ccb5b2c1a553ea367fe8f5f059b0969",
+      "visual_fingerprint": "c83b8d673137d3d2",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
@@ -2090,7 +2090,7 @@
       "deck_slide_number": 9,
       "layout_path": "layouts/templates/layout-ranking-group-comparison-001.layout.json",
       "structural_fingerprint": "v2|chart:1,text:rect:2,text:roundrect:1|sha256:7942b68ba06ba1cd9cdb1ded6436db384f59f52a248dcf41a85f0d890ce0dced",
-      "visual_fingerprint": "e02d737555454567",
+      "visual_fingerprint": "602d737555454567",
       "provenance": {
         "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
         "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",

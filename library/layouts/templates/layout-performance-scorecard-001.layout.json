@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/bjbw17",
-    "id": "bjbw17",
+    "aid": "sl/4fl65o",
+    "id": "4fl65o",
     "slide": 7,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -48,8 +48,7 @@
     "typefaces": [
       "Arial",
       "Calibri",
-      "Calibri Light",
-      "微软雅黑"
+      "Calibri Light"
     ]
   },
   "inheritedLayers": [
@@ -412,7 +411,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7alwbq1k",
+      "aid": "sh/6lovelsf",
       "id": "975",
       "name": "矩形 2",
       "bbox": [
@@ -426,6 +425,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -457,7 +457,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8buxkvi5",
+      "aid": "sh/tofe90rq",
       "id": "976",
       "name": "文本框 10",
       "bbox": [
@@ -473,8 +473,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -501,7 +502,7 @@
               "index": 1,
               "text": "2025年示例平台访问量约42万次，用户数6200人，核心使用指标持续提升。",
               "fontSize": 26.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -513,7 +514,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9c3ed0ja",
+      "aid": "sh/sn6d0val",
       "id": "977",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -529,7 +530,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 32,
-        "typeface": "Calibri Light",
+        "typeface": "Arial",
         "color": "dk1",
         "alignment": "left",
         "verticalAlignment": "top",
@@ -564,7 +565,7 @@
               "index": 1,
               "text": "综合经营成绩页",
               "fontSize": 32,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "bold": true
             }
@@ -578,7 +579,7 @@
       "order": 4,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/1wvyhgbi",
+      "aid": "tb/yhcfiho3",
       "id": "1049",
       "name": "表格 116",
       "bbox": [
@@ -618,7 +619,7 @@
                   "index": 1,
                   "text": "示例总部部门",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -652,7 +653,7 @@
                   "index": 1,
                   "text": "活跃度",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -685,7 +686,7 @@
                   "index": 1,
                   "text": "部门A",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -717,7 +718,7 @@
                   "index": 1,
                   "text": "88%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -749,7 +750,7 @@
                   "index": 1,
                   "text": "部门B",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -781,7 +782,7 @@
                   "index": 1,
                   "text": "82%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -813,7 +814,7 @@
                   "index": 1,
                   "text": "部门C",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -845,7 +846,7 @@
                   "index": 1,
                   "text": "76%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -877,7 +878,7 @@
                   "index": 1,
                   "text": "部门D",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -909,7 +910,7 @@
                   "index": 1,
                   "text": "71%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -941,7 +942,7 @@
                   "index": 1,
                   "text": "部门E",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -973,7 +974,7 @@
                   "index": 1,
                   "text": "65%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -986,7 +987,7 @@
       "order": 5,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/32lc3ihc",
+      "aid": "tb/gn6tcjml",
       "id": "1050",
       "name": "表格 6",
       "bbox": [
@@ -1026,7 +1027,7 @@
                   "index": 1,
                   "text": "示例分部",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -1060,7 +1061,7 @@
                   "index": 1,
                   "text": "活跃度",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -1093,7 +1094,7 @@
                   "index": 1,
                   "text": "分部A",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1125,7 +1126,7 @@
                   "index": 1,
                   "text": "86%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1157,7 +1158,7 @@
                   "index": 1,
                   "text": "分部B",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1189,7 +1190,7 @@
                   "index": 1,
                   "text": "80%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1221,7 +1222,7 @@
                   "index": 1,
                   "text": "分部C",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1253,7 +1254,7 @@
                   "index": 1,
                   "text": "74%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1285,7 +1286,7 @@
                   "index": 1,
                   "text": "分部D",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1317,7 +1318,7 @@
                   "index": 1,
                   "text": "68%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1349,7 +1350,7 @@
                   "index": 1,
                   "text": "分部E",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1381,7 +1382,7 @@
                   "index": 1,
                   "text": "62%",
                   "fontSize": 16,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1"
                 }
               ]
@@ -1394,7 +1395,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t0ryt0zy",
+      "aid": "sh/oz6h8z6l",
       "id": "982",
       "name": "文本框 120",
       "bbox": [
@@ -1411,8 +1412,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1442,7 +1444,7 @@
               "index": 1,
               "text": "标杆总行部室",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#006FFF",
               "bold": true
             }
@@ -1455,7 +1457,7 @@
       "order": 7,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/ed0n65kz",
+      "aid": "im/lkvapof2",
       "id": "1051",
       "name": "图形 118",
       "bbox": [
@@ -1481,7 +1483,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/f29gvqho",
+      "aid": "sh/q1oza9or",
       "id": "984",
       "name": "文本框 7",
       "bbox": [
@@ -1498,8 +1500,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1529,7 +1532,7 @@
               "index": 1,
               "text": "标杆分行",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#006FFF",
               "bold": true
             }
@@ -1542,7 +1545,7 @@
       "order": 9,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/1grmh0ja",
+      "aid": "im/yhkre9wr",
       "id": "1052",
       "name": "图形 8",
       "bbox": [
@@ -1568,7 +1571,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g3ixovi9",
+      "aid": "sh/d4fi5oni",
       "id": "987",
       "name": "矩形: 圆角 8",
       "bbox": [
@@ -1583,6 +1586,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -1615,7 +1619,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/v65wj6hk",
+      "aid": "sh/yp8ze9o3",
       "id": "988",
       "name": "圆角矩形 79",
       "bbox": [
@@ -1630,6 +1634,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -1661,7 +1666,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u5wfq10z",
+      "aid": "sh/zqh07e58",
       "id": "989",
       "name": "文本框 33",
       "bbox": [
@@ -1678,8 +1683,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1709,7 +1715,7 @@
               "index": 1,
               "text": "180000",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626"
             }
           ]
@@ -1721,7 +1727,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0zal43ul",
+      "aid": "sh/9kj2x8rq",
       "id": "990",
       "name": "文本框 34",
       "bbox": [
@@ -1738,8 +1744,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1769,7 +1776,7 @@
               "index": 1,
               "text": "2100",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626"
             }
           ]
@@ -1781,7 +1788,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/10jmd8b6",
+      "aid": "sh/8ja14nq5",
       "id": "991",
       "name": "文本框 35",
       "bbox": [
@@ -1798,8 +1805,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1829,7 +1837,7 @@
               "index": 1,
               "text": "320000",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626"
             }
           ]
@@ -1841,7 +1849,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/eds32tcf",
+      "aid": "sh/7y1kvi9k",
       "id": "992",
       "name": "文本框 36",
       "bbox": [
@@ -1858,8 +1866,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1889,7 +1898,7 @@
               "index": 1,
               "text": "4200",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626"
             }
           ]
@@ -1901,7 +1910,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zy14byt0",
+      "aid": "sh/mxsj2d8z",
       "id": "993",
       "name": "直接箭头连接符 21",
       "bbox": [
@@ -1919,7 +1928,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cbal03up",
+      "aid": "sh/ho321s7m",
       "id": "994",
       "name": "直接箭头连接符 22",
       "bbox": [
@@ -1937,7 +1946,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dcjm98ba",
+      "aid": "sh/wnal8nq1",
       "id": "995",
       "name": "文本框 39",
       "bbox": [
@@ -1954,8 +1963,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1985,7 +1995,7 @@
               "index": 1,
               "text": "+77.8%",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FF0000",
               "italic": true
             }
@@ -1998,7 +2008,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q983ytcj",
+      "aid": "sh/vm1kzipg",
       "id": "996",
       "name": "文本框 40",
       "bbox": [
@@ -2015,8 +2025,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2046,7 +2057,7 @@
               "index": 1,
               "text": "+100.0%",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FF0000",
               "italic": true
             }
@@ -2059,7 +2070,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rah47yt4",
+      "aid": "sh/ulsj6d8b",
       "id": "997",
       "name": "文本框 41",
       "bbox": [
@@ -2076,8 +2087,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2107,7 +2119,7 @@
               "index": 1,
               "text": "VS",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FF0000",
               "italic": true
             }
@@ -2120,7 +2132,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/w7ulcnut",
+      "aid": "sh/5s325s7y",
       "id": "998",
       "name": "紫荆的职场Point17",
       "bbox": [
@@ -2137,6 +2149,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2168,7 +2181,7 @@
               "index": 1,
               "text": "2023",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF"
             }
           ]
@@ -2187,7 +2200,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x83m5sbe",
+      "aid": "sh/4rulc7qd",
       "id": "999",
       "name": "紫荆的职场Point17",
       "bbox": [
@@ -2204,6 +2217,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2235,7 +2249,7 @@
               "index": 1,
               "text": "2024",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF"
             }
           ]
@@ -2254,7 +2268,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ra1w7ulc",
+      "aid": "sh/8zihk3q5",
       "id": "1000",
       "name": "紫荆的职场Point13-4",
       "bbox": [
@@ -2271,9 +2285,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2303,7 +2318,7 @@
               "index": 1,
               "text": "访问量",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626",
               "bold": true
             }
@@ -2316,7 +2331,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q9sfy9k7",
+      "aid": "sh/90ryt87q",
       "id": "1001",
       "name": "紫荆的职场Point13-4",
       "bbox": [
@@ -2333,9 +2348,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2365,7 +2381,7 @@
               "index": 1,
               "text": "用户数",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626",
               "bold": true
             }
@@ -2378,7 +2394,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dc3e943i",
+      "aid": "sh/mx0zit8z",
       "id": "1002",
       "name": "文本框 68",
       "bbox": [
@@ -2395,8 +2411,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2426,7 +2443,7 @@
               "index": 1,
               "text": "420000",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626"
             }
           ]
@@ -2438,7 +2455,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cbax0z2x",
+      "aid": "sh/ny9grypk",
       "id": "1003",
       "name": "文本框 69",
       "bbox": [
@@ -2455,8 +2472,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2486,7 +2504,7 @@
               "index": 1,
               "text": "6200",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626"
             }
           ]
@@ -2498,7 +2516,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/361w3ulg",
+      "aid": "sh/w32ho3q1",
       "id": "1004",
       "name": "直接箭头连接符 21",
       "bbox": [
@@ -2516,7 +2534,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/25sfup4v",
+      "aid": "sh/x4byx87m",
       "id": "1005",
       "name": "直接箭头连接符 22",
       "bbox": [
@@ -2534,7 +2552,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p8je543m",
+      "aid": "sh/a1kzmd8v",
       "id": "1006",
       "name": "文本框 72",
       "bbox": [
@@ -2551,8 +2569,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2582,7 +2601,7 @@
               "index": 1,
               "text": "+31.3%",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FF0000",
               "italic": true
             }
@@ -2595,7 +2614,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/47axwzm1",
+      "aid": "sh/v2tgvipg",
       "id": "1007",
       "name": "文本框 73",
       "bbox": [
@@ -2612,8 +2631,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2643,7 +2663,7 @@
               "index": 1,
               "text": "+47.6%",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FF0000",
               "italic": true
             }
@@ -2656,7 +2676,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/f2hwzalk",
+      "aid": "sh/k72hsnqd",
       "id": "1008",
       "name": "文本框 74",
       "bbox": [
@@ -2673,8 +2693,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2704,7 +2725,7 @@
               "index": 1,
               "text": "VS",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FF0000",
               "italic": true
             }
@@ -2717,7 +2738,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u18vqp4z",
+      "aid": "sh/58by1s7i",
       "id": "1009",
       "name": "紫荆的职场Point17",
       "bbox": [
@@ -2734,6 +2755,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2765,7 +2787,7 @@
               "index": 1,
               "text": "2025",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF"
             }
           ]
@@ -2784,7 +2806,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/k76t0b2h",
+      "aid": "sh/f2xkrm90",
       "id": "1010",
       "name": "文本框 78",
       "bbox": [
@@ -2801,8 +2823,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2832,7 +2855,7 @@
               "index": 1,
               "text": "示例平台使用情况",
               "fontSize": 24,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000",
               "bold": true
             }
@@ -2845,7 +2868,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l8fu9gj2",
+      "aid": "sh/u1ojihsf",
       "id": "1011",
       "name": "文本框 16",
       "bbox": [
@@ -2862,9 +2885,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2894,7 +2918,7 @@
               "index": 1,
               "text": "北极星指标",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#262626",
               "bold": true
             }
@@ -2907,7 +2931,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yl4bylkr",
+      "aid": "sh/hof2twrq",
       "id": "1012",
       "name": "文本框 17",
       "bbox": [
@@ -2924,8 +2948,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2955,7 +2980,7 @@
               "index": 1,
               "text": "重点部门覆盖度85%",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -2967,7 +2992,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jmxc7q1c",
+      "aid": "sh/gn61kral",
       "id": "1013",
       "name": "文本框 18",
       "bbox": [
@@ -2984,8 +3009,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3015,7 +3041,7 @@
               "index": 1,
               "text": "网点活跃度72%",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -3027,7 +3053,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tcfud0je",
+      "aid": "sh/6x4jehs3",
       "id": "1015",
       "name": "图形 42",
       "bbox": [
@@ -3042,6 +3068,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3066,7 +3093,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/69ob2lkn",
+      "aid": "sh/t0f2pcru",
       "id": "1016",
       "name": "矩形 9",
       "bbox": [
@@ -3083,6 +3110,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3111,7 +3139,7 @@
               "index": 1,
               "text": "用户故事",
               "fontSize": 24,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#006EFF",
               "bold": true
             }
@@ -3124,7 +3152,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9gvu1wju",
+      "aid": "sh/qt8jq1sn",
       "id": "1019",
       "name": "文本框 14",
       "bbox": [
@@ -3141,9 +3169,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3177,7 +3206,7 @@
               "index": 1,
               "text": "示例分部D",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -3194,7 +3223,7 @@
               "index": 1,
               "text": "业务负责人",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -3206,7 +3235,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pcna5sby",
+      "aid": "sh/mpsny5cv",
       "id": "1020",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -3221,6 +3250,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3252,7 +3282,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/obe9wnud",
+      "aid": "sh/nq14ratg",
       "id": "1021",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -3269,6 +3299,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3304,7 +3335,7 @@
               "index": 1,
               "text": "示例用户D",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -3324,7 +3355,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3a5s3its",
+      "aid": "sh/8ru50fu1",
       "id": "1022",
       "name": "圆角矩形标注 20",
       "bbox": [
@@ -3341,6 +3372,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3373,7 +3405,7 @@
               "index": 1,
               "text": "年度使用示例平台680次，创建模板24个",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#404040"
             }
           ]
@@ -3393,7 +3425,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/29crudc7",
+      "aid": "sh/9c3mtkb6",
       "id": "1023",
       "name": "圆角矩形标注 21",
       "bbox": [
@@ -3410,6 +3442,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3438,21 +3471,21 @@
               "index": 1,
               "text": "“",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 2,
               "text": "挖掘",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 3,
               "text": "高潜客户",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#C00000",
               "bold": true
             },
@@ -3460,7 +3493,7 @@
               "index": 4,
               "text": "精准营销”",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -3480,7 +3513,7 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qdwryxcj",
+      "aid": "sh/xg3mxkbi",
       "id": "1027",
       "name": "文本框 59",
       "bbox": [
@@ -3497,9 +3530,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3533,7 +3567,7 @@
               "index": 1,
               "text": "示例分部B",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -3550,7 +3584,7 @@
               "index": 1,
               "text": "业务负责人",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -3562,7 +3596,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l47adcb6",
+      "aid": "sh/qh83qlcn",
       "id": "1028",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -3577,6 +3611,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3608,7 +3643,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/03y947ul",
+      "aid": "sh/rih4jqt8",
       "id": "1029",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -3625,6 +3660,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3660,7 +3696,7 @@
               "index": 1,
               "text": "示例用户B",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -3680,7 +3716,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/idofi5or",
+      "aid": "sh/tc7qpovq",
       "id": "1030",
       "name": "圆角矩形标注 65",
       "bbox": [
@@ -3697,6 +3733,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3729,7 +3766,7 @@
               "index": 1,
               "text": "年度使用示例平台760次，创建模板36个",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#404040"
             }
           ]
@@ -3749,7 +3786,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jehgba5c",
+      "aid": "sh/sbypwje5",
       "id": "1031",
       "name": "圆角矩形标注 79",
       "bbox": [
@@ -3766,6 +3803,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3802,14 +3840,14 @@
               "index": 1,
               "text": "“",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 2,
               "text": "盘点",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
@@ -3838,7 +3876,7 @@
               "index": 6,
               "text": "”",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -3858,7 +3896,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/72hgfu58",
+      "aid": "sh/gfyp03e1",
       "id": "1035",
       "name": "文本框 25",
       "bbox": [
@@ -3875,9 +3913,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3911,7 +3950,7 @@
               "index": 1,
               "text": "示例分部C",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -3928,7 +3967,7 @@
               "index": 1,
               "text": "业务负责人",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -3940,7 +3979,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/s3qxoz6t",
+      "aid": "sh/fep8rydw",
       "id": "1036",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -3955,6 +3994,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3986,7 +4026,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t4zyh4ne",
+      "aid": "sh/udg7ytwb",
       "id": "1037",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -4003,6 +4043,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4038,7 +4079,7 @@
               "index": 1,
               "text": "示例用户C",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -4058,7 +4099,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u5sfqpoz",
+      "aid": "sh/xkn6h4vi",
       "id": "1038",
       "name": "圆角矩形标注 28",
       "bbox": [
@@ -4075,6 +4116,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4107,7 +4149,7 @@
               "index": 1,
               "text": "年度使用示例平台720次，创建模板31个",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#404040"
             }
           ]
@@ -4127,7 +4169,7 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/f61gju5k",
+      "aid": "sh/wjepozex",
       "id": "1039",
       "name": "圆角矩形标注 29",
       "bbox": [
@@ -4144,6 +4186,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4176,21 +4219,21 @@
               "index": 1,
               "text": "“",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 2,
               "text": "洞悉",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 3,
               "text": "客户结构变化",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#C00000",
               "bold": true
             },
@@ -4198,7 +4241,7 @@
               "index": 4,
               "text": "，管好全层级客户经营”",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -4218,7 +4261,7 @@
       "order": 54,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/on6xwzy9",
+      "aid": "sh/zadkj61c",
       "id": "1043",
       "name": "文本框 47",
       "bbox": [
@@ -4235,9 +4278,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -4271,7 +4315,7 @@
               "index": 1,
               "text": "示例分部A",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -4288,7 +4332,7 @@
               "index": 1,
               "text": "业务负责人",
               "fontSize": 14,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#0061F4"
             }
           ]
@@ -4300,7 +4344,7 @@
       "order": 55,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/bqxg7exk",
+      "aid": "sh/c7m18r2l",
       "id": "1044",
       "name": "矩形: 圆角 146",
       "bbox": [
@@ -4315,6 +4359,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4346,7 +4391,7 @@
       "order": 56,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qpofy9gz",
+      "aid": "sh/d8v2hwj6",
       "id": "1045",
       "name": "矩形: 圆角 74",
       "bbox": [
@@ -4363,6 +4408,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4398,7 +4444,7 @@
               "index": 1,
               "text": "示例用户A",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -4418,7 +4464,7 @@
       "order": 57,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dszy94fq",
+      "aid": "sh/qlkj6hkf",
       "id": "1046",
       "name": "圆角矩形标注 51",
       "bbox": [
@@ -4435,6 +4481,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4467,7 +4514,7 @@
               "index": 1,
               "text": "年度使用示例平台820次，创建模板40个",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#404040"
             }
           ]
@@ -4487,7 +4534,7 @@
       "order": 58,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cr6x0jy5",
+      "aid": "sh/bmt0fm10",
       "id": "1047",
       "name": "圆角矩形标注 52",
       "bbox": [
@@ -4504,6 +4551,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4536,21 +4584,21 @@
               "index": 1,
               "text": "“",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 2,
               "text": "掌握支行",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             },
             {
               "index": 3,
               "text": "理财、存款业绩",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#C00000",
               "bold": true
             },
@@ -4558,7 +4606,7 @@
               "index": 4,
               "text": "，追踪客户升降流失”",
               "fontSize": 13.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#000000"
             }
           ]
@@ -4578,7 +4626,7 @@
       "order": 59,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rudwvaxg",
+      "aid": "sh/oj214r2p",
       "id": "1048",
       "name": "矩形 91",
       "bbox": [
@@ -4593,6 +4641,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -4618,7 +4667,7 @@
       "order": 60,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nu9cz6dw",
+      "aid": "sh/gj2lkrmd",
       "id": "1057",
       "name": "image-slot::im/jiho3i1w",
       "bbox": [
@@ -4634,10 +4683,11 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 15.11,
-        "typeface": "微软雅黑",
+        "typeface": "Arial",
         "color": "#4E78B8",
         "alignment": "center",
         "verticalAlignment": "middle",
+        "autoFit": "none",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4664,7 +4714,7 @@
           "text": "人物图片槽",
           "resolvedTextStyle": {
             "fontSize": 15.11,
-            "typeface": "微软雅黑",
+            "typeface": "Arial",
             "color": "#4E78B8",
             "alignment": "center"
           },
@@ -4673,7 +4723,7 @@
               "index": 1,
               "text": "人物图片槽",
               "fontSize": 15.11,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#4E78B8",
               "alignment": "center"
             }
@@ -4688,7 +4738,7 @@
       "order": 61,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sr2d4ve1",
+      "aid": "sh/36tkv6l4",
       "id": "1058",
       "name": "image-slot::im/snqp07id",
       "bbox": [
@@ -4704,10 +4754,11 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 15.11,
-        "typeface": "微软雅黑",
+        "typeface": "Arial",
         "color": "#4E78B8",
         "alignment": "center",
         "verticalAlignment": "middle",
+        "autoFit": "none",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4734,7 +4785,7 @@
           "text": "人物图片槽",
           "resolvedTextStyle": {
             "fontSize": 15.11,
-            "typeface": "微软雅黑",
+            "typeface": "Arial",
             "color": "#4E78B8",
             "alignment": "center"
           },
@@ -4743,7 +4794,7 @@
               "index": 1,
               "text": "人物图片槽",
               "fontSize": 15.11,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#4E78B8",
               "alignment": "center"
             }
@@ -4758,7 +4809,7 @@
       "order": 62,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tsvud0v6",
+      "aid": "sh/25k3m14j",
       "id": "1059",
       "name": "image-slot::im/doz69cjy",
       "bbox": [
@@ -4774,10 +4825,11 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 15.11,
-        "typeface": "微软雅黑",
+        "typeface": "Arial",
         "color": "#4E78B8",
         "alignment": "center",
         "verticalAlignment": "middle",
+        "autoFit": "none",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4804,7 +4856,7 @@
           "text": "人物图片槽",
           "resolvedTextStyle": {
             "fontSize": 15.11,
-            "typeface": "微软雅黑",
+            "typeface": "Arial",
             "color": "#4E78B8",
             "alignment": "center"
           },
@@ -4813,7 +4865,7 @@
               "index": 1,
               "text": "人物图片槽",
               "fontSize": 15.11,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#4E78B8",
               "alignment": "center"
             }
@@ -4828,7 +4880,7 @@
       "order": 63,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1orux0nq",
+      "aid": "sh/y1onu5or",
       "id": "1060",
       "name": "image-slot::im/6l87yx0n",
       "bbox": [
@@ -4844,10 +4896,11 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 12.95,
-        "typeface": "微软雅黑",
+        "typeface": "Arial",
         "color": "#4E78B8",
         "alignment": "center",
         "verticalAlignment": "middle",
+        "autoFit": "none",
         "insets": {
           "top": 4.8,
           "right": 9.6,
@@ -4874,7 +4927,7 @@
           "text": "人物图片槽",
           "resolvedTextStyle": {
             "fontSize": 12.95,
-            "typeface": "微软雅黑",
+            "typeface": "Arial",
             "color": "#4E78B8",
             "alignment": "center"
           },
@@ -4883,7 +4936,7 @@
               "index": 1,
               "text": "人物图片槽",
               "fontSize": 12.95,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#4E78B8",
               "alignment": "center"
             }

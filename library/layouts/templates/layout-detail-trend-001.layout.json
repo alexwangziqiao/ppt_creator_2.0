@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/0h7wqb",
-    "id": "0h7wqb",
+    "aid": "sl/tupo8y",
+    "id": "tupo8y",
     "slide": 10,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -48,9 +48,7 @@
     "typefaces": [
       "Arial",
       "Calibri",
-      "Calibri Light",
-      "微软雅黑",
-      "楷体"
+      "Calibri Light"
     ]
   },
   "inheritedLayers": [
@@ -413,7 +411,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rahcfut8",
+      "aid": "sh/7a94rqtw",
       "id": "3822",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -429,7 +427,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 32,
-        "typeface": "Calibri Light",
+        "typeface": "Arial",
         "color": "dk1",
         "alignment": "left",
         "verticalAlignment": "top",
@@ -464,7 +462,7 @@
               "index": 1,
               "text": "明细表与趋势曲线",
               "fontSize": 32,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "bold": true
             }
@@ -478,7 +476,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1gjul4ba",
+      "aid": "sh/hgbmx0by",
       "id": "3824",
       "name": "文本框 6",
       "bbox": [
@@ -494,8 +492,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -522,7 +521,7 @@
               "index": 1,
               "text": "示例分析显示：工具使用活跃度与业务成果呈正向关系，可通过分层运营持续验证。",
               "fontSize": 24,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#C00000",
               "bold": true
             }
@@ -535,7 +534,7 @@
       "order": 3,
       "kind": "table",
       "scope": "slide",
-      "aid": "tb/10vudorm",
+      "aid": "tb/hknipwfm",
       "id": "3830",
       "name": "表格 7",
       "bbox": [
@@ -581,7 +580,7 @@
                   "index": 1,
                   "text": "示例网点",
                   "fontSize": 14.67,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -621,7 +620,7 @@
                   "index": 1,
                   "text": "工具使用次数",
                   "fontSize": 14.67,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -661,7 +660,7 @@
                   "index": 1,
                   "text": "业务成果数",
                   "fontSize": 14.67,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "dk1",
                   "bold": true
                 }
@@ -698,7 +697,7 @@
                   "index": 1,
                   "text": "示例网点01",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -737,7 +736,7 @@
                   "index": 1,
                   "text": "1200",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -776,7 +775,7 @@
                   "index": 1,
                   "text": "48",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -812,7 +811,7 @@
                   "index": 1,
                   "text": "示例网点02",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -851,7 +850,7 @@
                   "index": 1,
                   "text": "1120",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -890,7 +889,7 @@
                   "index": 1,
                   "text": "45",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -926,7 +925,7 @@
                   "index": 1,
                   "text": "示例网点03",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -965,7 +964,7 @@
                   "index": 1,
                   "text": "1040",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1004,7 +1003,7 @@
                   "index": 1,
                   "text": "43",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1040,7 +1039,7 @@
                   "index": 1,
                   "text": "示例网点04",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1079,7 +1078,7 @@
                   "index": 1,
                   "text": "960",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1118,7 +1117,7 @@
                   "index": 1,
                   "text": "40",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1154,7 +1153,7 @@
                   "index": 1,
                   "text": "示例网点05",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1193,7 +1192,7 @@
                   "index": 1,
                   "text": "880",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1232,7 +1231,7 @@
                   "index": 1,
                   "text": "38",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1268,7 +1267,7 @@
                   "index": 1,
                   "text": "示例网点06",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1307,7 +1306,7 @@
                   "index": 1,
                   "text": "810",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1346,7 +1345,7 @@
                   "index": 1,
                   "text": "35",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1382,7 +1381,7 @@
                   "index": 1,
                   "text": "示例网点07",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1421,7 +1420,7 @@
                   "index": 1,
                   "text": "740",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1460,7 +1459,7 @@
                   "index": 1,
                   "text": "33",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1496,7 +1495,7 @@
                   "index": 1,
                   "text": "示例网点08",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1535,7 +1534,7 @@
                   "index": 1,
                   "text": "680",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1574,7 +1573,7 @@
                   "index": 1,
                   "text": "31",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1610,7 +1609,7 @@
                   "index": 1,
                   "text": "示例网点09",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1649,7 +1648,7 @@
                   "index": 1,
                   "text": "620",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1688,7 +1687,7 @@
                   "index": 1,
                   "text": "29",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1724,7 +1723,7 @@
                   "index": 1,
                   "text": "示例网点10",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1763,7 +1762,7 @@
                   "index": 1,
                   "text": "570",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1802,7 +1801,7 @@
                   "index": 1,
                   "text": "27",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1838,7 +1837,7 @@
                   "index": 1,
                   "text": "示例网点11",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1877,7 +1876,7 @@
                   "index": 1,
                   "text": "520",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1916,7 +1915,7 @@
                   "index": 1,
                   "text": "25",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1952,7 +1951,7 @@
                   "index": 1,
                   "text": "示例网点12",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -1991,7 +1990,7 @@
                   "index": 1,
                   "text": "470",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2030,7 +2029,7 @@
                   "index": 1,
                   "text": "23",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2066,7 +2065,7 @@
                   "index": 1,
                   "text": "示例网点13",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2105,7 +2104,7 @@
                   "index": 1,
                   "text": "420",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2144,7 +2143,7 @@
                   "index": 1,
                   "text": "21",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2180,7 +2179,7 @@
                   "index": 1,
                   "text": "示例网点14",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2219,7 +2218,7 @@
                   "index": 1,
                   "text": "370",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2258,7 +2257,7 @@
                   "index": 1,
                   "text": "19",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2294,7 +2293,7 @@
                   "index": 1,
                   "text": "示例网点15",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2333,7 +2332,7 @@
                   "index": 1,
                   "text": "320",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2372,7 +2371,7 @@
                   "index": 1,
                   "text": "17",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2408,7 +2407,7 @@
                   "index": 1,
                   "text": "示例网点16",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2447,7 +2446,7 @@
                   "index": 1,
                   "text": "270",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2486,7 +2485,7 @@
                   "index": 1,
                   "text": "15",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2522,7 +2521,7 @@
                   "index": 1,
                   "text": "示例网点17",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2561,7 +2560,7 @@
                   "index": 1,
                   "text": "220",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2600,7 +2599,7 @@
                   "index": 1,
                   "text": "13",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2636,7 +2635,7 @@
                   "index": 1,
                   "text": "示例网点18",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2675,7 +2674,7 @@
                   "index": 1,
                   "text": "170",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2714,7 +2713,7 @@
                   "index": 1,
                   "text": "11",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2750,7 +2749,7 @@
                   "index": 1,
                   "text": "示例网点19",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2789,7 +2788,7 @@
                   "index": 1,
                   "text": "120",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2828,7 +2827,7 @@
                   "index": 1,
                   "text": "9",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2864,7 +2863,7 @@
                   "index": 1,
                   "text": "示例网点20",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2903,7 +2902,7 @@
                   "index": 1,
                   "text": "80",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2942,7 +2941,7 @@
                   "index": 1,
                   "text": "7",
                   "fontSize": 13.33,
-                  "typeface": "微软雅黑",
+                  "typeface": "Arial",
                   "color": "#000000"
                 }
               ]
@@ -2955,7 +2954,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fe1cjut4",
+      "aid": "sh/ve94vqts",
       "id": "3826",
       "name": "文本框 8",
       "bbox": [
@@ -2971,8 +2970,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2999,7 +2999,7 @@
               "index": 1,
               "text": "示例工具使用次数",
               "fontSize": 18.67,
-              "typeface": "楷体",
+              "typeface": "Arial",
               "color": "dk1"
             }
           ]
@@ -3011,7 +3011,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/edsvqpsj",
+      "aid": "sh/ud03m5s7",
       "id": "3827",
       "name": "文本框 9",
       "bbox": [
@@ -3027,9 +3027,10 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3056,7 +3057,7 @@
               "index": 1,
               "text": "业务成果数",
               "fontSize": 18.67,
-              "typeface": "楷体",
+              "typeface": "Arial",
               "color": "dk1"
             }
           ]
@@ -3068,7 +3069,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hkzu90bq",
+      "aid": "sh/54bm1kbu",
       "id": "3828",
       "name": "直线连接符 10",
       "bbox": [
@@ -3085,7 +3086,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wj6tgval",
+      "aid": "sh/432lsfa9",
       "id": "3829",
       "name": "直线连接符 11",
       "bbox": [
@@ -3102,7 +3103,7 @@
       "order": 8,
       "kind": "chart",
       "scope": "slide",
-      "aid": "ch/7id8fmx4",
+      "aid": "ch/nydgfudw",
       "id": "3831",
       "name": "图表 5",
       "bbox": [

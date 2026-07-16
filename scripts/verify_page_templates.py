@@ -29,6 +29,8 @@ SENSITIVE_PATTERNS = (
     "江丽妮",
 )
 EXPECTED_SOURCE_SLIDES = [3, 13, 27, 29, 47, 76, 15, 18, 25, 71]
+PORTABLE_TYPEFACE = "Arial"
+FORBIDDEN_TYPEFACES = ("楷体", "华文行楷", "仿宋")
 
 
 def _read_json(path: Path) -> dict:
@@ -84,10 +86,17 @@ def audit(deck: Path, frame_map_path: Path, manifest_path: Path) -> dict:
         notes_verified = 0
         visible_chunks: list[tuple[str, str]] = []
         slot_names: set[str] = set()
+        typeface_counts: dict[str, int] = {}
+        auto_fit_shape_count = 0
 
         for index, slide_part in enumerate(slides, start=1):
             root = _xml(archive, slide_part)
             visible_chunks.append((slide_part, _text(root)))
+            for node in root.iter():
+                typeface = node.attrib.get("typeface")
+                if typeface:
+                    typeface_counts[typeface] = typeface_counts.get(typeface, 0) + 1
+            auto_fit_shape_count += len(root.findall(".//a:spAutoFit", NS))
             for shape in root.findall(".//p:sp", NS):
                 if shape.find("./p:nvSpPr/p:nvPr/p:ph", NS) is not None:
                     if not "".join(node.text or "" for node in shape.findall(".//a:t", NS)).strip():
@@ -117,8 +126,13 @@ def audit(deck: Path, frame_map_path: Path, manifest_path: Path) -> dict:
                     notes_verified += 1
 
         for name in archive.namelist():
-            if name.startswith("ppt/charts/") and name.endswith(".xml"):
-                visible_chunks.append((name, _text(_xml(archive, name))))
+            if "/charts/chart" in name and name.endswith(".xml"):
+                chart_root = _xml(archive, name)
+                visible_chunks.append((name, _text(chart_root)))
+                for node in chart_root.iter():
+                    typeface = node.attrib.get("typeface")
+                    if typeface:
+                        typeface_counts[typeface] = typeface_counts.get(typeface, 0) + 1
 
     sensitive_matches = []
     for part, text in visible_chunks:
@@ -155,6 +169,13 @@ def audit(deck: Path, frame_map_path: Path, manifest_path: Path) -> dict:
         "replacedRasterObjectsVerified": len(expected_rasters & ledger_ids),
         "frameMapTargetsApplied": frame_map_applied,
         "nativeImageSlotsVerified": len(expected_slot_names & slot_names),
+        "portableTypeface": PORTABLE_TYPEFACE,
+        "portableTypefaceCount": typeface_counts.get(PORTABLE_TYPEFACE, 0),
+        "autoFitShapeCount": auto_fit_shape_count,
+        "forbiddenTypefaceCounts": {
+            typeface: typeface_counts.get(typeface, 0)
+            for typeface in FORBIDDEN_TYPEFACES
+        },
     }
     if len(slides) != 10:
         raise ValueError(f"expected 10 slides, found {len(slides)}")
@@ -170,6 +191,13 @@ def audit(deck: Path, frame_map_path: Path, manifest_path: Path) -> dict:
         raise ValueError("exported native image-slot names do not match the replacement ledger")
     if not frame_map_applied:
         raise ValueError("declared and applied frame-map targets differ")
+    forbidden_counts = result["forbiddenTypefaceCounts"]
+    if any(forbidden_counts.values()):
+        raise ValueError(f"forbidden non-portable typefaces remain: {forbidden_counts}")
+    if not result["portableTypefaceCount"]:
+        raise ValueError(f"portable typeface is not explicit: {PORTABLE_TYPEFACE}")
+    if auto_fit_shape_count:
+        raise ValueError(f"found {auto_fit_shape_count} text frames with shape auto-fit enabled")
     return result
 
 

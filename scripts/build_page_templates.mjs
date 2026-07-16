@@ -9,6 +9,8 @@ import { promisify } from "node:util";
 
 const execFileAsync = promisify(execFile);
 const EXPECTED_SOURCE_SLIDES = [3, 13, 27, 29, 47, 76, 15, 18, 25, 71];
+const PORTABLE_TYPEFACE = "Arial";
+const FORBIDDEN_TYPEFACES = ["楷体", "华文行楷", "仿宋"];
 const SENSITIVE_PATTERNS = [
   "南京银行", "南京", "徐小锋", "鑫星榜", "魔数师", "代发锦囊",
   "叶淑臣", "韩轩", "勇瑜峥", "江丽妮",
@@ -161,7 +163,7 @@ function replaceImageWithSlot(slide, image, sourceObjectId, label) {
   });
   slot.text = label || "图片槽\n可替换";
   slot.text.style = {
-    typeface: "微软雅黑",
+    typeface: PORTABLE_TYPEFACE,
     fontSize: Math.max(11, Math.min(18, frame.height / 7)),
     color: "4E78B8",
     alignment: "center",
@@ -193,6 +195,43 @@ function rewriteChart(chart, payload) {
     series.values = planned.values;
   }
   if (payload.title) chart.title = payload.title;
+}
+
+function setTypeface(style, typeface) {
+  if (style) style.typeface = typeface;
+}
+
+function normalizePortableFonts(slide, typeface = PORTABLE_TYPEFACE) {
+  let textObjects = 0;
+  let tableCells = 0;
+  let charts = 0;
+  for (const shape of slide.shapes.items) {
+    if (!shape.text) continue;
+    shape.text.typeface = typeface;
+    shape.text.autoFit = "none";
+    textObjects += 1;
+  }
+  for (const table of slide.tables.items) {
+    for (let row = 0; row < table.rowCount; row += 1) {
+      for (let column = 0; column < table.columnCount; column += 1) {
+        table.getCell(row, column).text.typeface = typeface;
+        tableCells += 1;
+      }
+    }
+  }
+  for (const chart of slide.charts.items) {
+    setTypeface(chart.titleTextStyle, typeface);
+    setTypeface(chart.legend?.textStyle, typeface);
+    setTypeface(chart.dataLabels?.textStyle, typeface);
+    setTypeface(chart.dataTable?.textStyle, typeface);
+    setTypeface(chart.xAxis?.textStyle, typeface);
+    setTypeface(chart.yAxis?.textStyle, typeface);
+    for (const series of chart.series.items) {
+      setTypeface(series.dataLabels?.textStyle, typeface);
+    }
+    charts += 1;
+  }
+  return { textObjects, tableCells, charts };
 }
 
 function applyTarget(presentation, sourceSlide, target, replacedRasterObjects) {
@@ -310,6 +349,7 @@ export async function buildPageTemplate(options) {
       appliedEditTargets.push(target.targetId);
     }
     const duplicate = source.duplicate();
+    const fontNormalization = normalizePortableFonts(duplicate);
     duplicate.speakerNotes.textFrame.setText([
       `来源PPT：${template.source_deck_title}`,
       `来源文件：${template.source_filename}`,
@@ -318,7 +358,7 @@ export async function buildPageTemplate(options) {
       `模板ID：${template.template_id}`,
     ].join("\n"));
     duplicate.speakerNotes.setVisible(true);
-    selected.push({ plan, template, slide: duplicate });
+    selected.push({ plan, template, slide: duplicate, fontNormalization });
   }
   for (const slide of originals) slide.delete();
   selected.forEach(({ slide }, index) => slide.moveTo(index));
@@ -380,6 +420,14 @@ export async function buildPageTemplate(options) {
     topRightSourceLogoCount: inMemoryTopRightSourceLogoCount,
     visualReferenceSlides: [],
     provenanceInSpeakerNotes: false,
+    portableTypeface: PORTABLE_TYPEFACE,
+    portableTypefaceCount: 0,
+    autoFitShapeCount: 0,
+    forbiddenTypefaceCounts: Object.fromEntries(FORBIDDEN_TYPEFACES.map((typeface) => [typeface, 0])),
+    fontNormalization: selected.map(({ plan, fontNormalization }) => ({
+      outputSlide: plan.outputSlide,
+      ...fontNormalization,
+    })),
     declaredEditTargets,
     appliedEditTargets,
     replacedRasterObjects,
@@ -403,6 +451,10 @@ export async function buildPageTemplate(options) {
     remainingSensitiveTextMatches: packageAudit.remainingSensitiveTextMatches,
     replacedRasterObjectsVerified: packageAudit.replacedRasterObjectsVerified,
     frameMapTargetsApplied: packageAudit.frameMapTargetsApplied,
+    portableTypeface: packageAudit.portableTypeface,
+    portableTypefaceCount: packageAudit.portableTypefaceCount,
+    autoFitShapeCount: packageAudit.autoFitShapeCount,
+    forbiddenTypefaceCounts: packageAudit.forbiddenTypefaceCounts,
     provenanceInSpeakerNotes: packageAudit.provenanceNotesVerified === 10,
   });
   await writeJson(manifestPath, manifest);

@@ -20,6 +20,76 @@
   "topRightSourceLogoCount": 0,
   "visualReferenceSlides": [],
   "provenanceInSpeakerNotes": true,
+  "portableTypeface": "Arial",
+  "portableTypefaceCount": 1932,
+  "autoFitShapeCount": 0,
+  "forbiddenTypefaceCounts": {
+    "楷体": 0,
+    "华文行楷": 0,
+    "仿宋": 0
+  },
+  "fontNormalization": [
+    {
+      "outputSlide": 1,
+      "textObjects": 92,
+      "tableCells": 0,
+      "charts": 0
+    },
+    {
+      "outputSlide": 2,
+      "textObjects": 118,
+      "tableCells": 0,
+      "charts": 0
+    },
+    {
+      "outputSlide": 3,
+      "textObjects": 41,
+      "tableCells": 28,
+      "charts": 0
+    },
+    {
+      "outputSlide": 4,
+      "textObjects": 68,
+      "tableCells": 0,
+      "charts": 0
+    },
+    {
+      "outputSlide": 5,
+      "textObjects": 58,
+      "tableCells": 0,
+      "charts": 0
+    },
+    {
+      "outputSlide": 6,
+      "textObjects": 53,
+      "tableCells": 0,
+      "charts": 0
+    },
+    {
+      "outputSlide": 7,
+      "textObjects": 59,
+      "tableCells": 24,
+      "charts": 0
+    },
+    {
+      "outputSlide": 8,
+      "textObjects": 40,
+      "tableCells": 0,
+      "charts": 2
+    },
+    {
+      "outputSlide": 9,
+      "textObjects": 3,
+      "tableCells": 0,
+      "charts": 1
+    },
+    {
+      "outputSlide": 10,
+      "textObjects": 6,
+      "tableCells": 63,
+      "charts": 1
+    }
+  ],
   "declaredEditTargets": [
     "master:/ppt/slideMasters/slideMaster4.xml:image:42",
     "sh/lobml0ne",
@@ -53,6 +123,10 @@
     "sh/t0ri9sf2",
     "sh/w3ex8je9",
     "sh/x47yhovu",
+    "sh/5gfqxkn2",
+    "sh/a947i54f",
+    "sh/wb6pkfml",
+    "sh/vad8ra50",
     "im/lwjidc7u",
     "im/exozqdoz",
     "im/fyx0zipk",
@@ -178,6 +252,10 @@
     "sh/t0ri9sf2",
     "sh/w3ex8je9",
     "sh/x47yhovu",
+    "sh/5gfqxkn2",
+    "sh/a947i54f",
+    "sh/wb6pkfml",
+    "sh/vad8ra50",
     "im/lwjidc7u",
     "im/exozqdoz",
     "im/fyx0zipk",

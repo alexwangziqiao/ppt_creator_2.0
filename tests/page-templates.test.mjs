@@ -11,6 +11,21 @@ import test from "node:test";
 const execFileAsync = promisify(execFile);
 
 const expectedSourceSlides = [3, 13, 27, 29, 47, 76, 15, 18, 25, 71];
+const portableTypeface = "Arial";
+const forbiddenTypefaces = ["楷体", "华文行楷", "仿宋"];
+
+async function readPptxXml(pptxPath, prefixes) {
+  const { stdout: listing } = await execFileAsync("unzip", ["-Z1", pptxPath]);
+  const entries = listing
+    .split(/\r?\n/u)
+    .filter((entry) => prefixes.some((prefix) => entry.startsWith(prefix)) && entry.endsWith(".xml"));
+  return Promise.all(entries.map(async (entry) => {
+    const { stdout } = await execFileAsync("unzip", ["-p", pptxPath, entry], {
+      maxBuffer: 10 * 1024 * 1024,
+    });
+    return stdout;
+  }));
+}
 
 test("page template deck contains the ten approved source pages", async () => {
   const report = JSON.parse(
@@ -28,6 +43,27 @@ test("page template deck contains the ten approved source pages", async () => {
   assert.deepEqual(report.remainingSensitiveTextMatches, []);
   assert.equal(report.replacedRasterObjects.length, 11);
   assert.deepEqual(report.declaredEditTargets, report.appliedEditTargets);
+  assert.equal(report.portableTypeface, portableTypeface);
+  assert.ok(report.portableTypefaceCount > 0);
+  assert.equal(report.autoFitShapeCount, 0);
+  assert.deepEqual(report.forbiddenTypefaceCounts, {
+    "楷体": 0,
+    "华文行楷": 0,
+    "仿宋": 0,
+  });
+});
+
+test("published page templates explicitly use the portable typeface", async () => {
+  const xmlParts = await readPptxXml(
+    "library/page-templates.pptx",
+    ["ppt/slides/", "ppt/charts/"],
+  );
+  const xml = xmlParts.join("\n");
+  for (const typeface of forbiddenTypefaces) {
+    assert.doesNotMatch(xml, new RegExp(`typeface="${typeface}"`, "u"));
+  }
+  assert.match(xml, new RegExp(`typeface="${portableTypeface}"`, "u"));
+  assert.doesNotMatch(xml, /<a:spAutoFit\b/u);
 });
 
 test("validated frame map uses approved native slide duplication contract", async () => {
@@ -60,6 +96,53 @@ test("validated frame map uses approved native slide duplication contract", asyn
   assert.equal(bottomLabel.action, "rewrite-text-frame");
   assert.equal(bottomLabel.payload.text, "纵向：联动");
   assert.ok(bottomLabel.payload.frame.top + bottomLabel.payload.frame.height <= 716);
+
+  const evolutionPlan = frameMap.outputSlides[3];
+  const obsoleteAnnotations = new Set([
+    "sh/5gfqxkn2",
+    "sh/a947i54f",
+    "sh/wb6pkfml",
+    "sh/vad8ra50",
+  ]);
+  assert.deepEqual(
+    evolutionPlan.editTargets
+      .filter((target) => obsoleteAnnotations.has(target.targetId))
+      .map((target) => [target.targetId, target.action]),
+    [...obsoleteAnnotations].map((targetId) => [targetId, "delete"]),
+  );
+
+  const targetPlan = frameMap.outputSlides[7];
+  const leftTarget = targetPlan.editTargets.find(
+    (target) => target.targetId === "sh/gr2to7u1",
+  );
+  assert.equal(leftTarget.action, "rewrite-text-frame");
+  assert.deepEqual(leftTarget.payload, {
+    text: "+120人",
+    frame: {
+      left: -1.965354330708664,
+      top: 514.8094488188976,
+      width: 243.28818897637797,
+      height: 79.86141732283465,
+    },
+  });
+  assert.equal(
+    targetPlan.editTargets.find((target) => target.targetId === "ch/p8fepk3e").payload.title,
+    "分行人才储备",
+  );
+  assert.equal(
+    targetPlan.editTargets.find((target) => target.targetId === "ch/o76dwf2t").payload.title,
+    "总行人才储备",
+  );
+});
+
+test("published target charts have explicit non-default titles", async () => {
+  const chartXml = (await readPptxXml(
+    "library/page-templates.pptx",
+    ["ppt/charts/", "ppt/slides/charts/"],
+  )).join("\n");
+  assert.doesNotMatch(chartXml, /Chart Title/u);
+  assert.match(chartXml, /分行人才储备/u);
+  assert.match(chartXml, /总行人才储备/u);
 });
 
 test("builder has no broad numeric scaling or whole-slide edit bypass", async () => {
@@ -103,6 +186,14 @@ test("independent verifier audits the exported pptx package and artifact import"
   assert.deepEqual(audit.remainingSensitiveTextMatches, []);
   assert.equal(audit.replacedRasterObjectsVerified, 11);
   assert.equal(audit.frameMapTargetsApplied, true);
+  assert.equal(audit.portableTypeface, portableTypeface);
+  assert.ok(audit.portableTypefaceCount > 0);
+  assert.equal(audit.autoFitShapeCount, 0);
+  assert.deepEqual(audit.forbiddenTypefaceCounts, {
+    "楷体": 0,
+    "华文行楷": 0,
+    "仿宋": 0,
+  });
 });
 
 test("artifact-tool independently reimports the exported ten-slide deck", async () => {

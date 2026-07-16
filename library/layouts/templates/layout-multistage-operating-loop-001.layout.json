@@ -2,8 +2,8 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/o74y0w",
-    "id": "o74y0w",
+    "aid": "sl/8a50rk",
+    "id": "8a50rk",
     "slide": 5,
     "layoutId": "/ppt/slideLayouts/slideLayout5.xml",
     "layoutName": "仅标题",
@@ -48,8 +48,7 @@
     "typefaces": [
       "Arial",
       "Calibri",
-      "Calibri Light",
-      "微软雅黑"
+      "Calibri Light"
     ]
   },
   "inheritedLayers": [
@@ -412,7 +411,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/k7yx4ryd",
+      "aid": "sh/5ojqx8by",
       "id": "2571",
       "name": "PlaceHolder 1",
       "bbox": [
@@ -428,7 +427,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 32,
-        "typeface": "Calibri Light",
+        "typeface": "Arial",
         "color": "dk1",
         "alignment": "left",
         "verticalAlignment": "top",
@@ -463,7 +462,7 @@
               "index": 1,
               "text": "多阶段运营闭环",
               "fontSize": 32,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "bold": true
             }
@@ -477,7 +476,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/j6pwbmxs",
+      "aid": "sh/il8r2tc7",
       "id": "2572",
       "name": "米菲PPT48",
       "bbox": [
@@ -491,6 +490,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -523,7 +523,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i5gv2hg7",
+      "aid": "sh/3mh8vyts",
       "id": "2573",
       "name": "米菲PPT49",
       "bbox": [
@@ -537,6 +537,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -561,7 +562,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/twrehwfu",
+      "aid": "sh/sra983u9",
       "id": "2574",
       "name": "米菲PPT50",
       "bbox": [
@@ -575,6 +576,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -599,7 +601,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/svix8ry9",
+      "aid": "sh/dsja18bu",
       "id": "2575",
       "name": "米菲PPT51",
       "bbox": [
@@ -613,6 +615,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -637,7 +640,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7u9wf6xo",
+      "aid": "sh/qpsr6tcj",
       "id": "2576",
       "name": "米菲PPT52",
       "bbox": [
@@ -651,6 +654,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -675,7 +679,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/690f61g3",
+      "aid": "sh/rq1szyto",
       "id": "2577",
       "name": "米菲PPT53",
       "bbox": [
@@ -691,8 +695,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -726,7 +731,7 @@
               "index": 1,
               "text": "数据处理 示例吞吐量",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -744,7 +749,7 @@
               "index": 1,
               "text": "（较基期提升约3倍）",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -757,7 +762,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h0belgf6",
+      "aid": "sh/0fu9cnul",
       "id": "2578",
       "name": "米菲PPT54",
       "bbox": [
@@ -773,8 +778,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -808,7 +814,7 @@
               "index": 1,
               "text": "累计 36个示例事件",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -826,7 +832,7 @@
               "index": 1,
               "text": "（覆盖关怀、推荐等场景）",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -839,7 +845,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gz2xcbyl",
+      "aid": "sh/1g3a5sb6",
       "id": "2579",
       "name": "米菲PPT55",
       "bbox": [
@@ -855,8 +861,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -890,7 +897,7 @@
               "index": 1,
               "text": "沉淀8类场景策略",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -908,7 +915,7 @@
               "index": 1,
               "text": "（产品与客户类）",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -921,7 +928,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o3yp8jex",
+      "aid": "sh/pgrmtczi",
       "id": "2580",
       "name": "米菲PPT56",
       "bbox": [
@@ -937,8 +944,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -972,7 +980,7 @@
               "index": 1,
               "text": "上线策略48个",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -990,7 +998,7 @@
               "index": 1,
               "text": "（示例周期）",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#1A2988",
               "italic": true
             }
@@ -1003,7 +1011,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4761ofi",
+      "aid": "sh/ofi5k7id",
       "id": "2581",
       "name": "米菲PPT58",
       "bbox": [
@@ -1017,6 +1025,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -1041,7 +1050,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/21g769wr",
+      "aid": "sh/3e94r2hs",
       "id": "2582",
       "name": "米菲PPT59",
       "bbox": [
@@ -1055,6 +1064,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -1079,7 +1089,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/n2pozexc",
+      "aid": "sh/2d03ix07",
       "id": "2583",
       "name": "米菲PPT60",
       "bbox": [
@@ -1093,6 +1103,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -1117,7 +1128,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0zep4jel",
+      "aid": "sh/1c7mpszm",
       "id": "2584",
       "name": "米菲PPT61",
       "bbox": [
@@ -1131,6 +1142,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -1155,7 +1167,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/10n6x4f6",
+      "aid": "sh/gbylgni1",
       "id": "2585",
       "name": "文本框 202",
       "bbox": [
@@ -1171,6 +1183,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "autoFit": "none",
         "insets": {
@@ -1199,7 +1212,7 @@
               "index": 1,
               "text": "构建以“营销大脑”为智能中枢的客户旅程闭环，打造覆盖全业务、全渠道、全生命周期的全域运营新范式。",
               "fontSize": 24,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1"
             }
           ]
@@ -1211,7 +1224,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fy5ovex0",
+      "aid": "sh/e9g3ex0v",
       "id": "2587",
       "name": "文本框 2",
       "bbox": [
@@ -1228,8 +1241,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1259,7 +1273,7 @@
               "index": 1,
               "text": "客户",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1268,7 +1282,7 @@
               "index": 2,
               "text": "是谁",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFF00",
               "bold": true,
               "italic": true
@@ -1277,7 +1291,7 @@
               "index": 3,
               "text": "？",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1286,7 +1300,7 @@
               "index": 4,
               "text": "何时",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFF00",
               "bold": true,
               "italic": true
@@ -1295,7 +1309,7 @@
               "index": 5,
               "text": "触发？",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1310,7 +1324,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/svep0zep",
+      "aid": "sh/to7mlszq",
       "id": "2588",
       "name": "文本框 50",
       "bbox": [
@@ -1327,8 +1341,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1358,7 +1373,7 @@
               "index": 1,
               "text": "用",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1367,7 +1382,7 @@
               "index": 2,
               "text": "什么方式",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFF00",
               "bold": true,
               "italic": true
@@ -1376,7 +1391,7 @@
               "index": 3,
               "text": "触达客户？",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1391,7 +1406,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dwn6t4fa",
+      "aid": "sh/snylcni5",
       "id": "2589",
       "name": "文本框 66",
       "bbox": [
@@ -1408,8 +1423,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1439,7 +1455,7 @@
               "index": 1,
               "text": "从",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1448,7 +1464,7 @@
               "index": 2,
               "text": "什么渠道",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFF00",
               "bold": true,
               "italic": true
@@ -1457,7 +1473,7 @@
               "index": 3,
               "text": "触达客户？",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1472,7 +1488,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/v6l8juhw",
+      "aid": "sh/itcjmtgn",
       "id": "2590",
       "name": "文本框 77",
       "bbox": [
@@ -1489,8 +1505,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1520,7 +1537,7 @@
               "index": 1,
               "text": "如何评价",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFF00",
               "bold": true,
               "italic": true
@@ -1529,7 +1546,7 @@
               "index": 2,
               "text": "这次营销？",
               "fontSize": 21.33,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "lt1",
               "bold": true,
               "italic": true
@@ -1550,7 +1567,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u5c7ap0b",
+      "aid": "sh/ju5kvyx8",
       "id": "2591",
       "name": "肘形连接符 290",
       "bbox": [
@@ -1574,7 +1591,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/hs3ql4z2",
+      "aid": "sh/4fe1o3yt",
       "id": "2592",
       "name": "肘形连接符 87",
       "bbox": [
@@ -1598,7 +1615,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g7upczih",
+      "aid": "sh/5gn2xofe",
       "id": "2593",
       "name": "文本框 88",
       "bbox": [
@@ -1615,8 +1632,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1646,7 +1664,7 @@
               "index": 1,
               "text": "客户触达",
               "fontSize": 26.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": {
                 "type": "theme",
                 "value": "accent2",
@@ -1666,7 +1684,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3u58neh8",
+      "aid": "sh/upcji9gr",
       "id": "2594",
       "name": "文本框 89",
       "bbox": [
@@ -1683,8 +1701,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1714,7 +1733,7 @@
               "index": 1,
               "text": "运营分析",
               "fontSize": 26.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": {
                 "type": "theme",
                 "value": "accent2",
@@ -1734,7 +1753,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/itc7e90n",
+      "aid": "sh/vql0rexc",
       "id": "2595",
       "name": "文本框 90",
       "bbox": [
@@ -1751,8 +1770,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1782,7 +1802,7 @@
               "index": 1,
               "text": "活动策划",
               "fontSize": 26.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": {
                 "type": "theme",
                 "value": "accent2",
@@ -1802,7 +1822,7 @@
       "order": 25,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5wnqp4zy",
+      "aid": "sh/wru1kjyx",
       "id": "2596",
       "name": "文本框 91",
       "bbox": [
@@ -1819,8 +1839,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1850,7 +1871,7 @@
               "index": 1,
               "text": "客户洞察",
               "fontSize": 26.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": {
                 "type": "theme",
                 "value": "accent2",
@@ -1870,7 +1891,7 @@
       "order": 26,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4vepgzit",
+      "aid": "sh/hs32tofi",
       "id": "2597",
       "name": "直接箭头连接符 92",
       "bbox": [
@@ -1894,7 +1915,7 @@
       "order": 27,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ry58reh4",
+      "aid": "sh/mlsje9gv",
       "id": "2598",
       "name": "直接箭头连接符 93",
       "bbox": [
@@ -1918,7 +1939,7 @@
       "order": 28,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qxwri9gj",
+      "aid": "sh/7ml0nex0",
       "id": "2599",
       "name": "文本框 95",
       "bbox": [
@@ -1934,8 +1955,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -1965,7 +1987,7 @@
               "index": 1,
               "text": "运营策略回溯及迭代",
               "fontSize": 26.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFC000",
               "bold": true
             }
@@ -1979,7 +2001,7 @@
       "order": 29,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ryh4belc",
+      "aid": "sh/y1kb2x4z",
       "id": "2600",
       "name": "直接箭头连接符 186",
       "bbox": [
@@ -2003,7 +2025,7 @@
       "order": 30,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qx8ni94r",
+      "aid": "sh/z2tsv25k",
       "id": "2601",
       "name": "直接箭头连接符 96",
       "bbox": [
@@ -2027,7 +2049,7 @@
       "order": 31,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/d0zmd432",
+      "aid": "sh/k32t47m5",
       "id": "2602",
       "name": "米菲PPT109",
       "bbox": [
@@ -2041,6 +2063,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2066,7 +2089,7 @@
       "order": 32,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/czq5kjmh",
+      "aid": "sh/l4vaxcnq",
       "id": "2603",
       "name": "米菲PPT108",
       "bbox": [
@@ -2080,6 +2103,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2105,7 +2129,7 @@
       "order": 33,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3ax47ul0",
+      "aid": "sh/axkryx43",
       "id": "2604",
       "name": "米菲PPT111",
       "bbox": [
@@ -2121,8 +2145,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2152,7 +2177,7 @@
               "index": 1,
               "text": "标签系统",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -2165,7 +2190,7 @@
       "order": 34,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/29onep4f",
+      "aid": "sh/bytsr258",
       "id": "2605",
       "name": "文本框 108",
       "bbox": [
@@ -2181,6 +2206,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
         "autoFit": "none",
@@ -2224,7 +2250,7 @@
               "index": 1,
               "text": "客户标签、特征",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -2232,7 +2258,7 @@
               "index": 2,
               "text": " ",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2248,7 +2274,7 @@
               "index": 1,
               "text": "客群圈选",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2261,7 +2287,7 @@
       "order": 35,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pcfm9436",
+      "aid": "sh/cz2t07mt",
       "id": "2606",
       "name": "米菲PPT109",
       "bbox": [
@@ -2275,6 +2301,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2300,7 +2327,7 @@
       "order": 36,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4b65gzml",
+      "aid": "sh/x0batcne",
       "id": "2607",
       "name": "米菲PPT108",
       "bbox": [
@@ -2314,6 +2341,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2339,7 +2367,7 @@
       "order": 37,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/f6x43ul4",
+      "aid": "sh/290rudor",
       "id": "2608",
       "name": "米菲PPT111",
       "bbox": [
@@ -2355,8 +2383,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2386,7 +2415,7 @@
               "index": 1,
               "text": "模型平台",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -2399,7 +2428,7 @@
       "order": 38,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/u543ap4j",
+      "aid": "sh/na9sni5c",
       "id": "2609",
       "name": "文本框 115",
       "bbox": [
@@ -2415,6 +2444,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
         "autoFit": "none",
@@ -2448,7 +2478,7 @@
               "index": 1,
               "text": "模型预测客户资产潜力",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2463,7 +2493,7 @@
               "index": 1,
               "text": "、产品意向、智能推荐",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2476,7 +2506,7 @@
       "order": 39,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kzitory5",
+      "aid": "sh/5ozetg7u",
       "id": "2610",
       "name": "米菲PPT109",
       "bbox": [
@@ -2490,6 +2520,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2515,7 +2546,7 @@
       "order": 40,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/l0baxwfq",
+      "aid": "sh/4nqd0v69",
       "id": "2611",
       "name": "米菲PPT108",
       "bbox": [
@@ -2529,6 +2560,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2554,7 +2586,7 @@
       "order": 41,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yx0bmhgz",
+      "aid": "sh/jmxwrqpo",
       "id": "2612",
       "name": "米菲PPT111",
       "bbox": [
@@ -2570,8 +2602,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2601,7 +2634,7 @@
               "index": 1,
               "text": "事件中心",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -2614,7 +2647,7 @@
       "order": 42,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jy9svmxk",
+      "aid": "sh/i1ovylo3",
       "id": "2613",
       "name": "文本框 121",
       "bbox": [
@@ -2630,6 +2663,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
         "autoFit": "none",
@@ -2663,7 +2697,7 @@
               "index": 1,
               "text": "根据用户活动、交易、",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2678,7 +2712,7 @@
               "index": 1,
               "text": "行为触发营销事件",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2691,7 +2725,7 @@
       "order": 43,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/832tsbe1",
+      "aid": "sh/h0fupg7y",
       "id": "2614",
       "name": "米菲PPT109",
       "bbox": [
@@ -2705,6 +2739,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2730,7 +2765,7 @@
       "order": 44,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t4bu1gfm",
+      "aid": "sh/wz6dwb6d",
       "id": "2615",
       "name": "米菲PPT108",
       "bbox": [
@@ -2744,6 +2779,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2769,7 +2805,7 @@
       "order": 45,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/61kbq1gb",
+      "aid": "sh/vyxcn6ps",
       "id": "2616",
       "name": "米菲PPT111",
       "bbox": [
@@ -2785,8 +2821,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -2816,7 +2853,7 @@
               "index": 1,
               "text": "策略中心",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -2829,7 +2866,7 @@
       "order": 46,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/72tsz6xg",
+      "aid": "sh/uxovu1o7",
       "id": "2617",
       "name": "文本框 159",
       "bbox": [
@@ -2845,6 +2882,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
         "autoFit": "none",
@@ -2888,7 +2926,7 @@
               "index": 1,
               "text": "实时、",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -2896,7 +2934,7 @@
               "index": 2,
               "text": "T+1",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -2904,7 +2942,7 @@
               "index": 3,
               "text": "策略、单渠道、多波段",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2921,7 +2959,7 @@
               "index": 1,
               "text": "策略、策略编排、策略执行",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -2934,7 +2972,7 @@
       "order": 47,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/o7ytg7yx",
+      "aid": "sh/9wfulw7m",
       "id": "2618",
       "name": "米菲PPT109",
       "bbox": [
@@ -2948,6 +2986,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -2973,7 +3012,7 @@
       "order": 48,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/987apcfi",
+      "aid": "sh/8vmdsb61",
       "id": "2619",
       "name": "米菲PPT108",
       "bbox": [
@@ -2987,6 +3026,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3012,7 +3052,7 @@
       "order": 49,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/p4zqt876",
+      "aid": "sh/kra5ov29",
       "id": "2620",
       "name": "米菲PPT111",
       "bbox": [
@@ -3028,8 +3068,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3059,7 +3100,7 @@
               "index": 1,
               "text": "内容工厂",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -3072,7 +3113,7 @@
       "order": 50,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/43q9k3ql",
+      "aid": "sh/lsjmx0ju",
       "id": "2621",
       "name": "文本框 171",
       "bbox": [
@@ -3088,6 +3129,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
         "autoFit": "none",
@@ -3131,7 +3173,7 @@
               "index": 1,
               "text": "H5",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3139,7 +3181,7 @@
               "index": 2,
               "text": "活动、",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3147,7 +3189,7 @@
               "index": 3,
               "text": "MGM",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3155,7 +3197,7 @@
               "index": 4,
               "text": "活动",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3172,7 +3214,7 @@
               "index": 1,
               "text": "产品中心、素材中心、权益中心",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3185,7 +3227,7 @@
       "order": 51,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/218rit8v",
+      "aid": "sh/zq14vq1o",
       "id": "2623",
       "name": "米菲PPT81-2",
       "bbox": [
@@ -3202,6 +3244,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "autoFit": "none",
         "insets": {
@@ -3241,7 +3284,7 @@
               "index": 1,
               "text": "线下",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "accent1",
               "bold": true
             }
@@ -3256,7 +3299,7 @@
               "index": 1,
               "text": "客户经理工作台、网点终端、智能柜台等",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3269,7 +3312,7 @@
       "order": 52,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dsjqx87i",
+      "aid": "sh/cnalkv2x",
       "id": "2624",
       "name": "米菲PPT81-3",
       "bbox": [
@@ -3287,7 +3330,7 @@
       "order": 53,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rq18vypc",
+      "aid": "sh/al83ilk7",
       "id": "2626",
       "name": "米菲PPT81-2",
       "bbox": [
@@ -3304,6 +3347,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "autoFit": "none",
         "insets": {
@@ -3347,7 +3391,7 @@
               "index": 1,
               "text": "线上",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "accent1",
               "bold": true
             }
@@ -3362,7 +3406,7 @@
               "index": 1,
               "text": "渠道运营：短信、",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3370,7 +3414,7 @@
               "index": 2,
               "text": "PUSH",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3378,7 +3422,7 @@
               "index": 3,
               "text": "、企微、手机银行",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3386,7 +3430,7 @@
               "index": 4,
               "text": "APP",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3401,7 +3445,7 @@
               "index": 1,
               "text": "远程运营：人工外呼、智能外呼",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3414,7 +3458,7 @@
       "order": 54,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qpsrmd8r",
+      "aid": "sh/bmh4rq1s",
       "id": "2627",
       "name": "米菲PPT81-3",
       "bbox": [
@@ -3432,7 +3476,7 @@
       "order": 55,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lwjq1s7e",
+      "aid": "sh/gju5wfih",
       "id": "2628",
       "name": "米菲PPT109",
       "bbox": [
@@ -3446,6 +3490,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3471,7 +3516,7 @@
       "order": 56,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0va9snqt",
+      "aid": "sh/hk3m5kj2",
       "id": "2629",
       "name": "米菲PPT108",
       "bbox": [
@@ -3485,6 +3530,7 @@
       "resolvedTextStyle": {
         "anchor": 2,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "middle",
         "autoFit": "none",
         "insets": {
@@ -3510,7 +3556,7 @@
       "order": 57,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i14nmpob",
+      "aid": "sh/rep8vel4",
       "id": "2630",
       "name": "米菲PPT111",
       "bbox": [
@@ -3526,8 +3572,9 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
-        "autoFit": "resizeShapeToFitText",
+        "autoFit": "none",
         "insets": {
           "top": 4.72,
           "right": 9.45,
@@ -3557,7 +3604,7 @@
               "index": 1,
               "text": "运营分析系统",
               "fontSize": 18.67,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "#FFFFFF",
               "bold": true
             }
@@ -3570,7 +3617,7 @@
       "order": 58,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/j2dovu5w",
+      "aid": "sh/qdg7294j",
       "id": "2631",
       "name": "文本框 210",
       "bbox": [
@@ -3586,6 +3633,7 @@
       "resolvedTextStyle": {
         "anchor": 1,
         "fontSize": 18.67,
+        "typeface": "Arial",
         "verticalAlignment": "top",
         "wrap": "none",
         "autoFit": "none",
@@ -3669,7 +3717,7 @@
               "index": 1,
               "text": "全流程活动分析：",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3686,7 +3734,7 @@
               "index": 1,
               "text": "转化",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3694,7 +3742,7 @@
               "index": 2,
               "text": "/",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             },
@@ -3702,7 +3750,7 @@
               "index": 3,
               "text": "漏斗分析",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3719,7 +3767,7 @@
               "index": 1,
               "text": "活动对比分析",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3736,7 +3784,7 @@
               "index": 1,
               "text": "差异化客群分析",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3753,7 +3801,7 @@
               "index": 1,
               "text": "策略沉淀与反哺",
               "fontSize": 16,
-              "typeface": "微软雅黑",
+              "typeface": "Arial",
               "color": "dk1",
               "italic": true
             }
@@ -3766,7 +3814,7 @@
       "order": 59,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/belk3ip4",
+      "aid": "im/it8rmpgz",
       "id": "2632",
       "name": "图片 211",
       "bbox": [
@@ -3791,7 +3839,7 @@
       "order": 60,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/qdc3axoj",
+      "aid": "im/juhsfuhk",
       "id": "2633",
       "name": "图片 212",
       "bbox": [
@@ -3816,7 +3864,7 @@
       "order": 61,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/pc321s7y",
+      "aid": "im/sjatsjyh",
       "id": "2634",
       "name": "图片 213",
       "bbox": [
@@ -3841,7 +3889,7 @@
       "order": 62,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/obul8n6d",
+      "aid": "im/tkjalozm",
       "id": "2635",
       "name": "图片 216",
       "bbox": [
@@ -3866,7 +3914,7 @@
       "order": 63,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/3qlkzips",
+      "aid": "im/6h8rq9gb",
       "id": "2636",
       "name": "图片 217",
       "bbox": [
@@ -3891,7 +3939,7 @@
       "order": 64,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/2pcj6do7",
+      "aid": "im/ri1sjehw",
       "id": "2637",
       "name": "图片 218",
       "bbox": [

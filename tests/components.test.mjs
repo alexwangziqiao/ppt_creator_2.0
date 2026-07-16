@@ -1468,9 +1468,10 @@ test("data chart axes legends and labels persist the approved typeface in PPTX X
     for (const run of textRuns) {
       const size = Number(/<a:defRPr\b[^>]*\bsz="(\d+)"/u.exec(run)?.[1]);
       assert.ok(size >= 1600, `chart text must remain at least 16pt in PPTX XML, received ${size / 100}pt`);
-      assert.match(run, /<a:latin typeface="微软雅黑"\s*\/>/u);
-      assert.match(run, /<a:ea typeface="微软雅黑"\s*\/>/u);
-      assert.match(run, /<a:cs typeface="微软雅黑"\s*\/>/u);
+      assert.match(run, /<a:latin typeface="Arial"\s*\/>/u);
+      assert.match(run, /<a:ea typeface="Arial"\s*\/>/u);
+      assert.match(run, /<a:cs typeface="Arial"\s*\/>/u);
+      assert.doesNotMatch(run, /typeface="微软雅黑"/u);
     }
   } finally {
     await rm(temp, { recursive: true, force: true });

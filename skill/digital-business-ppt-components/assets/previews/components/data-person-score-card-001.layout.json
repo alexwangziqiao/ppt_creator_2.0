@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/ttzkm7",
-    "id": "ttzkm7",
+    "aid": "sl/owk26v",
+    "id": "owk26v",
     "slide": 22,
-    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
+    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
+      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fa5gril8",
+      "aid": "sh/ny5obmd4",
       "id": "1",
       "name": "component:data-person-score-card-001:title",
       "bbox": [
@@ -134,7 +134,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gbex0n2t",
+      "aid": "sh/oze54ru9",
       "id": "2",
       "name": "component:data-person-score-card-001:subtitle",
       "bbox": [
@@ -201,7 +201,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1cnyts3e",
+      "aid": "sh/9076dwvu",
       "id": "3",
       "name": "component:data-person-score-card-001:card",
       "bbox": [
@@ -219,7 +219,7 @@
       "order": 4,
       "kind": "image",
       "scope": "slide",
-      "aid": "im/rad87e9o",
+      "aid": "im/ry903ix4",
       "id": "4",
       "name": "component:data-person-score-card-001:image-slot",
       "bbox": [
@@ -237,7 +237,7 @@
       },
       "prompt": "替换为通用人物图片",
       "asset": {
-        "assetId": "402e2a06-305a-44e9-a8d4-1df2fa4f6def",
+        "assetId": "f8a51917-b190-40f5-80d7-cad62f7f7ee9",
         "contentType": "image/svg+xml",
         "prompt": "替换为通用人物图片",
         "byteLength": 625
@@ -247,7 +247,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/r6lgnilc",
+      "aid": "sh/b2pof6d0",
       "id": "5",
       "name": "component:data-person-score-card-001:image-slot:label",
       "bbox": [
@@ -318,7 +318,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/s7uxwn2h",
+      "aid": "sh/wnyp8bul",
       "id": "6",
       "name": "component:data-person-score-card-001:name",
       "bbox": [
@@ -388,7 +388,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t8nyps32",
+      "aid": "sh/xo76hgv6",
       "id": "7",
       "name": "component:data-person-score-card-001:role",
       "bbox": [
@@ -455,7 +455,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q1gz6xkv",
+      "aid": "sh/ypg7a1cr",
       "id": "8",
       "name": "component:data-person-score-card-001:metric:1:card",
       "bbox": [
@@ -473,7 +473,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/b2pgz2lg",
+      "aid": "sh/jqpoj6dw",
       "id": "9",
       "name": "component:data-person-score-card-001:metric:1:label",
       "bbox": [
@@ -543,7 +543,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/re10nadw",
+      "aid": "sh/rexcvut0",
       "id": "10",
       "name": "component:data-person-score-card-001:metric:1:value",
       "bbox": [
@@ -613,7 +613,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qdsze5wr",
+      "aid": "sh/6dobmpcf",
       "id": "11",
       "name": "component:data-person-score-card-001:metric:1:unit",
       "bbox": [
@@ -683,7 +683,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/dg3ipkv2",
+      "aid": "sh/t0zux4b6",
       "id": "12",
       "name": "component:data-person-score-card-001:metric:2:card",
       "bbox": [
@@ -701,7 +701,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cfuhgfeh",
+      "aid": "sh/sfqtozul",
       "id": "13",
       "name": "component:data-person-score-card-001:metric:2:label",
       "bbox": [
@@ -771,7 +771,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zil0rud8",
+      "aid": "sh/jaxsruto",
       "id": "14",
       "name": "component:data-person-score-card-001:metric:2:value",
       "bbox": [
@@ -841,7 +841,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ehcjipwn",
+      "aid": "sh/i9obipcj",
       "id": "15",
       "name": "component:data-person-score-card-001:metric:2:unit",
       "bbox": [
@@ -911,7 +911,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/143itkve",
+      "aid": "sh/5cfatkbu",
       "id": "16",
       "name": "component:data-person-score-card-001:metric:3:card",
       "bbox": [
@@ -929,7 +929,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/03u1kfet",
+      "aid": "sh/4b6tkzu9",
       "id": "17",
       "name": "component:data-person-score-card-001:metric:3:label",
       "bbox": [
@@ -999,7 +999,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/n650vud4",
+      "aid": "sh/36hc3et8",
       "id": "18",
       "name": "component:data-person-score-card-001:metric:3:value",
       "bbox": [
@@ -1069,7 +1069,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m5cjmpwj",
+      "aid": "sh/258bu9cn",
       "id": "19",
       "name": "component:data-person-score-card-001:metric:3:unit",
       "bbox": [
@@ -1139,7 +1139,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y1g3etgr",
+      "aid": "sh/y1cv2dwv",
       "id": "20",
       "name": "catalog-label:data-person-score-card-001",
       "bbox": [

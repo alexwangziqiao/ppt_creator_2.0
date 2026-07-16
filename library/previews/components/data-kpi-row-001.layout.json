@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/3ljol9",
-    "id": "3ljol9",
+    "aid": "sl/e7t3rg",
+    "id": "e7t3rg",
     "slide": 19,
-    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
+    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
+      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ryx03utc",
+      "aid": "sh/ojql8v69",
       "id": "1",
       "name": "component:data-kpi-row-001:title",
       "bbox": [
@@ -134,7 +134,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sz61czux",
+      "aid": "sh/nixkfq5o",
       "id": "2",
       "name": "component:data-kpi-row-001:subtitle",
       "bbox": [
@@ -201,7 +201,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/t0fi54bi",
+      "aid": "sh/2ho36lo3",
       "id": "3",
       "name": "component:data-kpi-row-001:metric:1:card",
       "bbox": [
@@ -219,7 +219,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/e1oje9c3",
+      "aid": "sh/xozml0nq",
       "id": "4",
       "name": "component:data-kpi-row-001:metric:1:label",
       "bbox": [
@@ -289,7 +289,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fmx07eto",
+      "aid": "sh/cnqlcf65",
       "id": "5",
       "name": "component:data-kpi-row-001:metric:1:value",
       "bbox": [
@@ -359,7 +359,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gn61gju9",
+      "aid": "sh/bmhkja50",
       "id": "6",
       "name": "component:data-kpi-row-001:metric:1:unit",
       "bbox": [
@@ -431,7 +431,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1ofi9obu",
+      "aid": "sh/al83a5of",
       "id": "7",
       "name": "component:data-kpi-row-001:metric:2:card",
       "bbox": [
@@ -449,7 +449,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2p8jitcz",
+      "aid": "sh/dsf29gnm",
       "id": "8",
       "name": "component:data-kpi-row-001:metric:2:label",
       "bbox": [
@@ -519,7 +519,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3qh0bytk",
+      "aid": "sh/sr6l0b61",
       "id": "9",
       "name": "component:data-kpi-row-001:metric:2:value",
       "bbox": [
@@ -589,7 +589,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nytwrmdw",
+      "aid": "sh/69szi5wf",
       "id": "10",
       "name": "component:data-kpi-row-001:metric:2:unit",
       "bbox": [
@@ -661,7 +661,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mxkvyhcb",
+      "aid": "sh/ru10bax0",
       "id": "11",
       "name": "component:data-kpi-row-001:metric:3:card",
       "bbox": [
@@ -679,7 +679,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/90betwv2",
+      "aid": "sh/sva1kfel",
       "id": "12",
       "name": "component:data-kpi-row-001:metric:3:label",
       "bbox": [
@@ -749,7 +749,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/oz2x0ruh",
+      "aid": "sh/twjidkv6",
       "id": "13",
       "name": "component:data-kpi-row-001:metric:3:value",
       "bbox": [
@@ -819,7 +819,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zutwnmd0",
+      "aid": "sh/exsjm5wb",
       "id": "14",
       "name": "component:data-kpi-row-001:metric:3:unit",
       "bbox": [
@@ -891,7 +891,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/etkvuhcf",
+      "aid": "sh/fy10fadw",
       "id": "15",
       "name": "component:data-kpi-row-001:metric:4:card",
       "bbox": [
@@ -909,7 +909,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1wbepcvq",
+      "aid": "sh/gzu1ofeh",
       "id": "16",
       "name": "component:data-kpi-row-001:metric:4:label",
       "bbox": [
@@ -979,7 +979,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/0v2dw7u5",
+      "aid": "sh/103ihkv2",
       "id": "17",
       "name": "component:data-kpi-row-001:metric:4:value",
       "bbox": [
@@ -1049,7 +1049,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jqdwz6d4",
+      "aid": "sh/21cjqpwn",
       "id": "18",
       "name": "component:data-kpi-row-001:metric:4:unit",
       "bbox": [
@@ -1121,7 +1121,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yp4f61cj",
+      "aid": "sh/32l0jud8",
       "id": "19",
       "name": "catalog-label:data-kpi-row-001",
       "bbox": [

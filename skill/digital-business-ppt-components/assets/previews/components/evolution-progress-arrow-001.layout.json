@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/j5alj3",
-    "id": "j5alj3",
+    "aid": "sl/aroybn",
+    "id": "aroybn",
     "slide": 14,
-    "layoutId": "df2370ca-7fba-4229-a333-b706dea2d659",
+    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "df2370ca-7fba-4229-a333-b706dea2d659",
+      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "346f4acd-aa93-4c59-bbdc-4ded1e192196",
+      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/rehkb6to",
+      "aid": "sh/ji1kjep8",
       "id": "1",
       "name": "component:evolution-progress-arrow-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/sfq14ra9",
+      "aid": "sh/4ja1cjqt",
       "id": "2",
       "name": "component:evolution-progress-arrow-001:connector:progress",
       "bbox": [
@@ -151,7 +151,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/tgz2dwbu",
+      "aid": "sh/5kj2lo7e",
       "id": "3",
       "name": "component:evolution-progress-arrow-001:connector:accent",
       "bbox": [
@@ -168,7 +168,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ipojehs7",
+      "aid": "sh/ud8j698r",
       "id": "4",
       "name": "component:evolution-progress-arrow-001:node:1:number",
       "bbox": [
@@ -238,7 +238,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jaxk7mts",
+      "aid": "sh/vehkfe9c",
       "id": "5",
       "name": "component:evolution-progress-arrow-001:node:1:stage-title:text",
       "bbox": [
@@ -307,7 +307,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4b61grad",
+      "aid": "sh/wfq18zqx",
       "id": "6",
       "name": "component:evolution-progress-arrow-001:node:2:number",
       "bbox": [
@@ -377,7 +377,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/5cf29wby",
+      "aid": "sh/hgz2h47i",
       "id": "7",
       "name": "component:evolution-progress-arrow-001:node:2:stage-title:text",
       "bbox": [
@@ -446,7 +446,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2l83alsb",
+      "aid": "sh/mpoj2p8v",
       "id": "8",
       "name": "component:evolution-progress-arrow-001:node:3:number",
       "bbox": [
@@ -516,7 +516,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/361kjqtw",
+      "aid": "sh/7axkbu90",
       "id": "9",
       "name": "component:evolution-progress-arrow-001:node:3:stage-title:text",
       "bbox": [
@@ -585,7 +585,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/f6xgva1s",
+      "aid": "sh/nup47it0",
       "id": "10",
       "name": "component:evolution-progress-arrow-001:node:4:number",
       "bbox": [
@@ -655,7 +655,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ulof2pk7",
+      "aid": "sh/mtgnydcv",
       "id": "11",
       "name": "component:evolution-progress-arrow-001:node:4:stage-title:text",
       "bbox": [
@@ -724,7 +724,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/h8zyxkjy",
+      "aid": "sh/9wrm9sb6",
       "id": "12",
       "name": "component:evolution-progress-arrow-001:progress-label",
       "bbox": [
@@ -793,7 +793,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/g7qx4f2d",
+      "aid": "sh/ovy50nal",
       "id": "13",
       "name": "catalog-label:evolution-progress-arrow-001",
       "bbox": [
