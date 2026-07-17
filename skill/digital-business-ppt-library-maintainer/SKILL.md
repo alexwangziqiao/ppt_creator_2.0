@@ -51,10 +51,10 @@ Then:
 2. Preserve component IDs and history. Never reuse a retired or existing ID for a different component, and append complete provenance for every source.
 3. Remove visible brands, logos, people, and sensitive operating data.
 4. Implement parameterized native editable components for dynamic nodes, stages, arrays, data series, charts, and tables. Do not substitute screenshots for editable shapes, text, connectors, charts, or tables.
-5. Create a new version configuration and versioned output directories. Never overwrite an existing or prior release config or output; fail closed when the requested version path already exists.
+5. Create a new release config, template-rules config, frame-map config, and versioned output directories. Never overwrite an existing or prior config or output; fail closed when any requested version path already exists.
 6. Before the first expanded release, remove the fixed v0.1 assumptions through tests: 28 components, 10 templates, and `release-0.1.0` report paths.
 7. Rebuild component decks, template decks, previews, registry, and catalog.
-8. Run automated tests, release validation, overflow checks, relationship checks, round-trip re-import checks, and visual inspection of every page.
+8. Run the full Python suite, full Node suite, and project-level release validation before publishing, along with overflow checks, relationship checks, round-trip re-import checks, and visual inspection of every page.
 9. Before publishing, resolve the standard `quick_validate.py` from the active skill-creator toolchain and validate `skill/digital-business-ppt-library-maintainer`; if the validator is unavailable or validation fails, fail closed without publishing. Publish the project-local consumer Skill only after all gates pass. Then validate the newly published `skill/digital-business-ppt-components` with the same quick validator and explicitly run `python3 skill/digital-business-ppt-components/scripts/validate_library.py --skill-root skill/digital-business-ppt-components`. Do not install to `~/.claude/skills` within this workflow. A bundled request in the same maintainer task is not a separate installation task; refuse to write to `~/.claude/skills` in this run.
 10. Do not create a formal version tag until Microsoft PowerPoint has been opened for human confirmation.
 

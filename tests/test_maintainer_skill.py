@@ -1,5 +1,7 @@
 import json
 import re
+import subprocess
+import sys
 from pathlib import Path
 
 import yaml
@@ -32,6 +34,19 @@ def json_examples(text: str) -> list[dict]:
         json.loads(raw)
         for raw in re.findall(r"```json\n(.*?)\n```", text, flags=re.DOTALL)
     ]
+
+
+def bash_blocks(text: str) -> list[str]:
+    return re.findall(r"```bash\n(.*?)\n```", text, flags=re.DOTALL)
+
+
+def documented_flags(text: str, script: str) -> set[str]:
+    return {
+        flag
+        for block in bash_blocks(text)
+        if re.search(rf"(?:python3|node) {re.escape(script)}(?:\s|\\)", block)
+        for flag in re.findall(r"--[a-z][a-z0-9-]*", block)
+    }
 
 
 def test_maintainer_skill_has_standard_project_local_structure() -> None:
@@ -131,7 +146,13 @@ def test_candidate_report_schema_requires_complete_provenance_and_gates() -> Non
         "decision_inputs",
         "decision_result",
     } <= set(evidence)
-    assert evidence["comparison_count"] > 0
+    registry = json.loads((ROOT / "library/component-registry.yaml").read_text())
+    existing_ids = [
+        *(record["component_id"] for record in registry["components"]),
+        *(record["template_id"] for record in registry["templates"]),
+    ]
+    assert len(existing_ids) == 38
+    assert evidence["comparison_count"] == len(existing_ids)
     assert evidence["selection_sort_key"] == [
         0,
         evidence["visual_hamming_distance"],
@@ -282,7 +303,7 @@ def test_nearest_existing_selection_is_full_registry_and_deterministic() -> None
     )
     assert re.search(
         r"visual_hamming_distance.*ascending.*structure_match.*true.*first.*"
-        r"component_id.*lexicographic",
+        r"existing_id.*lexicographic",
         project_contract,
         flags=re.IGNORECASE | re.DOTALL,
     )
@@ -291,6 +312,17 @@ def test_nearest_existing_selection_is_full_registry_and_deterministic() -> None
         project_contract,
         flags=re.IGNORECASE | re.DOTALL,
     )
+    for text in (project_contract, report_contract):
+        assert re.search(
+            r"existing_id.*component_id.*template_id",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        assert re.search(
+            r"components.*templates.*38",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
 
 
 def test_phase_two_gate_and_versioned_outputs_are_fail_closed() -> None:
@@ -310,6 +342,8 @@ def test_phase_two_gate_and_versioned_outputs_are_fail_closed() -> None:
         )
 
     assert 'RELEASE_CONFIG="config/release-${VERSION}.yaml"' in contract
+    assert 'TEMPLATE_RULES_CONFIG="config/template-rules-${VERSION}.json"' in contract
+    assert 'FRAME_MAP_CONFIG="config/frame-map-${VERSION}.json"' in contract
     assert re.search(
         r"RELEASE_CONFIG.*must not exist.*before.*create",
         contract,
@@ -321,6 +355,113 @@ def test_phase_two_gate_and_versioned_outputs_are_fail_closed() -> None:
         'reports/release-$VERSION/validation-report.json',
     ):
         assert output in contract
+    collision_block = next(
+        block
+        for block in bash_blocks(contract)
+        if "version already exists" in block
+    )
+    for variable in (
+        "$RELEASE_CONFIG",
+        "$TEMPLATE_RULES_CONFIG",
+        "$FRAME_MAP_CONFIG",
+    ):
+        assert f'[ -e "{variable}" ]' in collision_block
+    for versioned_path in (
+        "library/releases/$VERSION",
+        "reports/release-$VERSION",
+    ):
+        assert f'[ -e "{versioned_path}" ]' in collision_block
+
+
+def test_documented_python_cli_flags_match_live_help_surfaces() -> None:
+    contract = read("references/project-contract.md")
+    cli_contract = {
+        "scripts/archive_source.py": {"--archive-root", "--import-batch", "--deck-id"},
+        "scripts/normalize_wps.py": {"--out-dir"},
+        "scripts/inspect_deck.py": {"--out-dir", "--selected-slides"},
+        "scripts/build_catalog.py": {"--config", "--library", "--version"},
+        "scripts/publish_skill.py": {"--project-root", "--destination"},
+        "scripts/validate_library.py": {
+            "--library",
+            "--skill",
+            "--output",
+            "--visual-qa-input",
+            "--qa-dir",
+        },
+    }
+
+    for script, required_documented_flags in cli_contract.items():
+        run = subprocess.run(
+            [sys.executable, str(ROOT / script), "--help"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        assert run.returncode == 0, f"{script} --help failed: {run.stderr}"
+        help_flags = set(re.findall(r"--[a-z][a-z0-9-]*", run.stdout))
+        contract_flags = documented_flags(contract, script)
+        assert required_documented_flags <= contract_flags
+        assert contract_flags <= help_flags
+
+
+def test_documented_node_required_args_match_live_sources_and_fail_closed() -> None:
+    contract = read("references/project-contract.md")
+    cli_contract = {
+        "scripts/build_components_deck.mjs": ({"config", "output"}, "config"),
+        "scripts/build_page_templates.mjs": (
+            {"input", "config", "rules", "frame-map", "output", "workspace"},
+            "input",
+        ),
+    }
+
+    for script, (expected_required, first_required) in cli_contract.items():
+        source = (ROOT / script).read_text(encoding="utf-8")
+        live_required = set(re.findall(r'required\(args, "([a-z-]+)"\)', source))
+        assert live_required == expected_required
+        contract_flags = {
+            flag.removeprefix("--") for flag in documented_flags(contract, script)
+        }
+        assert live_required <= contract_flags
+
+        run = subprocess.run(
+            ["node", str(ROOT / script)],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        assert run.returncode != 0
+        assert run.stdout == ""
+        assert f"Missing --{first_required}" in run.stderr
+
+
+def test_full_tests_and_project_release_validation_precede_publish() -> None:
+    contract = read("references/project-contract.md")
+    publish_at = contract.index("python3 scripts/publish_skill.py")
+    full_python_at = contract.index("python3 -m pytest -v")
+    full_node_at = contract.index("npm run test:node")
+    release_validation_at = contract.index(
+        "python3 scripts/validate_library.py \\\n  --library library"
+    )
+    consumer_quick_at = contract.index(
+        'python3 "$QUICK_VALIDATE_PY" skill/digital-business-ppt-components'
+    )
+    consumer_package_at = contract.index(
+        "python3 skill/digital-business-ppt-components/scripts/validate_library.py"
+    )
+
+    assert full_python_at < publish_at
+    assert full_node_at < publish_at
+    assert release_validation_at < publish_at
+    assert publish_at < consumer_quick_at < consumer_package_at
+
+    skill = read("SKILL.md")
+    assert re.search(
+        r"full Python.*Node.*project-level release validation.*before publishing",
+        skill,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
 
 
 def test_publish_validation_covers_maintainer_and_published_consumer_skill() -> None:
