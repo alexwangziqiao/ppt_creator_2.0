@@ -48,7 +48,7 @@ reports/
 tests/
 ```
 
-Before Phase 1, retain the brief's exact status command and add a content-sensitive snapshot. The status output shows paths and states; the snapshot hashes the complete tracked diff bytes from `git diff --binary HEAD -- <formal paths>` plus every existing untracked file path and content returned by `git ls-files --others --exclude-standard -z -- <formal paths>`, so an untracked edit cannot pass unnoticed.
+Before Phase 1, retain the brief's exact status command and add a content-sensitive snapshot. The status output shows paths and states; the snapshot hashes the complete tracked diff bytes from `git diff --binary HEAD -- <formal paths>` plus every existing non-ignored untracked file path and content returned by `git ls-files --others --exclude-standard -z -- <formal paths>`. Ignored files are not covered by this snapshot; do not claim that they are. This gate protects tracked files and non-ignored untracked files in the formal paths.
 
 ```bash
 FORMAL_PATHS=(library components config src scripts skill reports tests)
@@ -148,14 +148,35 @@ MANIFEST_PATH="$(python3 scripts/archive_source.py "$SOURCE_PPTX" \
 ARCHIVE_DIR="${MANIFEST_PATH%/*}"
 ARCHIVED_PPTX="$ARCHIVE_DIR/original.pptx"
 NORMALIZED_PPTX="work/normalized/$DECK_ID/normalized.pptx"
+TEMPLATE_INPUT_PPTX="$ARCHIVED_PPTX"
 ```
 
-`inspect_deck.py` accepts only the archived `original.pptx` with its adjacent `source-manifest.json`; its hash and slide count gates depend on that pair. Normalize only when rendering and re-import require a compatibility working copy. Never overwrite the source or archived file, and do not pass `normalized.pptx` to `inspect_deck.py`:
+`inspect_deck.py` accepts only the archived `original.pptx` with its adjacent `source-manifest.json`; its hash and slide count gates depend on that pair. Normalize only when rendering and re-import require a compatibility working copy. Never overwrite the source or archived file, and do not pass `normalized.pptx` to `inspect_deck.py`. Keep `TEMPLATE_INPUT_PPTX` set to the archived original by default. Set `NEEDS_NORMALIZATION=1` only after recording a real compatibility failure. Only after `normalize_wps.py` actually generates a readable OOXML presentation and the verification below succeeds may the template input switch to `$NORMALIZED_PPTX`:
 
 ```bash
-python3 scripts/normalize_wps.py \
-  "$ARCHIVED_PPTX" \
-  --out-dir "work/normalized/$DECK_ID"
+NEEDS_NORMALIZATION="0"
+if [ "$NEEDS_NORMALIZATION" = "1" ]; then
+  python3 scripts/normalize_wps.py \
+    "$ARCHIVED_PPTX" \
+    --out-dir "work/normalized/$DECK_ID"
+
+  # Verify normalized.pptx exists and contains the required OOXML parts.
+  python3 - "$NORMALIZED_PPTX" <<'PY'
+from pathlib import Path
+import sys
+from zipfile import ZipFile
+
+path = Path(sys.argv[1])
+if not path.is_file() or path.stat().st_size == 0:
+    raise SystemExit("normalized PPTX was not generated")
+with ZipFile(path) as package:
+    names = set(package.namelist())
+    required = {"[Content_Types].xml", "ppt/presentation.xml"}
+    if not required.issubset(names):
+        raise SystemExit("normalized PPTX failed OOXML validation")
+PY
+  TEMPLATE_INPUT_PPTX="$NORMALIZED_PPTX"
+fi
 ```
 
 Scan every archived slide first. After the agent identifies a Phase 1 candidate shortlist, rerun the same archived original with `--selected-slides` to materialize that shortlist in `candidate-slides.json`; this flag does not constitute user selection or authorize Phase 2:
@@ -188,10 +209,25 @@ There is no repository CLI for candidate classification, rendering, contact shee
 1. Read every slide in `deck-inventory.json`. Use titles, text runs, object counts, bounds, parts, blockers, and editability to assign candidate slides to `architecture-relations`, `process-evolution`, or `data-operations`; then materialize the shortlist as `candidate-slides.json` with the archived-only command above.
 2. Render the shortlisted slide numbers with an actual available presentation renderer. Use `normalized.pptx` only if compatibility requires it; otherwise render the archived original. Save actual rendered slide PNG files, one per candidate, below `work/qa/$DECK_ID/slides/`, and record the exact renderer, version, input file, and invocation in the report. A placeholder, copied registry preview, or fabricated path is not evidence.
 3. Compose the contact sheet at `work/qa/$DECK_ID/contact-sheet.png` from those actual rendered PNG files in candidate order. Verify visually that every shortlisted slide appears once, its label is readable, and the sheet opens successfully.
-4. Read `candidate-slides.json` and `library/component-registry.yaml`. For each candidate, create a comparable bounds/layout record, compute `structural_fingerprint`, compute the preview's `difference_hash`, compare with registry records using `hamming_distance`, and call `dedupe_decision` from `ppt_components.registry`. Apply the implemented thresholds exactly: matching structure plus distance `0..6` is `merge-variant`; any distance `7..12` is `review`; distance `>=13`, or a structural mismatch at `0..6`, is `new`. Keep both structural fingerprints, both visual fingerprints, structure match, distance, the exact decision inputs, and the result under `dedupe_evidence`; the result must equal top-level `dedupe_decision`. Do not substitute visual judgment for the API result.
+4. Read `candidate-slides.json` and `library/component-registry.yaml`. For each candidate, create a comparable bounds/layout record, compute `structural_fingerprint`, compute the preview's `difference_hash`, and compare against **every registry record** using `hamming_distance` and `dedupe_decision` from `ppt_components.registry`. Partial or early-exit comparison is invalid. Apply the implemented thresholds exactly: matching structure plus distance `0..6` is `merge-variant`; any distance `7..12` is `review`; distance `>=13`, or a structural mismatch at `0..6`, is `new`. For each comparison, construct `selection_sort_key` as `[decision_risk_rank, visual_hamming_distance, structure_rank, component_id]`, where decision risk ranks are `merge-variant = 0`, `review = 1`, `new = 2`; visual_hamming_distance sorts ascending; structure_match `true` sorts first (`0`, then `1` for false); and component_id sorts lexicographically ascending. Sort all comparison records by `selection_sort_key` and use the first as `nearest_existing_id`. This final component-ID tie-break makes selection deterministic. Record `comparison_count` equal to the full registry record count, the winning `selection_sort_key`, and a `nearest_selection_rationale` that states the ordering and winning values. Keep both structural fingerprints, both visual fingerprints, structure match, distance, exact decision inputs, and result under `dedupe_evidence`; the result must equal top-level `dedupe_decision`. If a registry record cannot be compared, fail closed instead of reporting a partial nearest result. Do not substitute visual judgment for the API result.
 5. Agent-author the human-facing `work/inspection/$DECK_ID/candidate-report.md` and machine-readable `work/inspection/$DECK_ID/candidate-report.json` from the candidate report contract. Derive both from the immutable CLI shortlist; do not modify `candidate-slides.json`. Every report record must join the archived manifest provenance, classification, actual preview path, registry evidence, editability, and pending selection state. Run both formal-directory comparisons before setting the formal gate and presenting cards.
 
-After the Phase 2 gate, build native editable component and template decks into the new version directory:
+## Phase 2 authorization and version boundary
+
+Phase 2 requires **explicit selection AND explicit continue**. Candidate IDs or source pages alone are insufficient, and “continue” without a non-empty explicit selection is insufficient.
+
+Create a new version configuration and new versioned outputs. Never overwrite an existing or prior release config. `RELEASE_CONFIG` must not exist before you create it; if it exists, stop and choose a genuinely new version with the user. Apply the same fail-closed check to `library/releases/$VERSION` and `reports/release-$VERSION` before writing:
+
+```bash
+if [ -e "$RELEASE_CONFIG" ] || \
+   [ -e "library/releases/$VERSION" ] || \
+   [ -e "reports/release-$VERSION" ]; then
+  echo "version already exists; refusing to overwrite prior config or outputs" >&2
+  exit 1
+fi
+```
+
+After that gate, build native editable component and template decks into the new version directory:
 
 ```bash
 node scripts/build_components_deck.mjs \
@@ -200,7 +236,7 @@ node scripts/build_components_deck.mjs \
   --preview-dir "library/releases/$VERSION/previews/components"
 
 node scripts/build_page_templates.mjs \
-  --input "$NORMALIZED_PPTX" \
+  --input "$TEMPLATE_INPUT_PPTX" \
   --config "$RELEASE_CONFIG" \
   --rules "config/template-rules-${VERSION}.json" \
   --frame-map "config/frame-map-${VERSION}.json" \
@@ -219,6 +255,16 @@ python3 scripts/build_catalog.py \
   --version "$VERSION"
 ```
 
+Before publishing, resolve `QUICK_VALIDATE_PY` from the standard `quick_validate.py` bundled with the **active skill-creator toolchain**; do not hardcode a checkout, worktree, username, or personal runtime path. If that validator is unavailable or the project-local maintainer Skill fails validation, fail closed and do not publish, tag, install, or synchronize:
+
+```bash
+if [ -z "${QUICK_VALIDATE_PY:-}" ] || [ ! -f "$QUICK_VALIDATE_PY" ]; then
+  echo "active skill-creator quick_validate.py unavailable; fail closed" >&2
+  exit 1
+fi
+python3 "$QUICK_VALIDATE_PY" skill/digital-business-ppt-library-maintainer
+```
+
 Publish the consumer Skill only after validation passes. Keep the destination project-local:
 
 ```bash
@@ -226,6 +272,15 @@ python3 scripts/publish_skill.py \
   --project-root "$PROJECT_ROOT" \
   --destination "$PROJECT_ROOT/skill/digital-business-ppt-components"
 ```
+
+After publishing, validate the newly published project-local consumer Skill explicitly with the already resolved standard validator, then run its packaged validator:
+
+```bash
+python3 "$QUICK_VALIDATE_PY" skill/digital-business-ppt-components
+python3 skill/digital-business-ppt-components/scripts/validate_library.py --skill-root skill/digital-business-ppt-components
+```
+
+All three validation commands must pass against their project-local directories.
 
 Run focused and full tests with a Python 3.11+ environment, followed by the Node suite:
 

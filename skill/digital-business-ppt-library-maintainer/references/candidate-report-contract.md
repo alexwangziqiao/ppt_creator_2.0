@@ -52,6 +52,9 @@ Every candidate in a category array must contain the complete record below:
     "candidate_visual_fingerprint": "0123456789abcdef",
     "nearest_existing_visual_fingerprint": "0123456789abcdee",
     "visual_hamming_distance": 1,
+    "comparison_count": 28,
+    "selection_sort_key": [0, 1, 0, "relation-example-001"],
+    "nearest_selection_rationale": "full registry; sorted by decision risk, visual distance, structure match, then component_id",
     "decision_inputs": {
       "candidate_structural_fingerprint": "v2|shape:3|sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "nearest_existing_structural_fingerprint": "v2|shape:3|sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
@@ -74,9 +77,11 @@ Keep `candidate_id` stable between Phase 1 selection and Phase 2 implementation.
 
 Choose `editability` truthfully. When a page cannot be safely reconstructed as native editable content, use `visual-reference-only` or the applicable lower-editability value; do not silently flatten it.
 
-Choose `dedupe_decision` from `new`, `merge-variant`, or `review` only after comparing both structure and rendered visual fingerprints with the existing registry. Use `review` when evidence is inconclusive. Populate `nearest_existing_id` when a nearest item exists.
+Choose `dedupe_decision` from `new`, `merge-variant`, or `review` only after comparing both structure and rendered visual fingerprints with every registry record in the full registry. Use `review` when evidence is inconclusive. Populate `nearest_existing_id` from the deterministic selection below when the registry is non-empty. Do not stop at the first close match.
 
-The canonical `dedupe_evidence` record must retain the candidate and nearest-existing structural fingerprints, the candidate and nearest-existing 16-character visual fingerprints, the derived `structure_match`, and `visual_hamming_distance`. Its `decision_inputs` must exactly repeat the two structural fingerprints and visual distance passed to `dedupe_decision`; `decision_result` must exactly equal the candidate's top-level `dedupe_decision`. This makes the decision replayable instead of retaining only a conclusion.
+For every comparison, use the stable `selection_sort_key` `[decision_risk_rank, visual_hamming_distance, structure_rank, component_id]`: rank `merge-variant` as `0`, `review` as `1`, and `new` as `2`; sort distance ascending; sort `structure_match: true` first as `0` and false as `1`; sort `component_id` lexicographically ascending. Sort every comparison by that key and select the first record as `nearest_existing_id`. Set `comparison_count` to the entire registry record count. Retain the winning key in `selection_sort_key` and explain the ordering and winning values in `nearest_selection_rationale`. If any registry record lacks comparable evidence, fail closed rather than emitting a partial canonical report.
+
+The canonical `dedupe_evidence` record must also retain the candidate and nearest-existing structural fingerprints, the candidate and nearest-existing 16-character visual fingerprints, the derived `structure_match`, and `visual_hamming_distance`. Its `decision_inputs` must exactly repeat the two structural fingerprints and visual distance passed to `dedupe_decision`; `decision_result` must exactly equal the candidate's top-level `dedupe_decision`. Together with `comparison_count`, `selection_sort_key`, and `nearest_selection_rationale`, this makes both the decision and nearest selection replayable instead of retaining only a conclusion.
 
 ## User-facing provenance cards
 

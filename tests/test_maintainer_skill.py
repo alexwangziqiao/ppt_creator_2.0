@@ -125,9 +125,19 @@ def test_candidate_report_schema_requires_complete_provenance_and_gates() -> Non
         "candidate_visual_fingerprint",
         "nearest_existing_visual_fingerprint",
         "visual_hamming_distance",
+        "comparison_count",
+        "selection_sort_key",
+        "nearest_selection_rationale",
         "decision_inputs",
         "decision_result",
     } <= set(evidence)
+    assert evidence["comparison_count"] > 0
+    assert evidence["selection_sort_key"] == [
+        0,
+        evidence["visual_hamming_distance"],
+        0,
+        candidate["nearest_existing_id"],
+    ]
     assert evidence["decision_inputs"] == {
         "candidate_structural_fingerprint": evidence[
             "candidate_structural_fingerprint"
@@ -180,7 +190,12 @@ def test_formal_gate_keeps_status_and_adds_content_sensitive_snapshot() -> None:
     assert "FORMAL_SNAPSHOT_BEFORE" in text and "FORMAL_SNAPSHOT_AFTER" in text
     assert 'mkdir -p "$(dirname "$FORMAL_STATUS_BEFORE")"' in text
     assert re.search(
-        r"tracked diff.*untracked.*path.*content",
+        r"tracked diff.*non-ignored untracked.*path.*content",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert re.search(
+        r"ignored files.*not covered",
         text,
         flags=re.IGNORECASE | re.DOTALL,
     )
@@ -204,7 +219,15 @@ def test_archived_original_is_scanned_and_normalized_copy_is_render_only() -> No
     assert "normalized.pptx" in text
     assert "rendering and re-import" in text
     assert "work/normalized/$DECK_ID/source.pptx" not in text
-    assert '--input "$NORMALIZED_PPTX"' in text
+    assert 'TEMPLATE_INPUT_PPTX="$ARCHIVED_PPTX"' in text
+    assert re.search(
+        r"normalize_wps\.py.*?verify.*?normalized\.pptx.*?"
+        r'TEMPLATE_INPUT_PPTX="\$NORMALIZED_PPTX"',
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert '--input "$TEMPLATE_INPUT_PPTX"' in text
+    assert '--input "$NORMALIZED_PPTX"' not in text
 
 
 def test_phase_one_separates_existing_cli_from_agent_composition() -> None:
@@ -236,6 +259,90 @@ def test_phase_one_separates_existing_cli_from_agent_composition() -> None:
         flags=re.IGNORECASE | re.DOTALL,
     )
     assert "placeholder" in text.casefold()
+
+
+def test_nearest_existing_selection_is_full_registry_and_deterministic() -> None:
+    project_contract = read("references/project-contract.md")
+    report_contract = read("references/candidate-report-contract.md")
+
+    for text in (project_contract, report_contract):
+        assert re.search(
+            r"every registry record|entire registry|full registry",
+            text,
+            flags=re.IGNORECASE,
+        )
+        assert "comparison_count" in text
+        assert "selection_sort_key" in text
+        assert "nearest_selection_rationale" in text
+
+    assert re.search(
+        r"merge-variant.*0.*review.*1.*new.*2",
+        project_contract,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert re.search(
+        r"visual_hamming_distance.*ascending.*structure_match.*true.*first.*"
+        r"component_id.*lexicographic",
+        project_contract,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert re.search(
+        r"sort.*selection_sort_key.*first.*nearest_existing_id",
+        project_contract,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+
+
+def test_phase_two_gate_and_versioned_outputs_are_fail_closed() -> None:
+    skill = read("SKILL.md")
+    contract = read("references/project-contract.md")
+
+    for text in (skill, contract):
+        assert re.search(
+            r"explicit selection.*AND.*explicit.*continue",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        assert re.search(
+            r"must not overwrite|never overwrite.*(?:existing|prior).*config",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+
+    assert 'RELEASE_CONFIG="config/release-${VERSION}.yaml"' in contract
+    assert re.search(
+        r"RELEASE_CONFIG.*must not exist.*before.*create",
+        contract,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    for output in (
+        'library/releases/$VERSION/editable-components.pptx',
+        'library/releases/$VERSION/page-templates.pptx',
+        'reports/release-$VERSION/validation-report.json',
+    ):
+        assert output in contract
+
+
+def test_publish_validation_covers_maintainer_and_published_consumer_skill() -> None:
+    skill = read("SKILL.md")
+    contract = read("references/project-contract.md")
+
+    for text in (skill, contract):
+        assert "skill/digital-business-ppt-library-maintainer" in text
+        assert "quick_validate.py" in text
+        assert re.search(
+            r"quick_validate.*unavailable.*fail closed|"
+            r"fail closed.*quick_validate.*unavailable",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        assert (
+            "python3 skill/digital-business-ppt-components/scripts/validate_library.py "
+            "--skill-root skill/digital-business-ppt-components"
+        ) in text
+
+    assert 'python3 scripts/publish_skill.py \\\n  --project-root "$PROJECT_ROOT" \\\n  --destination "$PROJECT_ROOT/skill/digital-business-ppt-components"' in contract
+    assert "/Users/alexwang/" not in contract
 
 
 def test_project_contract_requires_existing_repository_and_no_install() -> None:
