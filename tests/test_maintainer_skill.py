@@ -117,8 +117,30 @@ def test_candidate_report_schema_requires_complete_provenance_and_gates() -> Non
         "selection_status",
     }
     assert required_candidate_fields <= set(candidate)
-    assert {"structure_match", "visual_hamming_distance"} <= set(
-        candidate["dedupe_evidence"]
+    evidence = candidate["dedupe_evidence"]
+    assert {
+        "candidate_structural_fingerprint",
+        "nearest_existing_structural_fingerprint",
+        "structure_match",
+        "candidate_visual_fingerprint",
+        "nearest_existing_visual_fingerprint",
+        "visual_hamming_distance",
+        "decision_inputs",
+        "decision_result",
+    } <= set(evidence)
+    assert evidence["decision_inputs"] == {
+        "candidate_structural_fingerprint": evidence[
+            "candidate_structural_fingerprint"
+        ],
+        "nearest_existing_structural_fingerprint": evidence[
+            "nearest_existing_structural_fingerprint"
+        ],
+        "visual_hamming_distance": evidence["visual_hamming_distance"],
+    }
+    assert evidence["decision_result"] == candidate["dedupe_decision"]
+    assert re.fullmatch(r"[0-9a-f]{16}", evidence["candidate_visual_fingerprint"])
+    assert re.fullmatch(
+        r"[0-9a-f]{16}", evidence["nearest_existing_visual_fingerprint"]
     )
     assert "contact sheet" in text.casefold()
     assert re.search(
@@ -126,6 +148,24 @@ def test_candidate_report_schema_requires_complete_provenance_and_gates() -> Non
         text,
         flags=re.IGNORECASE | re.DOTALL,
     )
+
+
+def test_candidate_report_does_not_overwrite_cli_shortlist_evidence() -> None:
+    report_contract = read("references/candidate-report-contract.md")
+    project_contract = read("references/project-contract.md")
+    skill = read("SKILL.md")
+
+    assert "work/inspection/<deck-id>/candidate-report.md" in report_contract
+    assert "work/inspection/<deck-id>/candidate-report.json" in report_contract
+    assert re.search(r"candidate-report\.md.*human-facing", report_contract)
+    assert re.search(r"candidate-report\.json.*machine-readable", report_contract)
+    for text in (report_contract, project_contract, skill):
+        assert "candidate-slides.json" in text
+        assert re.search(
+            r"candidate-slides\.json.*immutable.*CLI.*evidence.*input.*never overwrite",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
 
 
 def test_formal_gate_keeps_status_and_adds_content_sensitive_snapshot() -> None:

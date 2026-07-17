@@ -1,6 +1,8 @@
 # Candidate report contract
 
-Write Phase 1 results to `work/inspection/<deck-id>/candidate-report.md` with a machine-readable companion at `work/inspection/<deck-id>/candidate-slides.json`. The report is a selection interface and an audit record, not merely a visual shortlist.
+Write Phase 1 results to `work/inspection/<deck-id>/candidate-report.md` and `work/inspection/<deck-id>/candidate-report.json`. `candidate-report.md` is human-facing; `candidate-report.json` is machine-readable and contains the report envelope and complete candidate records below. The report is a selection interface and an audit record, not merely a visual shortlist.
+
+`candidate-slides.json` is immutable CLI evidence and input; never overwrite it. It remains the exact shortlist emitted by `inspect_deck.py`, while both report files are derived from it and the other Phase 1 evidence.
 
 ## Report envelope
 
@@ -41,11 +43,21 @@ Every candidate in a category array must contain the complete record below:
   "source_file_hash": "64-character-sha256",
   "import_batch": "YYYY-MM-DD",
   "editability": "native-editable|partially-editable|image-only|visual-reference-only",
-  "dedupe_decision": "new|merge-variant|review",
-  "nearest_existing_id": "existing-id-or-empty",
+  "dedupe_decision": "merge-variant",
+  "nearest_existing_id": "relation-example-001",
   "dedupe_evidence": {
+    "candidate_structural_fingerprint": "v2|shape:3|sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "nearest_existing_structural_fingerprint": "v2|shape:3|sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
     "structure_match": true,
-    "visual_hamming_distance": 0
+    "candidate_visual_fingerprint": "0123456789abcdef",
+    "nearest_existing_visual_fingerprint": "0123456789abcdee",
+    "visual_hamming_distance": 1,
+    "decision_inputs": {
+      "candidate_structural_fingerprint": "v2|shape:3|sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "nearest_existing_structural_fingerprint": "v2|shape:3|sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "visual_hamming_distance": 1
+    },
+    "decision_result": "merge-variant"
   },
   "preview_path": "work/qa/<deck-id>/slides/slide-008.png",
   "selection_status": "pending"
@@ -62,7 +74,9 @@ Keep `candidate_id` stable between Phase 1 selection and Phase 2 implementation.
 
 Choose `editability` truthfully. When a page cannot be safely reconstructed as native editable content, use `visual-reference-only` or the applicable lower-editability value; do not silently flatten it.
 
-Choose `dedupe_decision` only after comparing both structure and rendered visual fingerprints with the existing registry. Use `review` when evidence is inconclusive. Populate `nearest_existing_id` when a nearest item exists, and retain auditable values under `dedupe_evidence`.
+Choose `dedupe_decision` from `new`, `merge-variant`, or `review` only after comparing both structure and rendered visual fingerprints with the existing registry. Use `review` when evidence is inconclusive. Populate `nearest_existing_id` when a nearest item exists.
+
+The canonical `dedupe_evidence` record must retain the candidate and nearest-existing structural fingerprints, the candidate and nearest-existing 16-character visual fingerprints, the derived `structure_match`, and `visual_hamming_distance`. Its `decision_inputs` must exactly repeat the two structural fingerprints and visual distance passed to `dedupe_decision`; `decision_result` must exactly equal the candidate's top-level `dedupe_decision`. This makes the decision replayable instead of retaining only a conclusion.
 
 ## User-facing provenance cards
 

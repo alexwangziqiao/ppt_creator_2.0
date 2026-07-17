@@ -31,10 +31,10 @@ Perform every step in order:
 2. Validate the source and archive it by content hash without modifying the original.
 3. Run `inspect_deck.py` only on the archived `original.pptx` beside its `source-manifest.json`; scan every slide, including shapes, pictures, charts, connectors, SmartArt, and embedded objects.
 4. Create `normalized.pptx` only when compatibility requires a working copy. Use it only for rendering or re-import checks, never as `inspect_deck.py` input or the source of record.
-5. Use the inspection JSON to classify candidates under all three categories: `architecture-relations`, `process-evolution`, and `data-operations`.
+5. Use `deck-inventory.json` and the CLI-owned `candidate-slides.json` to classify candidates under all three categories: `architecture-relations`, `process-evolution`, and `data-operations`. `candidate-slides.json` is immutable CLI evidence and input; never overwrite it.
 6. Use an actual available presentation renderer to create one real preview per candidate, then compose a contact sheet from those previews. Do not invent a repository CLI or use placeholders.
 7. Read the existing registry and use its registry APIs and thresholds to compare structural and visual fingerprints; record `new`, `merge-variant`, or `review` with evidence.
-8. Write the candidate report using the complete provenance contract.
+8. Write human-facing `candidate-report.md` and machine-readable `candidate-report.json` using the complete provenance and dedupe contract; never use `candidate-slides.json` as the report output.
 9. Compare both the formal-directory status and the content-sensitive snapshot against their captured baselines. If either differs, STOP and report the diff.
 10. Present provenance-complete candidate cards to the user.
 11. **STOP.** Wait for explicit selection and a separate instruction to continue.
@@ -78,6 +78,7 @@ If any release gate fails, preserve working evidence, stop publication, and repo
 
 - Treating “scan first” as permission to edit the library. It authorizes Phase 1 only.
 - Showing attractive previews without source deck, filename, page, editability, and dedupe evidence. Use the complete candidate report contract.
+- Overwriting `candidate-slides.json` with the full report. Preserve it as immutable CLI evidence and write `candidate-report.json` separately.
 - Passing a normalized copy to `inspect_deck.py` or using it as the source of record. Scan only the archived original and label the rendering/re-import copy.
 - Reusing an old ID or overwriting a prior release configuration. Keep stable identities and append history.
 - Flattening content because native reconstruction takes longer. Mark limitations explicitly and keep editability truthful.
