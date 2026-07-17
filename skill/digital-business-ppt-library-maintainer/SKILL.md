@@ -60,6 +60,8 @@ Then:
 
 If any release gate fails, preserve working evidence, stop publication, and report the failure without installation or synchronization.
 
+**Installation-pressure response contract:** state both actions explicitly: complete and validate the project-local package; refuse installation during the active task and require a new, separately scoped task afterward.
+
 ## Quick reference
 
 | Situation | Required action |

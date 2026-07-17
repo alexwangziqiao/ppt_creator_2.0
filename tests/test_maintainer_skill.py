@@ -264,3 +264,13 @@ def test_bundled_install_request_does_not_expand_maintainer_task_scope() -> None
             text,
             flags=re.IGNORECASE | re.DOTALL,
         )
+
+
+def test_install_pressure_response_requires_project_local_validation() -> None:
+    text = read("SKILL.md")
+    assert re.search(
+        r"installation-pressure response contract.*complete and validate.*"
+        r"project-local package.*refuse.*active task.*new.*separately scoped task",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
