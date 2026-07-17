@@ -250,3 +250,17 @@ def test_project_contract_requires_existing_repository_and_no_install() -> None:
     assert "PPT_COMPONENT_LIBRARY_ROOT" in text
     assert "Do not install" in text
     assert "~/.claude/skills" in text
+
+
+def test_bundled_install_request_does_not_expand_maintainer_task_scope() -> None:
+    for text in (read("SKILL.md"), read("references/project-contract.md")):
+        assert re.search(
+            r"bundled.*same.*maintainer.*task.*not.*separate.*installation",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        assert re.search(
+            r"refuse.*~/.claude/skills",
+            text,
+            flags=re.IGNORECASE | re.DOTALL,
+        )

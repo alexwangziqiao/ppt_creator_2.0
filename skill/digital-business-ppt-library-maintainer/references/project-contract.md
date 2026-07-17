@@ -256,4 +256,4 @@ Before the first expanded release, use test-driven changes to remove every fixed
 
 Write failing tests for variable component counts, variable template counts, and version-specific validation output before changing production code. Rebuild and run the complete test and release-validation suites afterward.
 
-Do not install to ~/.claude/skills unless the user separately requests installation.
+Do not install to `~/.claude/skills` in this workflow. A bundled request in the same maintainer task is not a separate installation task; refuse to write to `~/.claude/skills` in this run. Personal installation requires a new, separately scoped task after the maintainer task finishes.

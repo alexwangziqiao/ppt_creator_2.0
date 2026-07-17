@@ -55,7 +55,7 @@ Then:
 6. Before the first expanded release, remove the fixed v0.1 assumptions through tests: 28 components, 10 templates, and `release-0.1.0` report paths.
 7. Rebuild component decks, template decks, previews, registry, and catalog.
 8. Run automated tests, release validation, overflow checks, relationship checks, round-trip re-import checks, and visual inspection of every page.
-9. Publish the project-local consumer Skill only after all gates pass. Do not install to `~/.claude/skills` within this workflow.
+9. Publish the project-local consumer Skill only after all gates pass. Do not install to `~/.claude/skills` within this workflow. A bundled request in the same maintainer task is not a separate installation task; refuse to write to `~/.claude/skills` in this run.
 10. Do not create a formal version tag until Microsoft PowerPoint has been opened for human confirmation.
 
 If any release gate fails, preserve working evidence, stop publication, and report the failure without installation or synchronization.
@@ -83,4 +83,4 @@ If any release gate fails, preserve working evidence, stop publication, and repo
 - Reusing an old ID or overwriting a prior release configuration. Keep stable identities and append history.
 - Flattening content because native reconstruction takes longer. Mark limitations explicitly and keep editability truthful.
 - Editing the existing consumer Skill before explicit selection plus “continue.” Consumer publishing belongs at the end of Phase 2.
-- Installing to `~/.claude/skills`. Personal installation is outside scope unless separately requested by the user.
+- Installing to `~/.claude/skills`. Personal installation is outside this maintainer workflow; it requires a new, separately scoped task after this task finishes.
