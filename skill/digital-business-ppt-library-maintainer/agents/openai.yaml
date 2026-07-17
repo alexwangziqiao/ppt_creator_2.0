@@ -1,4 +1,4 @@
 interface:
   display_name: "PPT 组件库维护"
-  short_description: "导入、筛选、查重并安全发布可复用 PPT 组件"
+  short_description: "导入、筛选、查重并安全发布高质量可复用 PPT 组件"
   default_prompt: "Use $digital-business-ppt-library-maintainer to scan a new PPTX and stop for my component selection."

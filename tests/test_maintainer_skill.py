@@ -1,3 +1,5 @@
+import json
+import re
 from pathlib import Path
 
 import yaml
@@ -9,6 +11,27 @@ SKILL = ROOT / "skill" / "digital-business-ppt-library-maintainer"
 
 def read(relative: str) -> str:
     return (SKILL / relative).read_text(encoding="utf-8")
+
+
+def fenced_text_after(text: str, lead_in: str) -> set[str]:
+    match = re.search(
+        rf"{re.escape(lead_in)}\s*```text\n(?P<body>.*?)\n```",
+        text,
+        flags=re.DOTALL,
+    )
+    assert match is not None, f"missing fenced text block after {lead_in!r}"
+    return {
+        line.strip()
+        for line in match.group("body").splitlines()
+        if line.strip()
+    }
+
+
+def json_examples(text: str) -> list[dict]:
+    return [
+        json.loads(raw)
+        for raw in re.findall(r"```json\n(.*?)\n```", text, flags=re.DOTALL)
+    ]
 
 
 def test_maintainer_skill_has_standard_project_local_structure() -> None:
@@ -29,34 +52,159 @@ def test_skill_frontmatter_and_trigger_are_portable() -> None:
     assert len(body.splitlines()) < 500
 
 
-def test_phase_one_is_fail_closed_before_selection() -> None:
-    skill = read("SKILL.md")
-    for phrase in ("Phase 1", "STOP", "explicit selection", "formal-directory baseline"):
-        assert phrase in skill
+def test_openai_interface_metadata_is_valid_and_invokes_the_skill() -> None:
+    interface = yaml.safe_load(read("agents/openai.yaml"))["interface"]
+    short_description = interface["short_description"]
+    assert isinstance(short_description, str)
+    assert 25 <= len(short_description) <= 64
+    assert "$digital-business-ppt-library-maintainer" in interface["default_prompt"]
+
+
+def test_phase_one_parses_exact_allowed_and_forbidden_write_sets() -> None:
     contract = read("references/project-contract.md")
-    for path in (
-        "source-decks/", "work/", ".superpowers/", "library/", "components/",
-        "config/", "src/", "scripts/", "skill/", "reports/", "tests/",
-    ):
-        assert path in contract
+    allowed = fenced_text_after(contract, "Phase 1 may write only within:")
+    forbidden = fenced_text_after(
+        contract, "Phase 1 must not write within these formal directories:"
+    )
+
+    assert allowed == {"source-decks/", "work/", ".superpowers/"}
+    assert forbidden == {
+        "library/",
+        "components/",
+        "config/",
+        "src/",
+        "scripts/",
+        "skill/",
+        "reports/",
+        "tests/",
+    }
+    assert allowed.isdisjoint(forbidden)
+
+    skill = read("SKILL.md")
+    for phrase in ("Phase 1", "STOP", "explicit selection", "formal-directory"):
+        assert phrase in skill
 
 
-def test_candidate_report_requires_provenance_category_and_dedupe() -> None:
+def test_candidate_report_schema_requires_complete_provenance_and_gates() -> None:
     text = read("references/candidate-report-contract.md")
-    for field in (
-        "candidate_id", "category", "source_deck_title", "source_filename",
-        "source_slide_number", "source_slide_title", "editability", "dedupe_decision",
+    examples = json_examples(text)
+    envelope = next(example for example in examples if "categories" in example)
+    candidate = next(example for example in examples if "candidate_id" in example)
+
+    assert set(envelope["categories"]) == {
+        "architecture-relations",
+        "process-evolution",
+        "data-operations",
+    }
+    assert {"contact_sheet_path", "formal_directories_unchanged"} <= set(envelope)
+    assert envelope["formal_directories_unchanged"] is True
+
+    required_candidate_fields = {
+        "candidate_id",
+        "category",
+        "name_zh",
+        "source_deck_title",
+        "source_filename",
+        "source_slide_number",
+        "source_slide_title",
+        "source_file_hash",
+        "import_batch",
+        "editability",
+        "dedupe_decision",
+        "nearest_existing_id",
+        "dedupe_evidence",
+        "preview_path",
+        "selection_status",
+    }
+    assert required_candidate_fields <= set(candidate)
+    assert {"structure_match", "visual_hamming_distance"} <= set(
+        candidate["dedupe_evidence"]
+    )
+    assert "contact sheet" in text.casefold()
+    assert re.search(
+        r"formal_directories_unchanged.*only.*status.*snapshot.*match",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+
+
+def test_formal_gate_keeps_status_and_adds_content_sensitive_snapshot() -> None:
+    text = read("references/project-contract.md")
+    assert (
+        "git status --porcelain=v1 --untracked-files=all -- \\\n"
+        "  library components config src scripts skill reports tests"
+    ) in text
+    assert "git diff --binary HEAD" in text
+    assert "git ls-files --others --exclude-standard -z" in text
+    assert "FORMAL_STATUS_BEFORE" in text and "FORMAL_STATUS_AFTER" in text
+    assert "FORMAL_SNAPSHOT_BEFORE" in text and "FORMAL_SNAPSHOT_AFTER" in text
+    assert 'mkdir -p "$(dirname "$FORMAL_STATUS_BEFORE")"' in text
+    assert re.search(
+        r"tracked diff.*untracked.*path.*content",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert re.search(
+        r"formal_directories_unchanged.*true.*both.*status.*snapshot.*identical",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+
+
+def test_archived_original_is_scanned_and_normalized_copy_is_render_only() -> None:
+    text = read("references/project-contract.md")
+    assert 'ARCHIVED_PPTX="$ARCHIVE_DIR/original.pptx"' in text
+    assert 'NORMALIZED_PPTX="work/normalized/$DECK_ID/normalized.pptx"' in text
+    inspect_inputs = re.findall(
+        r"python3 scripts/inspect_deck\.py \\\n\s+\"([^\"]+)\"", text
+    )
+    assert inspect_inputs
+    assert set(inspect_inputs) == {"$ARCHIVED_PPTX"}
+    assert "adjacent `source-manifest.json`" in text
+    assert "normalized.pptx" in text
+    assert "rendering and re-import" in text
+    assert "work/normalized/$DECK_ID/source.pptx" not in text
+    assert '--input "$NORMALIZED_PPTX"' in text
+
+
+def test_phase_one_separates_existing_cli_from_agent_composition() -> None:
+    text = read("references/project-contract.md")
+    for artifact in (
+        "deck-inventory.json",
+        "candidate-slides.json",
+        "library/component-registry.yaml",
     ):
-        assert field in text
-    for category in ("architecture-relations", "process-evolution", "data-operations"):
-        assert category in text
+        assert artifact in text
+    for cli in ("archive_source.py", "normalize_wps.py", "inspect_deck.py"):
+        assert cli in text
+    for registry_api in (
+        "structural_fingerprint",
+        "difference_hash",
+        "hamming_distance",
+        "dedupe_decision",
+    ):
+        assert registry_api in text
+    assert "0..6" in text and "7..12" in text and ">=13" in text
+    assert re.search(
+        r"no repository CLI.*classification.*render.*contact sheet.*dedup.*report",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert re.search(
+        r"actual rendered.*PNG.*one per candidate.*contact sheet",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    assert "placeholder" in text.casefold()
 
 
 def test_project_contract_requires_existing_repository_and_no_install() -> None:
     text = read("references/project-contract.md")
     for marker in (
-        "scripts/archive_source.py", "src/ppt_components/",
-        "library/component-registry.yaml", "skill/digital-business-ppt-components/",
+        "scripts/archive_source.py",
+        "src/ppt_components/",
+        "library/component-registry.yaml",
+        "skill/digital-business-ppt-components/",
     ):
         assert marker in text
     assert "PPT_COMPONENT_LIBRARY_ROOT" in text

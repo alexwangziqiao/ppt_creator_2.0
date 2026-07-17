@@ -48,14 +48,79 @@ reports/
 tests/
 ```
 
-Before Phase 1, capture the exact formal-directory baseline and retain its output for comparison:
+Before Phase 1, retain the brief's exact status command and add a content-sensitive snapshot. The status output shows paths and states; the snapshot hashes the complete tracked diff bytes from `git diff --binary HEAD -- <formal paths>` plus every existing untracked file path and content returned by `git ls-files --others --exclude-standard -z -- <formal paths>`, so an untracked edit cannot pass unnoticed.
 
 ```bash
+FORMAL_PATHS=(library components config src scripts skill reports tests)
+FORMAL_STATUS_BEFORE="work/inspection/$DECK_ID/formal-status-before.txt"
+FORMAL_STATUS_AFTER="work/inspection/$DECK_ID/formal-status-after.txt"
+FORMAL_SNAPSHOT_BEFORE="work/inspection/$DECK_ID/formal-snapshot-before.sha256"
+FORMAL_SNAPSHOT_AFTER="work/inspection/$DECK_ID/formal-snapshot-after.sha256"
+mkdir -p "$(dirname "$FORMAL_STATUS_BEFORE")"
+
 git status --porcelain=v1 --untracked-files=all -- \
-  library components config src scripts skill reports tests
+  library components config src scripts skill reports tests >"$FORMAL_STATUS_BEFORE"
+
+capture_formal_state() {
+  status_path="$1"
+  snapshot_path="$2"
+  git status --porcelain=v1 --untracked-files=all -- \
+    library components config src scripts skill reports tests >"$status_path"
+  python3 - "$snapshot_path" "${FORMAL_PATHS[@]}" <<'PY'
+import hashlib
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+output = Path(sys.argv[1])
+formal_paths = sys.argv[2:]
+digest = hashlib.sha256()
+
+def add(label: bytes, payload: bytes) -> None:
+    for part in (label, payload):
+        digest.update(len(part).to_bytes(8, "big"))
+        digest.update(part)
+
+tracked_diff = subprocess.run(
+    ["git", "diff", "--binary", "HEAD", "--", *formal_paths],
+    check=True,
+    stdout=subprocess.PIPE,
+).stdout
+add(b"tracked-diff", tracked_diff)
+
+untracked = subprocess.run(
+    ["git", "ls-files", "--others", "--exclude-standard", "-z", "--", *formal_paths],
+    check=True,
+    stdout=subprocess.PIPE,
+).stdout
+for raw_path in sorted(path for path in untracked.split(b"\0") if path):
+    path = Path(os.fsdecode(raw_path))
+    if path.is_symlink():
+        kind = b"symlink"
+        content = os.fsencode(os.readlink(path))
+    else:
+        kind = b"file"
+        content = path.read_bytes()
+    add(b"untracked-path", raw_path)
+    add(b"untracked-kind", kind)
+    add(b"untracked-content", content)
+
+output.write_text(digest.hexdigest() + "\n", encoding="ascii")
+PY
+}
+
+capture_formal_state "$FORMAL_STATUS_BEFORE" "$FORMAL_SNAPSHOT_BEFORE"
 ```
 
-Run the identical command after writing the candidate report. Compare the complete before and after outputs byte-for-byte. If they differ, stop, report the diff, and do not enter Phase 2. Existing formal-directory changes may remain untouched during read-only scanning, but must be surfaced and explicitly handled before Phase 2.
+After writing the candidate report, run `capture_formal_state "$FORMAL_STATUS_AFTER" "$FORMAL_SNAPSHOT_AFTER"`. Set `formal_directories_unchanged: true` only when **both** status files are byte-for-byte identical and both snapshot digests are identical:
+
+```bash
+cmp -s "$FORMAL_STATUS_BEFORE" "$FORMAL_STATUS_AFTER" &&
+  cmp -s "$FORMAL_SNAPSHOT_BEFORE" "$FORMAL_SNAPSHOT_AFTER"
+```
+
+If either comparison fails, set the gate to `false`, stop, report the status/digest difference, and do not enter Phase 2. Existing formal-directory changes may remain untouched during read-only scanning, but must be surfaced and explicitly handled before Phase 2.
 
 Hurry, apparently obvious candidates, or deferred confirmation never expands the Phase 1 write boundary.
 
@@ -82,9 +147,10 @@ MANIFEST_PATH="$(python3 scripts/archive_source.py "$SOURCE_PPTX" \
   --deck-id "$DECK_ID")"
 ARCHIVE_DIR="${MANIFEST_PATH%/*}"
 ARCHIVED_PPTX="$ARCHIVE_DIR/original.pptx"
+NORMALIZED_PPTX="work/normalized/$DECK_ID/normalized.pptx"
 ```
 
-Normalize only when compatibility inspection requires a working copy. Never overwrite the source or archived file:
+`inspect_deck.py` accepts only the archived `original.pptx` with its adjacent `source-manifest.json`; its hash and slide count gates depend on that pair. Normalize only when rendering and re-import require a compatibility working copy. Never overwrite the source or archived file, and do not pass `normalized.pptx` to `inspect_deck.py`:
 
 ```bash
 python3 scripts/normalize_wps.py \
@@ -92,7 +158,7 @@ python3 scripts/normalize_wps.py \
   --out-dir "work/normalized/$DECK_ID"
 ```
 
-Inspect the archived or normalized PPTX. Scan all slides first; only use `--selected-slides` after a user selection exists:
+Scan every archived slide first. After the agent identifies a Phase 1 candidate shortlist, rerun the same archived original with `--selected-slides` to materialize that shortlist in `candidate-slides.json`; this flag does not constitute user selection or authorize Phase 2:
 
 ```bash
 python3 scripts/inspect_deck.py \
@@ -101,9 +167,29 @@ python3 scripts/inspect_deck.py \
 
 python3 scripts/inspect_deck.py \
   "$ARCHIVED_PPTX" \
-  --out-dir "work/inspection/$DECK_ID/selected" \
-  --selected-slides "3,8"
+  --out-dir "work/inspection/$DECK_ID" \
+  --selected-slides "$CANDIDATE_SLIDE_NUMBERS"
 ```
+
+The first invocation creates `deck-inventory.json`; the shortlist invocation creates a populated `candidate-slides.json`. Both retain the archived manifest provenance.
+
+## Phase 1 responsibility boundary
+
+The repository CLI executes only the operations it actually implements:
+
+| Existing CLI | Phase 1 responsibility |
+|---|---|
+| `scripts/archive_source.py` | Validate, hash, and archive the source as `original.pptx` plus `source-manifest.json`. |
+| `scripts/normalize_wps.py` | Produce `normalized.pptx` for rendering and re-import compatibility only. |
+| `scripts/inspect_deck.py` | Scan the archived original and write `deck-inventory.json` plus `candidate-slides.json`. |
+
+There is no repository CLI for candidate classification, rendering, contact sheet composition, deduplication, or candidate-report authoring. The agent must compose those steps from real evidence rather than inventing commands:
+
+1. Read every slide in `deck-inventory.json`. Use titles, text runs, object counts, bounds, parts, blockers, and editability to assign candidate slides to `architecture-relations`, `process-evolution`, or `data-operations`; then materialize the shortlist as `candidate-slides.json` with the archived-only command above.
+2. Render the shortlisted slide numbers with an actual available presentation renderer. Use `normalized.pptx` only if compatibility requires it; otherwise render the archived original. Save actual rendered slide PNG files, one per candidate, below `work/qa/$DECK_ID/slides/`, and record the exact renderer, version, input file, and invocation in the report. A placeholder, copied registry preview, or fabricated path is not evidence.
+3. Compose the contact sheet at `work/qa/$DECK_ID/contact-sheet.png` from those actual rendered PNG files in candidate order. Verify visually that every shortlisted slide appears once, its label is readable, and the sheet opens successfully.
+4. Read `candidate-slides.json` and `library/component-registry.yaml`. For each candidate, create a comparable bounds/layout record, compute `structural_fingerprint`, compute the preview's `difference_hash`, compare with registry records using `hamming_distance`, and call `dedupe_decision` from `ppt_components.registry`. Apply the implemented thresholds exactly: matching structure plus distance `0..6` is `merge-variant`; any distance `7..12` is `review`; distance `>=13`, or a structural mismatch at `0..6`, is `new`. Keep the nearest ID, structure match, hashes, distance, and final decision as `dedupe_evidence`; do not substitute visual judgment for the API result.
+5. Agent-author `candidate-report.md` and its machine-readable report from the candidate report contract. Every record must join the archived manifest provenance, classification, actual preview path, registry evidence, editability, and pending selection state. Run both formal-directory comparisons before setting the formal gate and presenting cards.
 
 After the Phase 2 gate, build native editable component and template decks into the new version directory:
 
@@ -114,7 +200,7 @@ node scripts/build_components_deck.mjs \
   --preview-dir "library/releases/$VERSION/previews/components"
 
 node scripts/build_page_templates.mjs \
-  --input "work/normalized/$DECK_ID/source.pptx" \
+  --input "$NORMALIZED_PPTX" \
   --config "$RELEASE_CONFIG" \
   --rules "config/template-rules-${VERSION}.json" \
   --frame-map "config/frame-map-${VERSION}.json" \

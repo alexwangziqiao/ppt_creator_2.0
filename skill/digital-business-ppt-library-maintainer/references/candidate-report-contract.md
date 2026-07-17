@@ -23,7 +23,7 @@ Require these top-level fields:
 }
 ```
 
-All three category keys are mandatory even when a category contains no candidates. `contact_sheet_path` must point to the rendered Phase 1 contact sheet. Set `formal_directories_unchanged` to `true` only after the post-report formal-directory baseline exactly matches the captured baseline; otherwise stop and report the diff.
+All three category keys are mandatory even when a category contains no candidates. `contact_sheet_path` must point to the contact sheet composed from actual rendered candidate previews, not placeholders. Set `formal_directories_unchanged` to `true` only when both the before/after formal status outputs and the before/after content-sensitive snapshots match; otherwise set it to `false`, stop, and report which gate changed.
 
 ## Candidate record
 

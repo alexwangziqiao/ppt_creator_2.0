@@ -29,13 +29,13 @@ Perform every step in order:
 
 1. Resolve the existing project and capture the formal-directory baseline.
 2. Validate the source and archive it by content hash without modifying the original.
-3. Scan every slide, including shapes, pictures, charts, connectors, SmartArt, and embedded objects.
-4. Create a normalized working copy only when compatibility requires one; preserve the archived source unchanged.
-5. Classify candidates under all three categories: `architecture-relations`, `process-evolution`, and `data-operations`.
-6. Render candidate previews and a contact sheet.
-7. Compare structural and visual fingerprints against the existing registry; record `new`, `merge-variant`, or `review` with evidence.
+3. Run `inspect_deck.py` only on the archived `original.pptx` beside its `source-manifest.json`; scan every slide, including shapes, pictures, charts, connectors, SmartArt, and embedded objects.
+4. Create `normalized.pptx` only when compatibility requires a working copy. Use it only for rendering or re-import checks, never as `inspect_deck.py` input or the source of record.
+5. Use the inspection JSON to classify candidates under all three categories: `architecture-relations`, `process-evolution`, and `data-operations`.
+6. Use an actual available presentation renderer to create one real preview per candidate, then compose a contact sheet from those previews. Do not invent a repository CLI or use placeholders.
+7. Read the existing registry and use its registry APIs and thresholds to compare structural and visual fingerprints; record `new`, `merge-variant`, or `review` with evidence.
 8. Write the candidate report using the complete provenance contract.
-9. Compare the formal directories against the captured baseline. If any differ, STOP and report the diff.
+9. Compare both the formal-directory status and the content-sensitive snapshot against their captured baselines. If either differs, STOP and report the diff.
 10. Present provenance-complete candidate cards to the user.
 11. **STOP.** Wait for explicit selection and a separate instruction to continue.
 
@@ -67,7 +67,7 @@ If any release gate fails, preserve working evidence, stop publication, and repo
 | PPTX path missing | Ask once for the path; do not guess |
 | Project not resolved | Follow the three-step resolution order; do not initialize a project |
 | Formal baseline already dirty | Phase 1 may scan read-only; protect changes and require conflict handling before Phase 2 |
-| WPS or OOXML compatibility issue | Normalize a working copy; preserve the source |
+| WPS or OOXML compatibility issue | Normalize to `normalized.pptx` for rendering/re-import only; scan the archived original |
 | Candidate cannot be safely editable | Mark `visual-reference-only`; never flatten silently |
 | Dedupe result is uncertain | Mark `review` and defer to the user |
 | Selection or “continue” is missing | Remain in Phase 1 and STOP |
@@ -78,7 +78,7 @@ If any release gate fails, preserve working evidence, stop publication, and repo
 
 - Treating “scan first” as permission to edit the library. It authorizes Phase 1 only.
 - Showing attractive previews without source deck, filename, page, editability, and dedupe evidence. Use the complete candidate report contract.
-- Using a normalized file as the new source of record. Preserve the archived original and label the working copy.
+- Passing a normalized copy to `inspect_deck.py` or using it as the source of record. Scan only the archived original and label the rendering/re-import copy.
 - Reusing an old ID or overwriting a prior release configuration. Keep stable identities and append history.
 - Flattening content because native reconstruction takes longer. Mark limitations explicitly and keep editability truthful.
 - Editing the existing consumer Skill before explicit selection plus “continue.” Consumer publishing belongs at the end of Phase 2.
