@@ -1,0 +1,1337 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/bu68v9",
+    "id": "bu68v9",
+    "slide": 35,
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4f6xcbip",
+      "id": "1",
+      "name": "component:relation-org-design-blueprint-001:title",
+      "bbox": [
+        184,
+        48,
+        912,
+        58
+      ],
+      "geometry": "rect",
+      "text": "组织三定设计架构",
+      "textPreview": "组织三定设计架构",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "组织三定设计架构"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "组织三定设计架构",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "组织三定设计架构",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/juxgj614",
+      "id": "2",
+      "name": "component:relation-org-design-blueprint-001:connector:foundation",
+      "bbox": [
+        60,
+        560,
+        1160,
+        56
+      ],
+      "geometry": "rect",
+      "fillColor": "#EAF3FF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/itofa10j",
+      "id": "3",
+      "name": "component:relation-org-design-blueprint-001:foundation:label",
+      "bbox": [
+        60,
+        560,
+        1160,
+        56
+      ],
+      "geometry": "rect",
+      "text": "示例底座：统一标准 · 分层实施 · 持续优化",
+      "textPreview": "示例底座：统一标准 · 分层实施 · 持续优化",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例底座：统一标准 · 分层实施 · 持续优化"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例底座：统一标准 · 分层实施 · 持续优化",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例底座：统一标准 · 分层实施 · 持续优化",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dkzypgz6",
+      "id": "4",
+      "name": "component:relation-org-design-blueprint-001:node:1:pillar",
+      "bbox": [
+        72,
+        150,
+        208,
+        74
+      ],
+      "geometry": "roundRect",
+      "text": "定岗",
+      "textPreview": "定岗",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定岗"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定岗",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定岗",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#006EFF",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sjqhgbil",
+      "id": "5",
+      "name": "component:relation-org-design-blueprint-001:node:1:1",
+      "bbox": [
+        72,
+        250,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：岗位体系",
+      "textPreview": "示例：岗位体系",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：岗位体系"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：岗位体系",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：岗位体系",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rihgnqhg",
+      "id": "6",
+      "name": "component:relation-org-design-blueprint-001:node:1:2",
+      "bbox": [
+        72,
+        346,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：职责边界",
+      "textPreview": "示例：职责边界",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：职责边界"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：职责边界",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：职责边界",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh8zel0v",
+      "id": "7",
+      "name": "component:relation-org-design-blueprint-001:node:2:pillar",
+      "bbox": [
+        304,
+        150,
+        208,
+        74
+      ],
+      "geometry": "roundRect",
+      "text": "定编",
+      "textPreview": "定编",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定编"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定编",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定编",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#0048BF",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1ojyt0zi",
+      "id": "8",
+      "name": "component:relation-org-design-blueprint-001:node:2:1",
+      "bbox": [
+        304,
+        250,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：编制模型",
+      "textPreview": "示例：编制模型",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：编制模型"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：编制模型",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：编制模型",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0nqhkvix",
+      "id": "9",
+      "name": "component:relation-org-design-blueprint-001:node:2:2",
+      "bbox": [
+        304,
+        346,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：人员配置",
+      "textPreview": "示例：人员配置",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：人员配置"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：人员配置",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：人员配置",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/udwvups7",
+      "id": "10",
+      "name": "component:relation-org-design-blueprint-001:node:3:pillar",
+      "bbox": [
+        536,
+        150,
+        208,
+        74
+      ],
+      "geometry": "roundRect",
+      "text": "定责",
+      "textPreview": "定责",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定责"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定责",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定责",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#0048BF",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fe5w3uts",
+      "id": "11",
+      "name": "component:relation-org-design-blueprint-001:node:3:1",
+      "bbox": [
+        536,
+        250,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：责任清单",
+      "textPreview": "示例：责任清单",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：责任清单"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：责任清单",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：责任清单",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfedwfad",
+      "id": "12",
+      "name": "component:relation-org-design-blueprint-001:node:3:2",
+      "bbox": [
+        536,
+        346,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：考核口径",
+      "textPreview": "示例：考核口径",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：考核口径"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：考核口径",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：考核口径",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gne5kby",
+      "id": "13",
+      "name": "component:relation-org-design-blueprint-001:node:4:pillar",
+      "bbox": [
+        768,
+        150,
+        208,
+        74
+      ],
+      "geometry": "roundRect",
+      "text": "定级",
+      "textPreview": "定级",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定级"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定级",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定级",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#0048BF",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwvypsj",
+      "id": "14",
+      "name": "component:relation-org-design-blueprint-001:node:4:1",
+      "bbox": [
+        768,
+        250,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：职级序列",
+      "textPreview": "示例：职级序列",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：职级序列"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：职级序列",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：职级序列",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ipw7ut4",
+      "id": "15",
+      "name": "component:relation-org-design-blueprint-001:node:4:2",
+      "bbox": [
+        768,
+        346,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：晋升通道",
+      "textPreview": "示例：晋升通道",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：晋升通道"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：晋升通道",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：晋升通道",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ojyd0za9",
+      "id": "16",
+      "name": "component:relation-org-design-blueprint-001:node:5:pillar",
+      "bbox": [
+        1000,
+        150,
+        208,
+        74
+      ],
+      "geometry": "roundRect",
+      "text": "定薪",
+      "textPreview": "定薪",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定薪"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定薪",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定薪",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#0048BF",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pk7e94ru",
+      "id": "17",
+      "name": "component:relation-org-design-blueprint-001:node:5:1",
+      "bbox": [
+        1000,
+        250,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：薪酬结构",
+      "textPreview": "示例：薪酬结构",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：薪酬结构"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：薪酬结构",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：薪酬结构",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ilcvm5sz",
+      "id": "18",
+      "name": "component:relation-org-design-blueprint-001:node:5:2",
+      "bbox": [
+        1000,
+        346,
+        208,
+        78
+      ],
+      "geometry": "roundRect",
+      "text": "示例：激励机制",
+      "textPreview": "示例：激励机制",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例：激励机制"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例：激励机制",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例：激励机制",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1.5
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jmlwvatk",
+      "id": "19",
+      "name": "catalog-label:relation-org-design-blueprint-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "组织三定设计架构图｜relation-org-design-blueprint-001",
+      "textPreview": "组织三定设计架构图｜relation-org-design-blueprint-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "组织三定设计架构图｜relation-org-design-blueprint-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "组织三定设计架构图｜relation-org-design-blueprint-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "组织三定设计架构图｜relation-org-design-blueprint-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

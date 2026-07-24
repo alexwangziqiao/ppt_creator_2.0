@@ -1,0 +1,594 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/mphzb2",
+    "id": "mphzb2",
+    "slide": 44,
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/baps3ids",
+      "id": "1",
+      "name": "component:data-wealth-trend-benchmark-001:title",
+      "bbox": [
+        170,
+        42,
+        940,
+        56
+      ],
+      "geometry": "rect",
+      "text": "财富管理趋势与同业对标",
+      "textPreview": "财富管理趋势与同业对标",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "财富管理趋势与同业对标"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "财富管理趋势与同业对标",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "财富管理趋势与同业对标",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wbytcnud",
+      "id": "2",
+      "name": "component:data-wealth-trend-benchmark-001:subtitle",
+      "bbox": [
+        170,
+        102,
+        940,
+        34
+      ],
+      "geometry": "rect",
+      "text": "示例口径：趋势与同业对标｜单位：亿元",
+      "textPreview": "示例口径：趋势与同业对标｜单位：亿元",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#697386",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例口径：趋势与同业对标｜单位：亿元"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例口径：趋势与同业对标｜单位：亿元",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#697386",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例口径：趋势与同业对标｜单位：亿元",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#697386",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "chart",
+      "scope": "slide",
+      "aid": "ch/xojehcrm",
+      "id": "3",
+      "name": "component:data-wealth-trend-benchmark-001:chart",
+      "bbox": [
+        90,
+        156,
+        720,
+        464
+      ],
+      "chartType": "line"
+    },
+    {
+      "order": 4,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/32tw7axk",
+      "id": "4",
+      "name": "component:data-wealth-trend-benchmark-001:table",
+      "bbox": [
+        850,
+        190,
+        350,
+        330
+      ],
+      "text": "对标维度 | 示例水平\n示例同业A | 前25%\n示例同业B | 前30%\n示例同业C | 前20%",
+      "textPreview": "对标维度 | 示例水平 | 示例同业A | 前25% | 示例同业B | 前30% | 示例同业C | 前20%",
+      "rows": 4,
+      "cols": 2,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            850,
+            190,
+            190,
+            82.5
+          ],
+          "text": "对标维度",
+          "textPreview": "对标维度",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "对标维度",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "对标维度",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            1040,
+            190,
+            160,
+            82.5
+          ],
+          "text": "示例水平",
+          "textPreview": "示例水平",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例水平",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例水平",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            850,
+            272.5,
+            190,
+            82.5
+          ],
+          "text": "示例同业A",
+          "textPreview": "示例同业A",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例同业A",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例同业A",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            1040,
+            272.5,
+            160,
+            82.5
+          ],
+          "text": "前25%",
+          "textPreview": "前25%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "前25%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "前25%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            850,
+            355,
+            190,
+            82.5
+          ],
+          "text": "示例同业B",
+          "textPreview": "示例同业B",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例同业B",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例同业B",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            1040,
+            355,
+            160,
+            82.5
+          ],
+          "text": "前30%",
+          "textPreview": "前30%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "前30%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "前30%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            850,
+            437.5,
+            190,
+            82.5
+          ],
+          "text": "示例同业C",
+          "textPreview": "示例同业C",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例同业C",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例同业C",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            1040,
+            437.5,
+            160,
+            82.5
+          ],
+          "text": "前20%",
+          "textPreview": "前20%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "前20%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "前20%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jypc7ido",
+      "id": "5",
+      "name": "catalog-label:data-wealth-trend-benchmark-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "财富管理趋势与同业对标图｜data-wealth-trend-benchmark-001",
+      "textPreview": "财富管理趋势与同业对标图｜data-wealth-trend-benchmark-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "财富管理趋势与同业对标图｜data-wealth-trend-benchmark-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "财富管理趋势与同业对标图｜data-wealth-trend-benchmark-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "财富管理趋势与同业对标图｜data-wealth-trend-benchmark-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

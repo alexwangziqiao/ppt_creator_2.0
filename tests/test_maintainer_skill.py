@@ -151,7 +151,7 @@ def test_candidate_report_schema_requires_complete_provenance_and_gates() -> Non
         *(record["component_id"] for record in registry["components"]),
         *(record["template_id"] for record in registry["templates"]),
     ]
-    assert len(existing_ids) == 38
+    assert len(existing_ids) == 60
     assert evidence["comparison_count"] == len(existing_ids)
     assert evidence["selection_sort_key"] == [
         0,
@@ -319,7 +319,7 @@ def test_nearest_existing_selection_is_full_registry_and_deterministic() -> None
             flags=re.IGNORECASE | re.DOTALL,
         )
         assert re.search(
-            r"components.*templates.*38",
+            r"components.*templates.*60",
             text,
             flags=re.IGNORECASE | re.DOTALL,
         )

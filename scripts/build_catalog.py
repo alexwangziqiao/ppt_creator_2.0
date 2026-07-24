@@ -66,10 +66,10 @@ def _write_atomic(path: Path, text: str) -> None:
 def _validate_release(release: Mapping[str, Any], version: str) -> None:
     components = release.get("components")
     templates = release.get("templates")
-    if not isinstance(components, list) or len(components) != 28:
-        raise ValueError("release config must contain exactly 28 components")
-    if not isinstance(templates, list) or len(templates) != 10:
-        raise ValueError("release config must contain exactly 10 templates")
+    if not isinstance(components, list) or not components:
+        raise ValueError("release config must contain at least one component")
+    if not isinstance(templates, list) or not templates:
+        raise ValueError("release config must contain at least one template")
     if release.get("version") != version:
         raise ValueError(f"release version {release.get('version')!r} does not match requested {version!r}")
     ids: list[str] = []
@@ -266,7 +266,12 @@ def _audit_template_deck(path: Path, expected_slides: int) -> None:
         archive.close()
 
 
-def _require_deck_manifests(library: Path) -> tuple[dict[str, Any], dict[str, Any]]:
+def _require_deck_manifests(
+    library: Path,
+    *,
+    expected_components: int,
+    expected_templates: int,
+) -> tuple[dict[str, Any], dict[str, Any]]:
     component_manifest = _load_json(
         library / "editable-components.manifest.json", "editable-components.manifest.json"
     )
@@ -275,18 +280,22 @@ def _require_deck_manifests(library: Path) -> tuple[dict[str, Any], dict[str, An
         path = library / filename
         if not path.is_file():
             raise ValueError(f"missing deck: {path}")
-    if component_manifest.get("slideCount") != 28:
-        raise ValueError("editable component manifest must report exactly 28 slides")
-    if component_manifest.get("artifactReimportSlideCount") != 28:
-        raise ValueError("editable component manifest must report a 28-slide artifact-tool reimport")
-    if component_manifest.get("provenanceNotesVerified") != 28:
-        raise ValueError("editable component manifest must verify all 28 provenance notes")
+    if component_manifest.get("slideCount") != expected_components:
+        raise ValueError(f"editable component manifest must report exactly {expected_components} slides")
+    if component_manifest.get("artifactReimportSlideCount") != expected_components:
+        raise ValueError(
+            f"editable component manifest must report a {expected_components}-slide artifact-tool reimport"
+        )
+    if component_manifest.get("provenanceNotesVerified") != expected_components:
+        raise ValueError(f"editable component manifest must verify all {expected_components} provenance notes")
     if component_manifest.get("externalRelationshipCount") != 0:
         raise ValueError("editable component deck must not contain external relationships")
-    if template_manifest.get("slideCount") != 10:
-        raise ValueError("page template manifest must report exactly 10 slides")
-    if template_manifest.get("artifactReimportSlideCount") != 10:
-        raise ValueError("page template manifest must report a 10-slide artifact-tool reimport")
+    if template_manifest.get("slideCount") != expected_templates:
+        raise ValueError(f"page template manifest must report exactly {expected_templates} slides")
+    if template_manifest.get("artifactReimportSlideCount") != expected_templates:
+        raise ValueError(
+            f"page template manifest must report a {expected_templates}-slide artifact-tool reimport"
+        )
     return component_manifest, template_manifest
 
 
@@ -445,7 +454,7 @@ def _gallery_html(components: list[dict[str, Any]], templates: list[dict[str, An
   </style>
 </head>
 <body>
-  <header><h1>数智化 PPT 组件库</h1><p>v{escape(version)} · 28 个可编辑组件 · 10 个整页模板</p></header>
+  <header><h1>数智化 PPT 组件库</h1><p>v{escape(version)} · {len(components)} 个可编辑组件 · {len(templates)} 个整页模板</p></header>
   <main><section class="grid">{cards}</section></main>
 </body>
 </html>
@@ -457,11 +466,15 @@ def build_catalog(config: Path, library: Path, version: str) -> dict[str, Any]:
     library = library.resolve()
     release = _load_json(config, "release config")
     _validate_release(release, version)
-    component_manifest, template_manifest = _require_deck_manifests(library)
-    component_slides = _index_manifest_slides(component_manifest, "componentId", 28)
-    template_slides = _index_manifest_slides(template_manifest, "templateId", 10)
+    component_manifest, template_manifest = _require_deck_manifests(
+        library,
+        expected_components=len(release["components"]),
+        expected_templates=len(release["templates"]),
+    )
+    component_slides = _index_manifest_slides(component_manifest, "componentId", len(release["components"]))
+    template_slides = _index_manifest_slides(template_manifest, "templateId", len(release["templates"]))
     _audit_component_deck(library / "editable-components.pptx", release["components"])
-    _audit_template_deck(library / "page-templates.pptx", 10)
+    _audit_template_deck(library / "page-templates.pptx", len(release["templates"]))
 
     components: list[dict[str, Any]] = []
     for record in release["components"]:

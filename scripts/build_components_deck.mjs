@@ -40,8 +40,8 @@ function nonEmptyString(value, label) {
 
 export function validateReleaseConfig(release) {
   if (!release || typeof release !== "object") throw new Error("release config must be an object");
-  if (!Array.isArray(release.components) || release.components.length !== 28) {
-    throw new Error("release config must contain exactly 28 components");
+  if (!Array.isArray(release.components) || release.components.length < 1) {
+    throw new Error("release config must contain at least one component");
   }
   const seen = new Set();
   const requiredStrings = [
@@ -354,8 +354,8 @@ export async function buildComponentsDeck(options) {
   const reopened = await PresentationFile.importPptx(await FileBlob.load(output));
   const artifactReimportSlideCount = slidesOf(reopened).length;
   await fs.rm(`${output}.inspect.ndjson`, { force: true });
-  if (artifactReimportSlideCount !== 28) {
-    throw new Error(`artifact-tool reimport produced ${artifactReimportSlideCount} slides, expected 28`);
+  if (artifactReimportSlideCount !== release.components.length) {
+    throw new Error(`artifact-tool reimport produced ${artifactReimportSlideCount} slides, expected ${release.components.length}`);
   }
   const manifest = {
     version: release.version,

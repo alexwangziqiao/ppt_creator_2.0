@@ -1,0 +1,766 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/tzy6da",
+    "id": "tzy6da",
+    "slide": 32,
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c76987m5",
+      "id": "1",
+      "name": "component:relation-loan-formula-tree-001:connector:root",
+      "bbox": [
+        610,
+        196,
+        60,
+        58
+      ],
+      "geometry": "downArrow",
+      "fillColor": "#ED7D31",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r6x8f2lk",
+      "id": "2",
+      "name": "component:relation-loan-formula-tree-001:connector:factor:1",
+      "bbox": [
+        280,
+        398,
+        36,
+        44
+      ],
+      "geometry": "downArrow",
+      "fillColor": "#EAF3FF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5ormx4z",
+      "id": "3",
+      "name": "component:relation-loan-formula-tree-001:connector:factor:2",
+      "bbox": [
+        622,
+        398,
+        36,
+        44
+      ],
+      "geometry": "downArrow",
+      "fillColor": "#EAF3FF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1czqlc3m",
+      "id": "4",
+      "name": "component:relation-loan-formula-tree-001:connector:factor:3",
+      "bbox": [
+        964,
+        398,
+        36,
+        44
+      ],
+      "geometry": "downArrow",
+      "fillColor": "#EAF3FF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0b69c7m1",
+      "id": "5",
+      "name": "component:relation-loan-formula-tree-001:title",
+      "bbox": [
+        184,
+        48,
+        912,
+        58
+      ],
+      "geometry": "rect",
+      "text": "零售贷款财务模型分解",
+      "textPreview": "零售贷款财务模型分解",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "零售贷款财务模型分解"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "零售贷款财务模型分解",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "零售贷款财务模型分解",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zax8j2lg",
+      "id": "6",
+      "name": "component:relation-loan-formula-tree-001:node:root",
+      "bbox": [
+        340,
+        118,
+        600,
+        72
+      ],
+      "geometry": "roundRect",
+      "text": "零售贷款收入 = 余额 × 利差",
+      "textPreview": "零售贷款收入 = 余额 × 利差",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "微软雅黑",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "零售贷款收入 = 余额 × 利差"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "零售贷款收入 = 余额 × 利差",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "微软雅黑",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "零售贷款收入 = 余额 × 利差",
+              "fontSize": 24,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#0048BF",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e9orax4b",
+      "id": "7",
+      "name": "component:relation-loan-formula-tree-001:node:1",
+      "bbox": [
+        148,
+        268,
+        300,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "贷款余额",
+      "textPreview": "贷款余额",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "贷款余额"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "贷款余额",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "贷款余额",
+              "fontSize": 22,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#006EFF",
+      "lineWidth": 2
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gzapw3y",
+      "id": "8",
+      "name": "component:relation-loan-formula-tree-001:factor:1",
+      "bbox": [
+        162,
+        452,
+        272,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "示例因子：余额增长",
+      "textPreview": "示例因子：余额增长",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例因子：余额增长"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例因子：余额增长",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例因子：余额增长",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#EAF3FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ofq9grmd",
+      "id": "9",
+      "name": "component:relation-loan-formula-tree-001:node:2",
+      "bbox": [
+        490,
+        268,
+        300,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "定价水平",
+      "textPreview": "定价水平",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定价水平"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定价水平",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定价水平",
+              "fontSize": 22,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#006EFF",
+      "lineWidth": 2
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qhsbitcb",
+      "id": "10",
+      "name": "component:relation-loan-formula-tree-001:factor:2",
+      "bbox": [
+        504,
+        452,
+        272,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "示例因子：定价管理",
+      "textPreview": "示例因子：定价管理",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例因子：定价管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例因子：定价管理",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例因子：定价管理",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#EAF3FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bi1crydg",
+      "id": "11",
+      "name": "component:relation-loan-formula-tree-001:node:3",
+      "bbox": [
+        832,
+        268,
+        300,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "风险成本",
+      "textPreview": "风险成本",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "风险成本"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "风险成本",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "风险成本",
+              "fontSize": 22,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#006EFF",
+      "lineWidth": 2
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cjadk3u1",
+      "id": "12",
+      "name": "component:relation-loan-formula-tree-001:factor:3",
+      "bbox": [
+        846,
+        452,
+        272,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "示例因子：风险控制",
+      "textPreview": "示例因子：风险控制",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#2E2E38",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例因子：风险控制"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例因子：风险控制",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#2E2E38",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例因子：风险控制",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#2E2E38",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#EAF3FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dkjut8vm",
+      "id": "13",
+      "name": "catalog-label:relation-loan-formula-tree-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "零售贷款财务模型公式分解｜relation-loan-formula-tree-001",
+      "textPreview": "零售贷款财务模型公式分解｜relation-loan-formula-tree-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "零售贷款财务模型公式分解｜relation-loan-formula-tree-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "零售贷款财务模型公式分解｜relation-loan-formula-tree-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "零售贷款财务模型公式分解｜relation-loan-formula-tree-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

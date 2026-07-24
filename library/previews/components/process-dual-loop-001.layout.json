@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/9nju0x",
-    "id": "9nju0x",
+    "aid": "sl/zc3u0d",
+    "id": "zc3u0d",
     "slide": 17,
-    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/gnyxwfih",
+      "aid": "sh/z61wvyh0",
       "id": "1",
       "name": "component:process-dual-loop-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vmpg3a1w",
+      "aid": "sh/k7ado3yl",
       "id": "2",
       "name": "component:process-dual-loop-001:connector:upper-loop",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ulgfu50r",
+      "aid": "sh/l8jex8zq",
       "id": "3",
       "name": "component:process-dual-loop-001:connector:lower-loop",
       "bbox": [
@@ -167,7 +167,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/psry9kze",
+      "aid": "sh/m9svqdgb",
       "id": "4",
       "name": "component:process-dual-loop-001:connector:upper-arrow",
       "bbox": [
@@ -184,7 +184,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/4ryx0fit",
+      "aid": "sh/7a1wzihw",
       "id": "5",
       "name": "component:process-dual-loop-001:connector:lower-arrow",
       "bbox": [
@@ -202,7 +202,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3qpg7a18",
+      "aid": "sh/8badsnyh",
       "id": "6",
       "name": "component:process-dual-loop-001:upper-label",
       "bbox": [
@@ -271,7 +271,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2pgfyp0n",
+      "aid": "sh/9cje1sz2",
       "id": "7",
       "name": "component:process-dual-loop-001:lower-label",
       "bbox": [
@@ -340,7 +340,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lwnex0ju",
+      "aid": "sh/udcvuxgn",
       "id": "8",
       "name": "component:process-dual-loop-001:node:upper:1:circle",
       "bbox": [
@@ -358,7 +358,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kvexovi9",
+      "aid": "sh/vylw32x8",
       "id": "9",
       "name": "component:process-dual-loop-001:upper:1:node-title:text",
       "bbox": [
@@ -427,7 +427,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/a5wbqh4v",
+      "aid": "sh/f254jy18",
       "id": "10",
       "name": "component:process-dual-loop-001:node:upper:2:circle",
       "bbox": [
@@ -445,7 +445,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/b65cjmlg",
+      "aid": "sh/e1w3at0n",
       "id": "11",
       "name": "component:process-dual-loop-001:upper:2:node-title:text",
       "bbox": [
@@ -514,7 +514,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/c7etsrml",
+      "aid": "sh/147ml8jy",
       "id": "12",
       "name": "component:process-dual-loop-001:node:upper:3:circle",
       "bbox": [
@@ -532,7 +532,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x8nulw36",
+      "aid": "sh/03ylc3it",
       "id": "13",
       "name": "component:process-dual-loop-001:upper:3:node-title:text",
       "bbox": [
@@ -601,7 +601,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/y9wbu14r",
+      "aid": "sh/re5kfy1w",
       "id": "14",
       "name": "component:process-dual-loop-001:node:upper:4:circle",
       "bbox": [
@@ -619,7 +619,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/za5cnmlc",
+      "aid": "sh/6dw36t0b",
       "id": "15",
       "name": "component:process-dual-loop-001:upper:4:node-title:text",
       "bbox": [
@@ -688,7 +688,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kvytwrmx",
+      "aid": "sh/tgnmhoj2",
       "id": "16",
       "name": "component:process-dual-loop-001:node:lower:1:circle",
       "bbox": [
@@ -706,7 +706,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lw7upw3i",
+      "aid": "sh/sfel8jih",
       "id": "17",
       "name": "component:process-dual-loop-001:lower:1:node-title:text",
       "bbox": [
@@ -775,7 +775,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mxgby143",
+      "aid": "sh/bap4ri1g",
       "id": "18",
       "name": "component:process-dual-loop-001:node:lower:2:circle",
       "bbox": [
@@ -793,7 +793,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/7ypcr6l8",
+      "aid": "sh/a9g3id0v",
       "id": "19",
       "name": "component:process-dual-loop-001:lower:2:node-title:text",
       "bbox": [
@@ -862,7 +862,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/329sf61g",
+      "aid": "sh/m5k7qhk3",
       "id": "20",
       "name": "component:process-dual-loop-001:node:lower:3:circle",
       "bbox": [
@@ -880,7 +880,7 @@
       "order": 21,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/i1gbm10v",
+      "aid": "sh/76tojmlo",
       "id": "21",
       "name": "component:process-dual-loop-001:lower:3:node-title:text",
       "bbox": [
@@ -949,7 +949,7 @@
       "order": 22,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/54rahgjm",
+      "aid": "sh/8r2psr2t",
       "id": "22",
       "name": "component:process-dual-loop-001:node:lower:4:circle",
       "bbox": [
@@ -967,7 +967,7 @@
       "order": 23,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/43itobi1",
+      "aid": "sh/9sb6lw3e",
       "id": "23",
       "name": "component:process-dual-loop-001:lower:4:node-title:text",
       "bbox": [
@@ -1036,7 +1036,7 @@
       "order": 24,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/vypsb61k",
+      "aid": "sh/utk7u1kz",
       "id": "24",
       "name": "catalog-label:process-dual-loop-001",
       "bbox": [

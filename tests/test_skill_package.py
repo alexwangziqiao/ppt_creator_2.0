@@ -61,6 +61,14 @@ def _rewrite_zip_member(path: Path, member: str, transform) -> None:
     replacement.replace(path)
 
 
+def _expected_release_counts() -> dict[str, int]:
+    registry = json.loads((PROJECT_ROOT / "library" / "component-registry.yaml").read_text(encoding="utf-8"))
+    return {
+        "components": len(registry["components"]),
+        "templates": len(registry["templates"]),
+    }
+
+
 def _copy_project_fixture(root: Path) -> Path:
     fixture = root / "project"
     shutil.copytree(PROJECT_ROOT / "library", fixture / "library")
@@ -81,6 +89,7 @@ def test_publisher_builds_deterministic_portable_workspace_skill(tmp_path: Path)
     first_result = _run_publisher(first, env=env)
     second_result = _run_publisher(second, env=env)
 
+    expected = _expected_release_counts()
     assert first_result.returncode == 0, first_result.stderr
     assert second_result.returncode == 0, second_result.stderr
     assert _tree_digest(first) == _tree_digest(second)
@@ -88,8 +97,8 @@ def test_publisher_builds_deterministic_portable_workspace_skill(tmp_path: Path)
     assert (first / "assets" / "editable-components.pptx").is_file()
     assert (first / "assets" / "page-templates.pptx").is_file()
     assert (first / "assets" / "index.html").is_file()
-    assert len(list((first / "assets" / "previews" / "components").glob("*.png"))) == 28
-    assert len(list((first / "assets" / "layouts" / "templates").glob("*.layout.json"))) == 10
+    assert len(list((first / "assets" / "previews" / "components").glob("*.png"))) == expected["components"]
+    assert len(list((first / "assets" / "layouts" / "templates").glob("*.layout.json"))) == expected["templates"]
     assert (first / "assets" / "components" / "architecture" / "dual-flywheel.mjs").is_file()
     assert (first / "assets" / "components" / "data" / "ranking-comparison.mjs").is_file()
     assert not any("source-decks" in path.parts or "work" in path.parts for path in first.rglob("*"))
@@ -102,14 +111,15 @@ def test_packaged_validator_accepts_the_published_copy(tmp_path: Path) -> None:
 
     result = _run_validator(destination)
 
+    expected = _expected_release_counts()
     assert result.returncode == 0, result.stderr
     report = json.loads(result.stdout)
     assert report == {
         "status": "ok",
-        "components": 28,
-        "templates": 10,
-        "component_slides": 28,
-        "template_slides": 10,
+        "components": expected["components"],
+        "templates": expected["templates"],
+        "component_slides": expected["components"],
+        "template_slides": expected["templates"],
         "external_relationships": 0,
     }
     registry = json.loads(
@@ -138,6 +148,37 @@ def test_packaged_validator_rejects_registry_duplicates_and_stale_paths(tmp_path
     assert result.returncode != 0
     assert "duplicate registry ID" in result.stderr
     assert "missing registry path" in result.stderr
+
+
+def test_packaged_validator_rejects_inconsistent_declared_counts(tmp_path: Path) -> None:
+    destination = tmp_path / "digital-business-ppt-components"
+    published = _run_publisher(destination)
+    assert published.returncode == 0, published.stderr
+    registry_path = destination / "references" / "component-registry.yaml"
+    registry = json.loads(registry_path.read_text(encoding="utf-8"))
+    registry["component_count"] = len(registry["components"]) + 1
+    registry_path.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    result = _run_validator(destination)
+
+    assert result.returncode != 0
+    assert "component_count" in result.stderr
+
+
+def test_packaged_validator_rejects_registry_records_that_disagree_with_deck(tmp_path: Path) -> None:
+    destination = tmp_path / "digital-business-ppt-components"
+    published = _run_publisher(destination)
+    assert published.returncode == 0, published.stderr
+    registry_path = destination / "references" / "component-registry.yaml"
+    registry = json.loads(registry_path.read_text(encoding="utf-8"))
+    registry["components"].pop()
+    registry["component_count"] = len(registry["components"])
+    registry_path.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    result = _run_validator(destination)
+
+    assert result.returncode != 0
+    assert "slide count" in result.stderr
 
 
 def test_packaged_validator_rejects_external_relationships(tmp_path: Path) -> None:

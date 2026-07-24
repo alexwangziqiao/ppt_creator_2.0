@@ -52,7 +52,7 @@ Every candidate in a category array must contain the complete record below:
     "candidate_visual_fingerprint": "0123456789abcdef",
     "nearest_existing_visual_fingerprint": "0123456789abcdee",
     "visual_hamming_distance": 1,
-    "comparison_count": 38,
+    "comparison_count": 60,
     "selection_sort_key": [0, 1, 0, "relation-example-001"],
     "nearest_selection_rationale": "full registry; sorted by decision risk, visual distance, structure match, then existing_id",
     "decision_inputs": {
@@ -77,7 +77,7 @@ Keep `candidate_id` stable between Phase 1 selection and Phase 2 implementation.
 
 Choose `editability` truthfully. When a page cannot be safely reconstructed as native editable content, use `visual-reference-only` or the applicable lower-editability value; do not silently flatten it.
 
-Choose `dedupe_decision` from `new`, `merge-variant`, or `review` only after comparing both structure and rendered visual fingerprints with every registry record in the full registry. The full registry means the `components` collection followed by the `templates` collection; the current example contains 28 components plus 10 templates, 38 records total. Compute the count from those collections for each run rather than fixing future reports at 38. For each record, define the unified identity as `existing_id = record["component_id"]` for a component or `existing_id = record["template_id"]` for a template. Use `existing_id` everywhere the comparison algorithm needs an identity, including `nearest_existing_id` and its final tie-break. Use `review` when evidence is inconclusive. Populate `nearest_existing_id` from the deterministic selection below when the registry is non-empty. Do not stop at the first close match.
+Choose `dedupe_decision` from `new`, `merge-variant`, or `review` only after comparing both structure and rendered visual fingerprints with every registry record in the full registry. The full registry means the `components` collection followed by the `templates` collection; the current example contains 50 components plus 10 templates, 60 records total. Compute the count from those collections for each run rather than fixing future reports at 60. For each record, define the unified identity as `existing_id = record["component_id"]` for a component or `existing_id = record["template_id"]` for a template. Use `existing_id` everywhere the comparison algorithm needs an identity, including `nearest_existing_id` and its final tie-break. Use `review` when evidence is inconclusive. Populate `nearest_existing_id` from the deterministic selection below when the registry is non-empty. Do not stop at the first close match.
 
 For every comparison, use the stable `selection_sort_key` `[decision_risk_rank, visual_hamming_distance, structure_rank, existing_id]`: rank `merge-variant` as `0`, `review` as `1`, and `new` as `2`; sort distance ascending; sort `structure_match: true` first as `0` and false as `1`; sort `existing_id` lexicographically ascending. Sort every comparison by that key and select the first record as `nearest_existing_id`. Set `comparison_count` to `len(registry["components"]) + len(registry["templates"])`. Retain the winning key in `selection_sort_key` and explain the ordering and winning values in `nearest_selection_rationale`. If any registry record lacks comparable evidence, fail closed rather than emitting a partial canonical report.
 

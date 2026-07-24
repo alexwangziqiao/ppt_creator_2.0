@@ -1,0 +1,1595 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/bojw9f",
+    "id": "bojw9f",
+    "slide": 47,
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bi9kvqt8",
+      "id": "1",
+      "name": "component:data-assessment-ranking-table-001:title",
+      "bbox": [
+        170,
+        42,
+        940,
+        56
+      ],
+      "geometry": "rect",
+      "text": "分行零售条线考核完成情况",
+      "textPreview": "分行零售条线考核完成情况",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "分行零售条线考核完成情况"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "分行零售条线考核完成情况",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "分行零售条线考核完成情况",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cjil4vut",
+      "id": "2",
+      "name": "component:data-assessment-ranking-table-001:subtitle",
+      "bbox": [
+        170,
+        102,
+        940,
+        34
+      ],
+      "geometry": "rect",
+      "text": "示例口径：分支机构完成情况排名｜单位：分",
+      "textPreview": "示例口径：分支机构完成情况排名｜单位：分",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#697386",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例口径：分支机构完成情况排名｜单位：分"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例口径：分支机构完成情况排名｜单位：分",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#697386",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例口径：分支机构完成情况排名｜单位：分",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#697386",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/ojelo3a1",
+      "id": "3",
+      "name": "component:data-assessment-ranking-table-001:table",
+      "bbox": [
+        100,
+        156,
+        1080,
+        480
+      ],
+      "text": "名次 | 示例分行 | 考核得分 | 完成率\n1 | 示例分行一 | 96 分 | 108%\n2 | 示例分行二 | 92 分 | 104%\n3 | 示例分行三 | 89 分 | 101%\n4 | 示例分行四 | 85 分 | 98%\n5 | 示例分行五 | 82 分 | 95%\n6 | 示例分行六 | 78 分 | 91%\n7 | 示例分行七 | 75 分 | 88%\n8 | 示例分行八 | 71 分 | 84%",
+      "textPreview": "名次 | 示例分行 | 考核得分 | 完成率 | 1 | 示例分行一 | 96 分 | 108% | 2 | 示例分行二 | 92 分 | 104% | 3 | 示例分行三 | 89 分 | 101% | 4 | 示例分行四 | 85 分 | 98% | 5 | 示例分行五...",
+      "rows": 9,
+      "cols": 4,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            100,
+            156,
+            120,
+            53.33
+          ],
+          "text": "名次",
+          "textPreview": "名次",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "名次",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "名次",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            220,
+            156,
+            420,
+            53.33
+          ],
+          "text": "示例分行",
+          "textPreview": "示例分行",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "bbox": [
+            640,
+            156,
+            300,
+            53.33
+          ],
+          "text": "考核得分",
+          "textPreview": "考核得分",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "考核得分",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "考核得分",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 4,
+          "bbox": [
+            940,
+            156,
+            240,
+            53.33
+          ],
+          "text": "完成率",
+          "textPreview": "完成率",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "完成率",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "完成率",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            100,
+            209.33,
+            120,
+            53.33
+          ],
+          "text": "1",
+          "textPreview": "1",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "1",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "1",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            220,
+            209.33,
+            420,
+            53.33
+          ],
+          "text": "示例分行一",
+          "textPreview": "示例分行一",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行一",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行一",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 2,
+          "column": 3,
+          "bbox": [
+            640,
+            209.33,
+            300,
+            53.33
+          ],
+          "text": "96 分",
+          "textPreview": "96 分",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "96 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "96 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 2,
+          "column": 4,
+          "bbox": [
+            940,
+            209.33,
+            240,
+            53.33
+          ],
+          "text": "108%",
+          "textPreview": "108%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "108%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "108%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            100,
+            262.67,
+            120,
+            53.33
+          ],
+          "text": "2",
+          "textPreview": "2",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "2",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "2",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            220,
+            262.67,
+            420,
+            53.33
+          ],
+          "text": "示例分行二",
+          "textPreview": "示例分行二",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行二",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行二",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 3,
+          "column": 3,
+          "bbox": [
+            640,
+            262.67,
+            300,
+            53.33
+          ],
+          "text": "92 分",
+          "textPreview": "92 分",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "92 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "92 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 3,
+          "column": 4,
+          "bbox": [
+            940,
+            262.67,
+            240,
+            53.33
+          ],
+          "text": "104%",
+          "textPreview": "104%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "104%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "104%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            100,
+            316,
+            120,
+            53.33
+          ],
+          "text": "3",
+          "textPreview": "3",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "3",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "3",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            220,
+            316,
+            420,
+            53.33
+          ],
+          "text": "示例分行三",
+          "textPreview": "示例分行三",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行三",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行三",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 4,
+          "column": 3,
+          "bbox": [
+            640,
+            316,
+            300,
+            53.33
+          ],
+          "text": "89 分",
+          "textPreview": "89 分",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "89 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "89 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "row": 4,
+          "column": 4,
+          "bbox": [
+            940,
+            316,
+            240,
+            53.33
+          ],
+          "text": "101%",
+          "textPreview": "101%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "101%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "101%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            100,
+            369.33,
+            120,
+            53.33
+          ],
+          "text": "4",
+          "textPreview": "4",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "4",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "4",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            220,
+            369.33,
+            420,
+            53.33
+          ],
+          "text": "示例分行四",
+          "textPreview": "示例分行四",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行四",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行四",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "row": 5,
+          "column": 3,
+          "bbox": [
+            640,
+            369.33,
+            300,
+            53.33
+          ],
+          "text": "85 分",
+          "textPreview": "85 分",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "85 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "85 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 20,
+          "row": 5,
+          "column": 4,
+          "bbox": [
+            940,
+            369.33,
+            240,
+            53.33
+          ],
+          "text": "98%",
+          "textPreview": "98%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "98%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "98%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 21,
+          "row": 6,
+          "column": 1,
+          "bbox": [
+            100,
+            422.67,
+            120,
+            53.33
+          ],
+          "text": "5",
+          "textPreview": "5",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "5",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "5",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 22,
+          "row": 6,
+          "column": 2,
+          "bbox": [
+            220,
+            422.67,
+            420,
+            53.33
+          ],
+          "text": "示例分行五",
+          "textPreview": "示例分行五",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行五",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行五",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 23,
+          "row": 6,
+          "column": 3,
+          "bbox": [
+            640,
+            422.67,
+            300,
+            53.33
+          ],
+          "text": "82 分",
+          "textPreview": "82 分",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "82 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "82 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 24,
+          "row": 6,
+          "column": 4,
+          "bbox": [
+            940,
+            422.67,
+            240,
+            53.33
+          ],
+          "text": "95%",
+          "textPreview": "95%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "95%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "95%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 25,
+          "row": 7,
+          "column": 1,
+          "bbox": [
+            100,
+            476,
+            120,
+            53.33
+          ],
+          "text": "6",
+          "textPreview": "6",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "6",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "6",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 26,
+          "row": 7,
+          "column": 2,
+          "bbox": [
+            220,
+            476,
+            420,
+            53.33
+          ],
+          "text": "示例分行六",
+          "textPreview": "示例分行六",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行六",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行六",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 27,
+          "row": 7,
+          "column": 3,
+          "bbox": [
+            640,
+            476,
+            300,
+            53.33
+          ],
+          "text": "78 分",
+          "textPreview": "78 分",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "78 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "78 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 28,
+          "row": 7,
+          "column": 4,
+          "bbox": [
+            940,
+            476,
+            240,
+            53.33
+          ],
+          "text": "91%",
+          "textPreview": "91%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "91%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "91%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 29,
+          "row": 8,
+          "column": 1,
+          "bbox": [
+            100,
+            529.33,
+            120,
+            53.33
+          ],
+          "text": "7",
+          "textPreview": "7",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "7",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "7",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 30,
+          "row": 8,
+          "column": 2,
+          "bbox": [
+            220,
+            529.33,
+            420,
+            53.33
+          ],
+          "text": "示例分行七",
+          "textPreview": "示例分行七",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行七",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行七",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 31,
+          "row": 8,
+          "column": 3,
+          "bbox": [
+            640,
+            529.33,
+            300,
+            53.33
+          ],
+          "text": "75 分",
+          "textPreview": "75 分",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "75 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "75 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 32,
+          "row": 8,
+          "column": 4,
+          "bbox": [
+            940,
+            529.33,
+            240,
+            53.33
+          ],
+          "text": "88%",
+          "textPreview": "88%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "88%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "88%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 33,
+          "row": 9,
+          "column": 1,
+          "bbox": [
+            100,
+            582.67,
+            120,
+            53.33
+          ],
+          "text": "8",
+          "textPreview": "8",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "8",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "8",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 34,
+          "row": 9,
+          "column": 2,
+          "bbox": [
+            220,
+            582.67,
+            420,
+            53.33
+          ],
+          "text": "示例分行八",
+          "textPreview": "示例分行八",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "示例分行八",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "示例分行八",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 35,
+          "row": 9,
+          "column": 3,
+          "bbox": [
+            640,
+            582.67,
+            300,
+            53.33
+          ],
+          "text": "71 分",
+          "textPreview": "71 分",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "71 分",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "71 分",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 36,
+          "row": 9,
+          "column": 4,
+          "bbox": [
+            940,
+            582.67,
+            240,
+            53.33
+          ],
+          "text": "84%",
+          "textPreview": "84%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "84%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "84%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2dgjy1cb",
+      "id": "4",
+      "name": "catalog-label:data-assessment-ranking-table-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "分行考核完成情况排名表｜data-assessment-ranking-table-001",
+      "textPreview": "分行考核完成情况排名表｜data-assessment-ranking-table-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "分行考核完成情况排名表｜data-assessment-ranking-table-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "分行考核完成情况排名表｜data-assessment-ranking-table-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "分行考核完成情况排名表｜data-assessment-ranking-table-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

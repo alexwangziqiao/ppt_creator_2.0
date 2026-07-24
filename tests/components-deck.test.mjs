@@ -50,8 +50,11 @@ t.replace(p)
 test("component deck config validation rejects missing, duplicate, and unsafe renderer targets", async () => {
   const release = await loadYamlFile("config/first-release.yaml");
   assert.throws(
+    () => validateReleaseConfig({ ...release, components: [] }),
+    /at least one component/,
+  );
+  assert.doesNotThrow(
     () => validateReleaseConfig({ ...release, components: release.components.slice(0, 27) }),
-    /exactly 28/,
   );
   assert.throws(
     () => validateReleaseConfig({ ...release, components: [...release.components.slice(0, 27), release.components[0]] }),
@@ -74,35 +77,36 @@ test("component deck production path is a direct artifact-tool export with no OO
   assert.match(source, /PresentationFile\.exportPptx/u);
 });
 
-test("buildComponentsDeck dynamically renders and directly exports all 28 manifest entries", { timeout: 180_000 }, async () => {
+test("buildComponentsDeck dynamically renders and directly exports every manifest entry", { timeout: 180_000 }, async () => {
   const temp = await mkdtemp(path.join(os.tmpdir(), "ppt-components-deck-"));
   const output = path.join(temp, "editable-components.pptx");
   const previewDir = path.join(temp, "previews", "components");
+  const release = await loadYamlFile("config/first-release.yaml");
+  const componentCount = release.components.length;
   try {
     const manifest = await buildComponentsDeck({
       config: path.resolve("config/first-release.yaml"),
       output,
       previewDir,
     });
-    assert.equal(manifest.slideCount, 28);
-    assert.equal(manifest.artifactReimportSlideCount, 28);
-    assert.equal(manifest.provenanceNotesVerified, 28);
+    assert.equal(manifest.slideCount, componentCount);
+    assert.equal(manifest.artifactReimportSlideCount, componentCount);
+    assert.equal(manifest.provenanceNotesVerified, componentCount);
     assert.equal(manifest.externalRelationshipCount, 0);
     assert.ok(manifest.persistedImageSlots >= 1);
     assert.equal(manifest.pureArtifactToolExport, true);
     assert.match(manifest.compatibilityLimitations.join("\n"), /artifact-tool 2\.8\.22.*cNvPr descr/u);
-    assert.ok(manifest.typefaceMatches >= 28);
-    assert.equal(new Set(manifest.slides.map((slide) => slide.componentId)).size, 28);
+    assert.ok(manifest.typefaceMatches >= componentCount);
+    assert.equal(new Set(manifest.slides.map((slide) => slide.componentId)).size, componentCount);
     const files = await readdir(previewDir);
-    assert.equal(files.filter((file) => file.endsWith(".png")).length, 28);
-    assert.equal(files.filter((file) => file.endsWith(".layout.json")).length, 28);
+    assert.equal(files.filter((file) => file.endsWith(".png")).length, componentCount);
+    assert.equal(files.filter((file) => file.endsWith(".layout.json")).length, componentCount);
     const notes = manifest.slides.map((slide) => slide.provenanceLabel).join("\n");
     assert.match(notes, /来源：《数据消费驱动业务增长/);
     assert.match(notes, /第 71 页/);
     const bytes = await readFile(output);
     assert.ok(bytes.length > 100_000);
 
-    const release = await loadYamlFile("config/first-release.yaml");
     for (const [index, record] of release.components.entries()) {
       const slideXml = await readZipText(output, `ppt/slides/slide${index + 1}.xml`);
       assert.match(slideXml, new RegExp(`catalog-label:${record.component_id}`, "u"));
@@ -111,7 +115,9 @@ test("buildComponentsDeck dynamically renders and directly exports all 28 manife
     const entries = await zipEntries(output);
     const svgEntry = entries.find((entry) => /^ppt\/media\/.*\.svg$/u.test(entry));
     assert.ok(svgEntry);
-    const personSlide = await readZipText(output, "ppt/slides/slide22.xml");
+    const personIndex = release.components.findIndex((record) => record.component_id === "data-person-score-card-001");
+    assert.ok(personIndex >= 0);
+    const personSlide = await readZipText(output, `ppt/slides/slide${personIndex + 1}.xml`);
     const personSvg = await readZipText(output, svgEntry);
     assert.match(personSlide, /<p:pic>/u);
     assert.match(personSlide, /component:data-person-score-card-001:image-slot/u);

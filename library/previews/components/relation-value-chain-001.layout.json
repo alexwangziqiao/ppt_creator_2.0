@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/yw01l4",
-    "id": "yw01l4",
+    "aid": "sl/qv6wuf",
+    "id": "qv6wuf",
     "slide": 10,
-    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fq1wzatk",
+      "aid": "sh/zu5wnihg",
       "id": "1",
       "name": "component:relation-value-chain-001:connector:1",
       "bbox": [
@@ -81,7 +81,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/grax8fa5",
+      "aid": "sh/0vedwny1",
       "id": "2",
       "name": "component:relation-value-chain-001:connector:2",
       "bbox": [
@@ -98,7 +98,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/1sje1kbq",
+      "aid": "sh/lwnepsz6",
       "id": "3",
       "name": "component:relation-value-chain-001:connector:3",
       "bbox": [
@@ -115,7 +115,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2tsfapsv",
+      "aid": "sh/mxgvyxgr",
       "id": "4",
       "name": "component:relation-value-chain-001:connector:4",
       "bbox": [
@@ -132,7 +132,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nu1w3utg",
+      "aid": "sh/nipwr2hc",
       "id": "5",
       "name": "component:relation-value-chain-001:node:1:step",
       "bbox": [
@@ -203,7 +203,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ovaxcfa1",
+      "aid": "sh/8jyd0nyx",
       "id": "6",
       "name": "component:relation-value-chain-001:node:1:card",
       "bbox": [
@@ -302,7 +302,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/pw3e5kbm",
+      "aid": "sh/9k7etszi",
       "id": "7",
       "name": "component:relation-value-chain-001:node:2:step",
       "bbox": [
@@ -373,7 +373,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ixovylsr",
+      "aid": "sh/21cvmt0n",
       "id": "8",
       "name": "component:relation-value-chain-001:node:2:card",
       "bbox": [
@@ -472,7 +472,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/jyhwrqtc",
+      "aid": "sh/32lcfyh8",
       "id": "9",
       "name": "component:relation-value-chain-001:node:3:step",
       "bbox": [
@@ -543,7 +543,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nmpovihg",
+      "aid": "sh/z6l0jid8",
       "id": "10",
       "name": "component:relation-value-chain-001:node:3:card",
       "bbox": [
@@ -642,7 +642,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/mlgnmdgv",
+      "aid": "sh/y5czqxw3",
       "id": "11",
       "name": "component:relation-value-chain-001:node:4:step",
       "bbox": [
@@ -713,7 +713,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9876x8zm",
+      "aid": "sh/l83ilsve",
       "id": "12",
       "name": "component:relation-value-chain-001:node:4:card",
       "bbox": [
@@ -812,7 +812,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/8ny5ony1",
+      "aid": "sh/k7uhsnet",
       "id": "13",
       "name": "component:relation-value-chain-001:node:5:step",
       "bbox": [
@@ -883,7 +883,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/zip4ryhk",
+      "aid": "sh/b2l0fidc",
       "id": "14",
       "name": "component:relation-value-chain-001:node:5:card",
       "bbox": [
@@ -982,7 +982,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/yhwnitgz",
+      "aid": "sh/q1szmdwr",
       "id": "15",
       "name": "component:relation-value-chain-001:conclusion",
       "bbox": [
@@ -1053,7 +1053,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lk76t8za",
+      "aid": "sh/d43ihsvi",
       "id": "16",
       "name": "catalog-label:relation-value-chain-001",
       "bbox": [

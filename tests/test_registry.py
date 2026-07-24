@@ -302,16 +302,11 @@ def _rewrite_zip_entry(path: Path, entry: str, replacement: bytes) -> None:
     temporary.replace(path)
 
 
-def _prepare_catalog_library(tmp_path: Path) -> tuple[Path, dict]:
-    release = json.loads(Path("config/first-release.yaml").read_text(encoding="utf-8"))
-    library = tmp_path / "library"
+def _write_component_deck_and_manifest(library: Path, components: list, pixels: list) -> None:
     component_previews = library / "previews" / "components"
-    template_previews = library / "previews" / "templates"
-    component_previews.mkdir(parents=True)
-    template_previews.mkdir(parents=True)
-    pixels = [[x * 28 for x in range(9)] for _ in range(8)]
+    component_previews.mkdir(parents=True, exist_ok=True)
     component_slides = []
-    for index, record in enumerate(release["components"], 1):
+    for index, record in enumerate(components, 1):
         preview = _png(component_previews / f"{record['component_id']}.png", pixels)
         layout = component_previews / f"{record['component_id']}.layout.json"
         layout.write_text(
@@ -333,16 +328,25 @@ def _prepare_catalog_library(tmp_path: Path) -> tuple[Path, dict]:
     (library / "editable-components.manifest.json").write_text(
         json.dumps(
             {
-                "slideCount": 28,
-                "artifactReimportSlideCount": 28,
-                "provenanceNotesVerified": 28,
+                "slideCount": len(component_slides),
+                "artifactReimportSlideCount": len(component_slides),
+                "provenanceNotesVerified": len(component_slides),
                 "externalRelationshipCount": 0,
                 "slides": component_slides,
             }
         ),
         encoding="utf-8",
     )
-    _write_test_pptx(library / "editable-components.pptx", release["components"], component_deck=True)
+    _write_test_pptx(library / "editable-components.pptx", components, component_deck=True)
+
+
+def _prepare_catalog_library(tmp_path: Path) -> tuple[Path, dict]:
+    release = json.loads(Path("config/first-release.yaml").read_text(encoding="utf-8"))
+    library = tmp_path / "library"
+    template_previews = library / "previews" / "templates"
+    template_previews.mkdir(parents=True)
+    pixels = [[x * 28 for x in range(9)] for _ in range(8)]
+    _write_component_deck_and_manifest(library, release["components"], pixels)
 
     template_slides = []
     for index, record in enumerate(release["templates"], 1):
@@ -361,15 +365,21 @@ def _prepare_catalog_library(tmp_path: Path) -> tuple[Path, dict]:
             }
         )
     (library / "page-templates.manifest.json").write_text(
-        json.dumps({"slideCount": 10, "artifactReimportSlideCount": 10, "slides": template_slides}),
+        json.dumps(
+            {
+                "slideCount": len(template_slides),
+                "artifactReimportSlideCount": len(template_slides),
+                "slides": template_slides,
+            }
+        ),
         encoding="utf-8",
     )
     _write_test_pptx(library / "page-templates.pptx", release["templates"], component_deck=False)
     return library, release
 
 
-def test_catalog_cli_builds_28_components_10_templates_and_portable_gallery(tmp_path: Path):
-    library, _ = _prepare_catalog_library(tmp_path)
+def test_catalog_cli_builds_config_driven_counts_and_portable_gallery(tmp_path: Path):
+    library, release = _prepare_catalog_library(tmp_path)
     result = subprocess.run(
         [
             sys.executable,
@@ -386,21 +396,41 @@ def test_catalog_cli_builds_28_components_10_templates_and_portable_gallery(tmp_
     )
     assert result.returncode == 0, result.stderr
     registry = json.loads((library / "component-registry.yaml").read_text(encoding="utf-8"))
-    assert registry["version"] == "0.1.0"
-    assert len(registry["components"]) == 28
-    assert len(registry["templates"]) == 10
+    assert registry["version"] == release["version"]
+    assert len(registry["components"]) == len(release["components"])
+    assert len(registry["templates"]) == len(release["templates"])
+    assert registry["component_count"] == len(release["components"])
+    assert registry["template_count"] == len(release["templates"])
     all_ids = [record["component_id"] for record in registry["components"]]
     all_ids += [record["template_id"] for record in registry["templates"]]
-    assert len(all_ids) == len(set(all_ids)) == 38
+    assert len(all_ids) == len(set(all_ids)) == len(release["components"]) + len(release["templates"])
     assert all(record["preview_path"].startswith("previews/") for record in registry["components"])
     assert all(len(record["visual_fingerprint"]) == 16 for record in registry["components"])
     assert all(record["structural_fingerprint"].startswith("v2|") for record in registry["components"])
     html = (library / "index.html").read_text(encoding="utf-8")
+    assert f"{len(release['components'])} 个可编辑组件 · {len(release['templates'])} 个整页模板" in html
     assert "蓝色标题栏" in html
     assert "来源：《数据消费驱动业务增长" in html
     assert "native-editable" in html
     assert "previews/components/frame-titlebar-blue-001.png" in html
     assert "<base" not in html.lower()
+
+
+def test_catalog_builds_without_fixed_release_size(tmp_path: Path):
+    library, release = _prepare_catalog_library(tmp_path)
+    shrunk_components = release["components"][:-1]
+    pixels = [[x * 28 for x in range(9)] for _ in range(8)]
+    _write_component_deck_and_manifest(library, shrunk_components, pixels)
+    shrunk = {**release, "components": shrunk_components}
+    config = tmp_path / "shrunk-release.yaml"
+    config.write_text(json.dumps(shrunk), encoding="utf-8")
+
+    registry = build_catalog(config, library, release["version"])
+
+    assert registry["component_count"] == len(shrunk_components)
+    assert registry["template_count"] == len(release["templates"])
+    html = (library / "index.html").read_text(encoding="utf-8")
+    assert f"{len(shrunk_components)} 个可编辑组件 · {len(release['templates'])} 个整页模板" in html
 
 
 def test_catalog_cli_rejects_duplicate_ids_before_writing(tmp_path: Path):

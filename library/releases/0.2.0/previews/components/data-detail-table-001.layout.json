@@ -1,0 +1,1161 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/e4z2xy",
+    "id": "e4z2xy",
+    "slide": 27,
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oby507a9",
+      "id": "1",
+      "name": "component:data-detail-table-001:title",
+      "bbox": [
+        170,
+        42,
+        940,
+        56
+      ],
+      "geometry": "rect",
+      "text": "经营明细把产品使用与业务结果放在同一口径下",
+      "textPreview": "经营明细把产品使用与业务结果放在同一口径下",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "经营明细把产品使用与业务结果放在同一口径下"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "经营明细把产品使用与业务结果放在同一口径下",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "经营明细把产品使用与业务结果放在同一口径下",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/na5o72to",
+      "id": "2",
+      "name": "component:data-detail-table-001:subtitle",
+      "bbox": [
+        170,
+        102,
+        940,
+        34
+      ],
+      "geometry": "rect",
+      "text": "列单位：次 / 户 / %",
+      "textPreview": "列单位：次 / 户 / %",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#697386",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "列单位：次 / 户 / %"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "列单位：次 / 户 / %",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#697386",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "列单位：次 / 户 / %",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#697386",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/fqd4bils",
+      "id": "3",
+      "name": "component:data-detail-table-001:table",
+      "bbox": [
+        80,
+        156,
+        1120,
+        466
+      ],
+      "text": "区域 | 使用次数 | 新增客户 | 转化率\n区域一 | 520 次 | 86 户 | 12 %\n区域二 | 610 次 | 98 户 | 14 %\n区域三 | 730 次 | 112 户 | 16 %\n区域四 | 840 次 | 126 户 | 18 %\n区域五 | 960 次 | 148 户 | 21 %",
+      "textPreview": "区域 | 使用次数 | 新增客户 | 转化率 | 区域一 | 520 次 | 86 户 | 12 % | 区域二 | 610 次 | 98 户 | 14 % | 区域三 | 730 次 | 112 户 | 16 % | 区域四 | 840 次 | 126 户 | 18 % ...",
+      "rows": 6,
+      "cols": 4,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            80,
+            156,
+            250,
+            77.67
+          ],
+          "text": "区域",
+          "textPreview": "区域",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "区域",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "区域",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            330,
+            156,
+            290,
+            77.67
+          ],
+          "text": "使用次数",
+          "textPreview": "使用次数",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "使用次数",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "使用次数",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "bbox": [
+            620,
+            156,
+            290,
+            77.67
+          ],
+          "text": "新增客户",
+          "textPreview": "新增客户",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "新增客户",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "新增客户",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 4,
+          "bbox": [
+            910,
+            156,
+            290,
+            77.67
+          ],
+          "text": "转化率",
+          "textPreview": "转化率",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "转化率",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "转化率",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            80,
+            233.67,
+            250,
+            77.67
+          ],
+          "text": "区域一",
+          "textPreview": "区域一",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "区域一",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "区域一",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            330,
+            233.67,
+            290,
+            77.67
+          ],
+          "text": "520 次",
+          "textPreview": "520 次",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "520 次",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "520 次",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 2,
+          "column": 3,
+          "bbox": [
+            620,
+            233.67,
+            290,
+            77.67
+          ],
+          "text": "86 户",
+          "textPreview": "86 户",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "86 户",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "86 户",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 2,
+          "column": 4,
+          "bbox": [
+            910,
+            233.67,
+            290,
+            77.67
+          ],
+          "text": "12 %",
+          "textPreview": "12 %",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "12 %",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "12 %",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            80,
+            311.33,
+            250,
+            77.67
+          ],
+          "text": "区域二",
+          "textPreview": "区域二",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "区域二",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "区域二",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            330,
+            311.33,
+            290,
+            77.67
+          ],
+          "text": "610 次",
+          "textPreview": "610 次",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "610 次",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "610 次",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 3,
+          "column": 3,
+          "bbox": [
+            620,
+            311.33,
+            290,
+            77.67
+          ],
+          "text": "98 户",
+          "textPreview": "98 户",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "98 户",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "98 户",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 3,
+          "column": 4,
+          "bbox": [
+            910,
+            311.33,
+            290,
+            77.67
+          ],
+          "text": "14 %",
+          "textPreview": "14 %",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "14 %",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "14 %",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            80,
+            389,
+            250,
+            77.67
+          ],
+          "text": "区域三",
+          "textPreview": "区域三",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "区域三",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "区域三",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            330,
+            389,
+            290,
+            77.67
+          ],
+          "text": "730 次",
+          "textPreview": "730 次",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "730 次",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "730 次",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 4,
+          "column": 3,
+          "bbox": [
+            620,
+            389,
+            290,
+            77.67
+          ],
+          "text": "112 户",
+          "textPreview": "112 户",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "112 户",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "112 户",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "row": 4,
+          "column": 4,
+          "bbox": [
+            910,
+            389,
+            290,
+            77.67
+          ],
+          "text": "16 %",
+          "textPreview": "16 %",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "16 %",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "16 %",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            80,
+            466.67,
+            250,
+            77.67
+          ],
+          "text": "区域四",
+          "textPreview": "区域四",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "区域四",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "区域四",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            330,
+            466.67,
+            290,
+            77.67
+          ],
+          "text": "840 次",
+          "textPreview": "840 次",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "840 次",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "840 次",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "row": 5,
+          "column": 3,
+          "bbox": [
+            620,
+            466.67,
+            290,
+            77.67
+          ],
+          "text": "126 户",
+          "textPreview": "126 户",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "126 户",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "126 户",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 20,
+          "row": 5,
+          "column": 4,
+          "bbox": [
+            910,
+            466.67,
+            290,
+            77.67
+          ],
+          "text": "18 %",
+          "textPreview": "18 %",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "18 %",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "18 %",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 21,
+          "row": 6,
+          "column": 1,
+          "bbox": [
+            80,
+            544.33,
+            250,
+            77.67
+          ],
+          "text": "区域五",
+          "textPreview": "区域五",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "区域五",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "区域五",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 22,
+          "row": 6,
+          "column": 2,
+          "bbox": [
+            330,
+            544.33,
+            290,
+            77.67
+          ],
+          "text": "960 次",
+          "textPreview": "960 次",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "960 次",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "960 次",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 23,
+          "row": 6,
+          "column": 3,
+          "bbox": [
+            620,
+            544.33,
+            290,
+            77.67
+          ],
+          "text": "148 户",
+          "textPreview": "148 户",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "148 户",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "148 户",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 24,
+          "row": 6,
+          "column": 4,
+          "bbox": [
+            910,
+            544.33,
+            290,
+            77.67
+          ],
+          "text": "21 %",
+          "textPreview": "21 %",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "21 %",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "21 %",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x076dwr6",
+      "id": "4",
+      "name": "catalog-label:data-detail-table-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "经营明细表｜data-detail-table-001",
+      "textPreview": "经营明细表｜data-detail-table-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "经营明细表｜data-detail-table-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "经营明细表｜data-detail-table-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "经营明细表｜data-detail-table-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

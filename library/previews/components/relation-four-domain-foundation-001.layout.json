@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/ukq185",
-    "id": "ukq185",
+    "aid": "sl/rz3nji",
+    "id": "rz3nji",
     "slide": 12,
-    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/x0rql8jm",
+      "aid": "sh/ehw3e183",
       "id": "1",
       "name": "component:relation-four-domain-foundation-001:connector:foundation",
       "bbox": [
@@ -81,7 +81,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ax07atkb",
+      "aid": "sh/14nm9g7e",
       "id": "2",
       "name": "component:relation-four-domain-foundation-001:node:1",
       "bbox": [
@@ -152,7 +152,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/by98jy1w",
+      "aid": "sh/03elgbq9",
       "id": "3",
       "name": "component:relation-four-domain-foundation-001:node:2",
       "bbox": [
@@ -223,7 +223,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/obip8j25",
+      "aid": "sh/n6p4bqpk",
       "id": "4",
       "name": "component:relation-four-domain-foundation-001:node:3",
       "bbox": [
@@ -294,7 +294,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9wrqhojq",
+      "aid": "sh/25w3il8z",
       "id": "5",
       "name": "component:relation-four-domain-foundation-001:node:4",
       "bbox": [
@@ -365,7 +365,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m9g769kz",
+      "aid": "sh/p87mdg7q",
       "id": "6",
       "name": "component:relation-four-domain-foundation-001:foundation",
       "bbox": [
@@ -436,7 +436,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/napofe1k",
+      "aid": "sh/o7ylkvq5",
       "id": "7",
       "name": "component:relation-four-domain-foundation-001:caption",
       "bbox": [
@@ -506,7 +506,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/872pkn29",
+      "aid": "sh/jalkzmpg",
       "id": "8",
       "name": "catalog-label:relation-four-domain-foundation-001",
       "bbox": [

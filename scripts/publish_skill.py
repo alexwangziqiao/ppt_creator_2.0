@@ -7,6 +7,7 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -27,6 +28,9 @@ FORBIDDEN_PARTS = {
 }
 PRESENTATION_SUFFIXES = {".ppt", ".pptx", ".odp"}
 ALLOWED_LIBRARY_PRESENTATIONS = {"editable-components.pptx", "page-templates.pptx"}
+RELEASED_LIBRARY_PRESENTATION = re.compile(
+    r"^releases/\d+\.\d+\.\d+/(?:editable-components|page-templates)\.pptx$"
+)
 AUTHORING_FILES = (
     "SKILL.md",
     "agents/openai.yaml",
@@ -132,6 +136,10 @@ def _reject_source_leaks(library: Path, components: Path) -> None:
                 path.is_file()
                 and path.suffix.lower() in PRESENTATION_SUFFIXES
                 and relative.as_posix() not in allowed_presentations
+                and not (
+                    root == library
+                    and RELEASED_LIBRARY_PRESENTATION.fullmatch(relative.as_posix())
+                )
             ):
                 raise ValueError(f"forbidden source material in {root.name}: {path}")
 

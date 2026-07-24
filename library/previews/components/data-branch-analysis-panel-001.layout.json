@@ -1,0 +1,1102 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/u42d6x",
+    "id": "u42d6x",
+    "slide": 49,
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsbehcrm",
+      "id": "1",
+      "name": "component:data-branch-analysis-panel-001:title",
+      "bbox": [
+        170,
+        42,
+        940,
+        56
+      ],
+      "geometry": "rect",
+      "text": "分支机构经营分析",
+      "textPreview": "分支机构经营分析",
+      "resolvedFontSize": 35,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 35,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "分支机构经营分析"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "分支机构经营分析",
+          "resolvedTextStyle": {
+            "fontSize": 35,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "分支机构经营分析",
+              "fontSize": 35,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6pkfmx8v",
+      "id": "2",
+      "name": "component:data-branch-analysis-panel-001:subtitle",
+      "bbox": [
+        170,
+        102,
+        940,
+        34
+      ],
+      "geometry": "rect",
+      "text": "示例口径：分板块经营表现｜列单位：亿元 / %",
+      "textPreview": "示例口径：分板块经营表现｜列单位：亿元 / %",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#697386",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 6,
+          "right": 8,
+          "bottom": 6,
+          "left": 8
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例口径：分板块经营表现｜列单位：亿元 / %"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例口径：分板块经营表现｜列单位：亿元 / %",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#697386",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例口径：分板块经营表现｜列单位：亿元 / %",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#697386",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/i98zi5kz",
+      "id": "3",
+      "name": "component:data-branch-analysis-panel-001:table",
+      "bbox": [
+        72,
+        156,
+        620,
+        300
+      ],
+      "text": "业务板块 | 规模 | 同比 | 完成率\n零售存款 | 420 亿元 | +6.2% | 102%\n财富管理 | 180 亿元 | +8.1% | 105%\n零售贷款 | 260 亿元 | +5.4% | 98%\n中间业务 | 36 亿元 | +9.6% | 110%",
+      "textPreview": "业务板块 | 规模 | 同比 | 完成率 | 零售存款 | 420 亿元 | +6.2% | 102% | 财富管理 | 180 亿元 | +8.1% | 105% | 零售贷款 | 260 亿元 | +5.4% | 98% | 中间业务 | 36 亿元 | +9.6% |...",
+      "rows": 5,
+      "cols": 4,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            72,
+            156,
+            170,
+            60
+          ],
+          "text": "业务板块",
+          "textPreview": "业务板块",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "业务板块",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "业务板块",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            242,
+            156,
+            170,
+            60
+          ],
+          "text": "规模",
+          "textPreview": "规模",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "规模",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "规模",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "bbox": [
+            412,
+            156,
+            130,
+            60
+          ],
+          "text": "同比",
+          "textPreview": "同比",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "同比",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "同比",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 4,
+          "bbox": [
+            542,
+            156,
+            150,
+            60
+          ],
+          "text": "完成率",
+          "textPreview": "完成率",
+          "fillColor": "#0048BF",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "完成率",
+              "resolvedTextStyle": {
+                "fontSize": 17,
+                "typeface": "微软雅黑",
+                "color": "#FFFFFF",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "完成率",
+                  "fontSize": 17,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            72,
+            216,
+            170,
+            60
+          ],
+          "text": "零售存款",
+          "textPreview": "零售存款",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "零售存款",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "零售存款",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            242,
+            216,
+            170,
+            60
+          ],
+          "text": "420 亿元",
+          "textPreview": "420 亿元",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "420 亿元",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "420 亿元",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 2,
+          "column": 3,
+          "bbox": [
+            412,
+            216,
+            130,
+            60
+          ],
+          "text": "+6.2%",
+          "textPreview": "+6.2%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "+6.2%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "+6.2%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 2,
+          "column": 4,
+          "bbox": [
+            542,
+            216,
+            150,
+            60
+          ],
+          "text": "102%",
+          "textPreview": "102%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "102%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "102%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            72,
+            276,
+            170,
+            60
+          ],
+          "text": "财富管理",
+          "textPreview": "财富管理",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "财富管理",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "财富管理",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            242,
+            276,
+            170,
+            60
+          ],
+          "text": "180 亿元",
+          "textPreview": "180 亿元",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "180 亿元",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "180 亿元",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 3,
+          "column": 3,
+          "bbox": [
+            412,
+            276,
+            130,
+            60
+          ],
+          "text": "+8.1%",
+          "textPreview": "+8.1%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "+8.1%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "+8.1%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 3,
+          "column": 4,
+          "bbox": [
+            542,
+            276,
+            150,
+            60
+          ],
+          "text": "105%",
+          "textPreview": "105%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "105%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "105%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            72,
+            336,
+            170,
+            60
+          ],
+          "text": "零售贷款",
+          "textPreview": "零售贷款",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "零售贷款",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "零售贷款",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            242,
+            336,
+            170,
+            60
+          ],
+          "text": "260 亿元",
+          "textPreview": "260 亿元",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "260 亿元",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "260 亿元",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 4,
+          "column": 3,
+          "bbox": [
+            412,
+            336,
+            130,
+            60
+          ],
+          "text": "+5.4%",
+          "textPreview": "+5.4%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "+5.4%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "+5.4%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "row": 4,
+          "column": 4,
+          "bbox": [
+            542,
+            336,
+            150,
+            60
+          ],
+          "text": "98%",
+          "textPreview": "98%",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "98%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "98%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            72,
+            396,
+            170,
+            60
+          ],
+          "text": "中间业务",
+          "textPreview": "中间业务",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "中间业务",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "中间业务",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "center"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            242,
+            396,
+            170,
+            60
+          ],
+          "text": "36 亿元",
+          "textPreview": "36 亿元",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "36 亿元",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "36 亿元",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "row": 5,
+          "column": 3,
+          "bbox": [
+            412,
+            396,
+            130,
+            60
+          ],
+          "text": "+9.6%",
+          "textPreview": "+9.6%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "+9.6%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "+9.6%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 20,
+          "row": 5,
+          "column": 4,
+          "bbox": [
+            542,
+            396,
+            150,
+            60
+          ],
+          "text": "110%",
+          "textPreview": "110%",
+          "fillColor": "#F5F8FC",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "110%",
+              "resolvedTextStyle": {
+                "fontSize": 16,
+                "typeface": "微软雅黑",
+                "color": "#2E2E38",
+                "bold": true,
+                "alignment": "left"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "110%",
+                  "fontSize": 16,
+                  "typeface": "微软雅黑",
+                  "color": "#2E2E38",
+                  "bold": true,
+                  "alignment": "left"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "chart",
+      "scope": "slide",
+      "aid": "ch/gje90ne9",
+      "id": "4",
+      "name": "component:data-branch-analysis-panel-001:chart",
+      "bbox": [
+        720,
+        156,
+        490,
+        300
+      ],
+      "chartType": "bar"
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l4bedsra",
+      "id": "5",
+      "name": "component:data-branch-analysis-panel-001:commentary",
+      "bbox": [
+        72,
+        490,
+        1136,
+        120
+      ],
+      "geometry": "roundRect",
+      "text": "示例点评：各板块总体保持稳健增长，财富管理贡献持续提升，需关注贷款收益率变化。",
+      "textPreview": "示例点评：各板块总体保持稳健增长，财富管理贡献持续提升，需关注贷款收益率变化。",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 12,
+          "right": 20,
+          "bottom": 12,
+          "left": 20
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "示例点评：各板块总体保持稳健增长，财富管理贡献持续提升，需关注贷款收益率变化。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "示例点评：各板块总体保持稳健增长，财富管理贡献持续提升，需关注贷款收益率变化。",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "示例点评：各板块总体保持稳健增长，财富管理贡献持续提升，需关注贷款收益率变化。",
+              "fontSize": 18,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#EAF3FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y10fixsz",
+      "id": "6",
+      "name": "catalog-label:data-branch-analysis-panel-001",
+      "bbox": [
+        710,
+        684,
+        540,
+        28
+      ],
+      "geometry": "roundRect",
+      "text": "分行经营分析版式（表格+图表+点评）｜data-branch-analysis-panel-001",
+      "textPreview": "分行经营分析版式（表格+图表+点评）｜data-branch-analysis-panel-001",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "微软雅黑",
+        "color": "#0048BF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 1,
+          "right": 10,
+          "bottom": 1,
+          "left": 10
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "分行经营分析版式（表格+图表+点评）｜data-branch-analysis-panel-001"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "分行经营分析版式（表格+图表+点评）｜data-branch-analysis-panel-001",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "微软雅黑",
+            "color": "#0048BF",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "分行经营分析版式（表格+图表+点评）｜data-branch-analysis-panel-001",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#0048BF",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8E2F0",
+      "lineWidth": 1
+    }
+  ],
+  "composeRuns": []
+}

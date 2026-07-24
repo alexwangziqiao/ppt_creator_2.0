@@ -36,6 +36,7 @@ ALLOWED_PRESENTATIONS = {
 }
 FORBIDDEN_VISIBLE_TEXT = {
     "南京银行",
+    "总行零售金融部",
     "南京",
     "徐小锋",
     "鑫星榜",
@@ -118,14 +119,14 @@ def _notes_for_slide(package: zipfile.ZipFile, slide_part: str) -> str:
     return _text(ET.fromstring(package.read(target)))
 
 
-def _audit_deck(path: Path, expected_slides: int, errors: list[str]) -> tuple[int, int, list[str], list[str]]:
+def _audit_deck(path: Path, expected_slides: int | None, errors: list[str]) -> tuple[int, int, list[str], list[str]]:
     try:
         with zipfile.ZipFile(path) as package:
             corrupt = package.testzip()
             if corrupt:
                 errors.append(f"bad CRC in {path.name}: {corrupt}")
             slides = _presentation_slides(package)
-            if len(slides) != expected_slides:
+            if expected_slides is not None and len(slides) != expected_slides:
                 errors.append(f"wrong slide count in {path.name}: {len(slides)} != {expected_slides}")
             external = []
             for name in package.namelist():
@@ -189,12 +190,16 @@ def _declares_export(module_text: str, export_name: str) -> bool:
 def _validate_registry(skill_root: Path, registry: dict, decks: dict[str, tuple[list[str], list[str]]], errors: list[str]) -> None:
     components = registry.get("components")
     templates = registry.get("templates")
-    if not isinstance(components, list) or len(components) != 28:
-        errors.append("registry must contain exactly 28 components")
+    if not isinstance(components, list) or not components:
+        errors.append("registry must contain a non-empty component list")
         components = components if isinstance(components, list) else []
-    if not isinstance(templates, list) or len(templates) != 10:
-        errors.append("registry must contain exactly 10 templates")
+    if not isinstance(templates, list) or not templates:
+        errors.append("registry must contain a non-empty template list")
         templates = templates if isinstance(templates, list) else []
+    if registry.get("component_count") != len(components):
+        errors.append("declared component_count does not match registry component records")
+    if registry.get("template_count") != len(templates):
+        errors.append("declared template_count does not match registry template records")
     records = [*components, *templates]
     seen: set[str] = set()
     for index, record in enumerate(records):
@@ -312,26 +317,56 @@ def validate(skill_root: Path) -> dict[str, int | str]:
             errors.append(f"invalid style-tokens.json: {exc}")
     component_path = skill_root / "assets" / "editable-components.pptx"
     template_path = skill_root / "assets" / "page-templates.pptx"
-    component_count, component_external, component_slides, component_notes = _audit_deck(component_path, 28, errors)
-    template_count, template_external, template_slides, template_notes = _audit_deck(template_path, 10, errors)
     registry_file = skill_root / "references" / "component-registry.yaml"
-    components = templates = 0
+    registry: dict | None = None
     if registry_file.is_file():
         try:
-            registry = json.loads(registry_file.read_text(encoding="utf-8"))
-            components = len(registry.get("components", []))
-            templates = len(registry.get("templates", []))
-            _validate_registry(
-                skill_root,
-                registry,
-                {
-                    "editable-components.pptx": (component_slides, component_notes),
-                    "page-templates.pptx": (template_slides, template_notes),
-                },
-                errors,
-            )
+            loaded = json.loads(registry_file.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                registry = loaded
+            else:
+                errors.append("invalid component registry: expected one object")
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"invalid component registry: {exc}")
+    expected_components = (
+        len(registry["components"])
+        if isinstance(registry, dict) and isinstance(registry.get("components"), list) and registry["components"]
+        else None
+    )
+    expected_templates = (
+        len(registry["templates"])
+        if isinstance(registry, dict) and isinstance(registry.get("templates"), list) and registry["templates"]
+        else None
+    )
+    component_count, component_external, component_slides, component_notes = _audit_deck(
+        component_path, expected_components, errors
+    )
+    template_count, template_external, template_slides, template_notes = _audit_deck(
+        template_path, expected_templates, errors
+    )
+    components = templates = 0
+    if registry is not None:
+        components = len(registry.get("components", []))
+        templates = len(registry.get("templates", []))
+        if components != component_count:
+            errors.append(
+                "registry component records must match editable-components.pptx slide count: "
+                f"{components} != {component_count}"
+            )
+        if templates != template_count:
+            errors.append(
+                "registry template records must match page-templates.pptx slide count: "
+                f"{templates} != {template_count}"
+            )
+        _validate_registry(
+            skill_root,
+            registry,
+            {
+                "editable-components.pptx": (component_slides, component_notes),
+                "page-templates.pptx": (template_slides, template_notes),
+            },
+            errors,
+        )
     if errors:
         raise ValueError("\n".join(dict.fromkeys(errors)))
     return {

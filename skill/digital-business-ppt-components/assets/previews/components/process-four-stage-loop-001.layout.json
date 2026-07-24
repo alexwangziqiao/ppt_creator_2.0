@@ -2,13 +2,13 @@
   "schema": "openai.presentation.layout/v4",
   "unit": "px",
   "slide": {
-    "aid": "sl/eafdlf",
-    "id": "eafdlf",
+    "aid": "sl/77bfi4",
+    "id": "77bfi4",
     "slide": 15,
-    "layoutId": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+    "layoutId": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
     "layoutName": "Title Slide",
     "layoutType": "title",
-    "masterLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+    "masterLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
     "masterLayoutName": "Master",
     "backgroundColor": "#FFFFFF",
     "frame": {
@@ -45,15 +45,15 @@
   "inheritedLayers": [
     {
       "scope": "layout",
-      "id": "485968a6-a8e4-4ea2-a8a4-f986ac5f7ec0",
+      "id": "5f282bf1-2a56-4007-bc1e-2999887e8adb",
       "name": "Title Slide",
       "type": "title",
-      "parentLayoutId": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "parentLayoutId": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "elements": []
     },
     {
       "scope": "master",
-      "id": "712cdc19-0cdd-40c6-b5cb-ab0c782fe46e",
+      "id": "8e39a9a5-abbe-40ca-905d-ccc741501f52",
       "name": "Master",
       "type": "master",
       "elements": []
@@ -64,7 +64,7 @@
       "order": 1,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/onahcjqt",
+      "aid": "sh/rapkfm5s",
       "id": "1",
       "name": "component:process-four-stage-loop-001:title",
       "bbox": [
@@ -133,7 +133,7 @@
       "order": 2,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/3mhg3e98",
+      "aid": "sh/cbyl8rmd",
       "id": "2",
       "name": "component:process-four-stage-loop-001:connector:ring",
       "bbox": [
@@ -150,7 +150,7 @@
       "order": 3,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/2l8za983",
+      "aid": "sh/dc7mhwny",
       "id": "3",
       "name": "component:process-four-stage-loop-001:connector:1",
       "bbox": [
@@ -168,7 +168,7 @@
       "order": 4,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xcji9orq",
+      "aid": "sh/ilw32h4b",
       "id": "4",
       "name": "component:process-four-stage-loop-001:connector:2",
       "bbox": [
@@ -186,7 +186,7 @@
       "order": 5,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/cbahgjq5",
+      "aid": "sh/3m5kbm5w",
       "id": "5",
       "name": "component:process-four-stage-loop-001:connector:3",
       "bbox": [
@@ -204,7 +204,7 @@
       "order": 6,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ba1g7y9k",
+      "aid": "sh/47el4rmh",
       "id": "6",
       "name": "component:process-four-stage-loop-001:connector:4",
       "bbox": [
@@ -222,7 +222,7 @@
       "order": 7,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/q9szet8z",
+      "aid": "sh/p872dwnm",
       "id": "7",
       "name": "component:process-four-stage-loop-001:center",
       "bbox": [
@@ -292,7 +292,7 @@
       "order": 8,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/lg3id8rm",
+      "aid": "sh/uhw3yh4z",
       "id": "8",
       "name": "component:process-four-stage-loop-001:node:1:card",
       "bbox": [
@@ -310,7 +310,7 @@
       "order": 9,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/kfuhk3q1",
+      "aid": "sh/vi5k725k",
       "id": "9",
       "name": "component:process-four-stage-loop-001:node:1:node-title:text",
       "bbox": [
@@ -379,7 +379,7 @@
       "order": 10,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/m9k7a1kf",
+      "aid": "sh/r2t8zidg",
       "id": "10",
       "name": "component:process-four-stage-loop-001:node:1:detail",
       "bbox": [
@@ -446,7 +446,7 @@
       "order": 11,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/nato36l0",
+      "aid": "sh/q1k76dcv",
       "id": "11",
       "name": "component:process-four-stage-loop-001:node:2:card",
       "bbox": [
@@ -464,7 +464,7 @@
       "order": 12,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ob2pcb2l",
+      "aid": "sh/d4bq18vm",
       "id": "12",
       "name": "component:process-four-stage-loop-001:node:2:node-title:text",
       "bbox": [
@@ -533,7 +533,7 @@
       "order": 13,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/9cb65w36",
+      "aid": "sh/c32p83u1",
       "id": "13",
       "name": "component:process-four-stage-loop-001:node:2:detail",
       "bbox": [
@@ -600,7 +600,7 @@
       "order": 14,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/adk7e1kr",
+      "aid": "sh/z6t83idc",
       "id": "14",
       "name": "component:process-four-stage-loop-001:node:3:card",
       "bbox": [
@@ -618,7 +618,7 @@
       "order": 15,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/beto76lw",
+      "aid": "sh/y5k7adcr",
       "id": "15",
       "name": "component:process-four-stage-loop-001:node:3:node-title:text",
       "bbox": [
@@ -687,7 +687,7 @@
       "order": 16,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/wfmpgb2h",
+      "aid": "sh/l8vq5svi",
       "id": "16",
       "name": "component:process-four-stage-loop-001:node:3:detail",
       "bbox": [
@@ -754,7 +754,7 @@
       "order": 17,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/xgv69g32",
+      "aid": "sh/07m9cnux",
       "id": "17",
       "name": "component:process-four-stage-loop-001:node:4:card",
       "bbox": [
@@ -772,7 +772,7 @@
       "order": 18,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/qh0n2h47",
+      "aid": "sh/fa98ryd8",
       "id": "18",
       "name": "component:process-four-stage-loop-001:node:4:node-title:text",
       "bbox": [
@@ -841,7 +841,7 @@
       "order": 19,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/ri9ovmls",
+      "aid": "sh/u907ytcn",
       "id": "19",
       "name": "component:process-four-stage-loop-001:node:4:detail",
       "bbox": [
@@ -908,7 +908,7 @@
       "order": 20,
       "kind": "shape",
       "scope": "slide",
-      "aid": "sh/fm543i1k",
+      "aid": "sh/ipob61wb",
       "id": "20",
       "name": "catalog-label:process-four-stage-loop-001",
       "bbox": [

@@ -1,0 +1,1831 @@
+{
+  "version": "0.2.0",
+  "source_deck_id": "2026-peak-season-retail-finance-review",
+  "templates": [
+    {
+      "template_id": "layout-multilayer-architecture-001",
+      "name_zh": "多层能力架构",
+      "category": "page-template",
+      "keywords": [
+        "多层架构",
+        "能力底座"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-multilayer-architecture-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-dual-flywheel-system-001",
+      "name_zh": "双飞轮运营体系",
+      "category": "page-template",
+      "keywords": [
+        "双飞轮",
+        "运营体系"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 13,
+      "source_slide_title": "全面打造数字化产品运营体系",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-dual-flywheel-system-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-business-panorama-001",
+      "name_zh": "业务全景地图",
+      "category": "page-template",
+      "keywords": [
+        "业务全景",
+        "能力地图"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 27,
+      "source_slide_title": "数字化产品赋能业务实践全景图",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-business-panorama-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-four-stage-evolution-001",
+      "name_zh": "四阶段演进路径",
+      "category": "page-template",
+      "keywords": [
+        "四阶段",
+        "演进路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 29,
+      "source_slide_title": "零售客户画像产品形态的演变进程",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-four-stage-evolution-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-multistage-operating-loop-001",
+      "name_zh": "多阶段运营闭环",
+      "category": "page-template",
+      "keywords": [
+        "运营闭环",
+        "精准触达"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-multistage-operating-loop-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-dual-loop-mechanism-001",
+      "name_zh": "双轨闭环机制",
+      "category": "page-template",
+      "keywords": [
+        "双轨闭环",
+        "工作机制"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 76,
+      "source_slide_title": "三类工作机制全面保障全行数据消费",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-dual-loop-mechanism-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-performance-scorecard-001",
+      "name_zh": "综合经营成绩页",
+      "category": "page-template",
+      "keywords": [
+        "经营成绩",
+        "指标排行"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-performance-scorecard-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-dual-target-charts-001",
+      "name_zh": "双图表目标页",
+      "category": "page-template",
+      "keywords": [
+        "目标图表",
+        "培养计划"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 18,
+      "source_slide_title": "“数据先锋”培养计划",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-dual-target-charts-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-ranking-group-comparison-001",
+      "name_zh": "排行榜与分组对比",
+      "category": "page-template",
+      "keywords": [
+        "排行榜",
+        "分组对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 25,
+      "source_slide_title": "数字化产品与人才匹配",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-ranking-group-comparison-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "template_id": "layout-detail-trend-001",
+      "name_zh": "明细表与趋势曲线",
+      "category": "page-template",
+      "keywords": [
+        "明细表",
+        "趋势曲线"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 71,
+      "source_slide_title": "产品使用次数和业务结果关联分析",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "body-copy",
+        "business-values",
+        "images",
+        "logo"
+      ],
+      "target_module": "scripts/build_page_templates.mjs",
+      "target_export": "buildPageTemplate",
+      "target_module_export": "scripts/build_page_templates.mjs#buildPageTemplate",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/templates/layout-detail-trend-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    }
+  ],
+  "components": [
+    {
+      "component_id": "frame-titlebar-blue-001",
+      "name_zh": "蓝色标题栏",
+      "category": "frame",
+      "keywords": [
+        "标题栏",
+        "页眉"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "title",
+        "fill-color",
+        "logo"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderTitleBar",
+      "target_module_export": "components/shared/primitives.mjs#renderTitleBar",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/frame-titlebar-blue-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "frame-section-divider-001",
+      "name_zh": "章节分隔页",
+      "category": "frame",
+      "keywords": [
+        "章节页",
+        "分隔"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "section-number",
+        "section-title",
+        "fill-color",
+        "logo"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderSectionDivider",
+      "target_module_export": "components/shared/primitives.mjs#renderSectionDivider",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/frame-section-divider-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "frame-conclusion-strip-001",
+      "name_zh": "结论强调条",
+      "category": "frame",
+      "keywords": [
+        "结论条",
+        "强调"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "conclusion-text",
+        "fill-color"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderConclusionStrip",
+      "target_module_export": "components/shared/primitives.mjs#renderConclusionStrip",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/frame-conclusion-strip-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "info-number-highlight-001",
+      "name_zh": "数字强调卡",
+      "category": "information",
+      "keywords": [
+        "数字强调",
+        "指标"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "value",
+        "unit",
+        "label",
+        "accent-color"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderNumberHighlight",
+      "target_module_export": "components/shared/primitives.mjs#renderNumberHighlight",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/info-number-highlight-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "info-label-pill-001",
+      "name_zh": "信息标签胶囊",
+      "category": "information",
+      "keywords": [
+        "标签",
+        "胶囊"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "label",
+        "fill-color"
+      ],
+      "target_module": "components/shared/primitives.mjs",
+      "target_export": "renderLabelPill",
+      "target_module_export": "components/shared/primitives.mjs#renderLabelPill",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/info-label-pill-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-multilayer-foundation-001",
+      "name_zh": "多层能力底座",
+      "category": "architecture",
+      "keywords": [
+        "多层架构",
+        "能力底座"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "layer-labels",
+        "foundation-label",
+        "colors",
+        "logo"
+      ],
+      "target_module": "components/architecture/multilayer.mjs",
+      "target_export": "renderMultilayerFoundation",
+      "target_module_export": "components/architecture/multilayer.mjs#renderMultilayerFoundation",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-multilayer-foundation-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-capability-flywheel-001",
+      "name_zh": "能力建设飞轮",
+      "category": "architecture",
+      "keywords": [
+        "能力飞轮",
+        "循环关系"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "node-labels",
+        "center-label",
+        "colors"
+      ],
+      "target_module": "components/architecture/multilayer.mjs",
+      "target_export": "renderCapabilityFlywheel",
+      "target_module_export": "components/architecture/multilayer.mjs#renderCapabilityFlywheel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-capability-flywheel-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-three-layer-architecture-001",
+      "name_zh": "三层能力架构",
+      "category": "architecture",
+      "keywords": [
+        "三层架构",
+        "分层能力"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 3,
+      "source_slide_title": "部门整体工作框架",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "layer-labels",
+        "item-labels",
+        "colors"
+      ],
+      "target_module": "components/architecture/multilayer.mjs",
+      "target_export": "renderThreeLayerArchitecture",
+      "target_module_export": "components/architecture/multilayer.mjs#renderThreeLayerArchitecture",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-three-layer-architecture-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-dual-flywheel-001",
+      "name_zh": "双飞轮运营体系",
+      "category": "architecture",
+      "keywords": [
+        "双飞轮",
+        "运营体系"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 13,
+      "source_slide_title": "全面打造数字化产品运营体系",
+      "recommended_item_count": 8,
+      "replaceable_fields": [
+        "left-nodes",
+        "right-nodes",
+        "center-labels",
+        "colors"
+      ],
+      "target_module": "components/architecture/dual-flywheel.mjs",
+      "target_export": "renderDualFlywheel",
+      "target_module_export": "components/architecture/dual-flywheel.mjs#renderDualFlywheel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-dual-flywheel-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-value-chain-001",
+      "name_zh": "价值链协同路径",
+      "category": "architecture",
+      "keywords": [
+        "价值链",
+        "协同路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 13,
+      "source_slide_title": "全面打造数字化产品运营体系",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "stage-labels",
+        "descriptions",
+        "colors"
+      ],
+      "target_module": "components/architecture/dual-flywheel.mjs",
+      "target_export": "renderValueChain",
+      "target_module_export": "components/architecture/dual-flywheel.mjs#renderValueChain",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-value-chain-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-business-panorama-001",
+      "name_zh": "业务实践全景图",
+      "category": "architecture",
+      "keywords": [
+        "业务全景",
+        "能力地图"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 27,
+      "source_slide_title": "数字化产品赋能业务实践全景图",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "domain-labels",
+        "capability-items",
+        "foundation-label",
+        "logo"
+      ],
+      "target_module": "components/architecture/business-panorama.mjs",
+      "target_export": "renderBusinessPanorama",
+      "target_module_export": "components/architecture/business-panorama.mjs#renderBusinessPanorama",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-business-panorama-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-four-domain-foundation-001",
+      "name_zh": "四域一底座架构",
+      "category": "architecture",
+      "keywords": [
+        "四大领域",
+        "共同底座"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 27,
+      "source_slide_title": "数字化产品赋能业务实践全景图",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "domain-labels",
+        "foundation-label",
+        "colors"
+      ],
+      "target_module": "components/architecture/business-panorama.mjs",
+      "target_export": "renderFourDomainFoundation",
+      "target_module_export": "components/architecture/business-panorama.mjs#renderFourDomainFoundation",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-four-domain-foundation-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "evolution-four-stage-cards-001",
+      "name_zh": "四阶段演进卡片",
+      "category": "process-evolution",
+      "keywords": [
+        "四阶段演进",
+        "阶段卡片"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 29,
+      "source_slide_title": "零售客户画像产品形态的演变进程",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "stage-titles",
+        "stage-descriptions",
+        "stage-icons",
+        "colors"
+      ],
+      "target_module": "components/evolution/four-stage.mjs",
+      "target_export": "renderFourStageCards",
+      "target_module_export": "components/evolution/four-stage.mjs#renderFourStageCards",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/evolution-four-stage-cards-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "evolution-progress-arrow-001",
+      "name_zh": "阶段推进箭头",
+      "category": "process-evolution",
+      "keywords": [
+        "推进箭头",
+        "演进路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 29,
+      "source_slide_title": "零售客户画像产品形态的演变进程",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "stage-labels",
+        "progress-label",
+        "colors"
+      ],
+      "target_module": "components/evolution/four-stage.mjs",
+      "target_export": "renderProgressArrow",
+      "target_module_export": "components/evolution/four-stage.mjs#renderProgressArrow",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/evolution-progress-arrow-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "process-four-stage-loop-001",
+      "name_zh": "四阶段运营闭环",
+      "category": "process-evolution",
+      "keywords": [
+        "运营闭环",
+        "四阶段"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "stage-labels",
+        "node-details",
+        "colors"
+      ],
+      "target_module": "components/evolution/operating-loop.mjs",
+      "target_export": "renderFourStageLoop",
+      "target_module_export": "components/evolution/operating-loop.mjs#renderFourStageLoop",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-four-stage-loop-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "process-result-strip-001",
+      "name_zh": "运营结果条",
+      "category": "process-evolution",
+      "keywords": [
+        "结果条",
+        "运营成果"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 47,
+      "source_slide_title": "营销大脑——全域运营，精准触达时机",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "result-labels",
+        "result-values",
+        "colors"
+      ],
+      "target_module": "components/evolution/operating-loop.mjs",
+      "target_export": "renderResultStrip",
+      "target_module_export": "components/evolution/operating-loop.mjs#renderResultStrip",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-result-strip-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "process-dual-loop-001",
+      "name_zh": "双轨工作闭环",
+      "category": "process-evolution",
+      "keywords": [
+        "双轨闭环",
+        "工作机制"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 76,
+      "source_slide_title": "三类工作机制全面保障全行数据消费",
+      "recommended_item_count": 8,
+      "replaceable_fields": [
+        "upper-nodes",
+        "lower-nodes",
+        "loop-labels",
+        "colors"
+      ],
+      "target_module": "components/evolution/dual-loop.mjs",
+      "target_export": "renderDualLoop",
+      "target_module_export": "components/evolution/dual-loop.mjs#renderDualLoop",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-dual-loop-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "process-loop-node-ring-001",
+      "name_zh": "环形节点路径",
+      "category": "process-evolution",
+      "keywords": [
+        "环形节点",
+        "闭环路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 76,
+      "source_slide_title": "三类工作机制全面保障全行数据消费",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "node-labels",
+        "center-label",
+        "colors"
+      ],
+      "target_module": "components/evolution/dual-loop.mjs",
+      "target_export": "renderLoopNodeRing",
+      "target_module_export": "components/evolution/dual-loop.mjs#renderLoopNodeRing",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-loop-node-ring-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-kpi-row-001",
+      "name_zh": "经营指标行",
+      "category": "data-operations",
+      "keywords": [
+        "KPI",
+        "指标行"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "metrics",
+        "values",
+        "units",
+        "comparison-basis"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderKpiRow",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderKpiRow",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-kpi-row-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-year-over-year-001",
+      "name_zh": "同比对比指标",
+      "category": "data-operations",
+      "keywords": [
+        "同比",
+        "指标对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "categories",
+        "current-values",
+        "comparison-values",
+        "units"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderYearOverYear",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderYearOverYear",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-year-over-year-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-ranking-table-001",
+      "name_zh": "经营排行榜",
+      "category": "data-operations",
+      "keywords": [
+        "经营排行",
+        "排行榜"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "rank-labels",
+        "names",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderRankingTable",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderRankingTable",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-ranking-table-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-person-score-card-001",
+      "name_zh": "人员成绩卡",
+      "category": "data-operations",
+      "keywords": [
+        "人员卡",
+        "成绩卡"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 15,
+      "source_slide_title": "魔数师访问量与用户数据",
+      "recommended_item_count": 1,
+      "replaceable_fields": [
+        "image-slot",
+        "name",
+        "role",
+        "metrics"
+      ],
+      "target_module": "components/data/performance-scorecard.mjs",
+      "target_export": "renderPersonScoreCard",
+      "target_module_export": "components/data/performance-scorecard.mjs#renderPersonScoreCard",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-person-score-card-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-dual-stacked-bar-001",
+      "name_zh": "双堆叠柱状图",
+      "category": "data-operations",
+      "keywords": [
+        "堆叠柱状图",
+        "目标对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 18,
+      "source_slide_title": "“数据先锋”培养计划",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "categories",
+        "series",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/target-charts.mjs",
+      "target_export": "renderDualStackedBar",
+      "target_module_export": "components/data/target-charts.mjs#renderDualStackedBar",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-dual-stacked-bar-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-three-year-target-001",
+      "name_zh": "三年目标路径",
+      "category": "data-operations",
+      "keywords": [
+        "三年目标",
+        "目标路径"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 18,
+      "source_slide_title": "“数据先锋”培养计划",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "years",
+        "target-values",
+        "units",
+        "annotations"
+      ],
+      "target_module": "components/data/target-charts.mjs",
+      "target_export": "renderThreeYearTarget",
+      "target_module_export": "components/data/target-charts.mjs#renderThreeYearTarget",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-three-year-target-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-ranking-chart-split-001",
+      "name_zh": "排行与图表分栏",
+      "category": "data-operations",
+      "keywords": [
+        "排行图表",
+        "分栏对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 25,
+      "source_slide_title": "数字化产品与人才匹配",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "rank-data",
+        "chart-data",
+        "categories",
+        "units"
+      ],
+      "target_module": "components/data/ranking-comparison.mjs",
+      "target_export": "renderRankingChartSplit",
+      "target_module_export": "components/data/ranking-comparison.mjs#renderRankingChartSplit",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-ranking-chart-split-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-grouped-bar-001",
+      "name_zh": "分组柱状图",
+      "category": "data-operations",
+      "keywords": [
+        "分组柱状图",
+        "业务对比"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 25,
+      "source_slide_title": "数字化产品与人才匹配",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "categories",
+        "series",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/ranking-comparison.mjs",
+      "target_export": "renderGroupedBar",
+      "target_module_export": "components/data/ranking-comparison.mjs#renderGroupedBar",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-grouped-bar-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-detail-table-001",
+      "name_zh": "经营明细表",
+      "category": "data-operations",
+      "keywords": [
+        "明细表",
+        "经营数据"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 71,
+      "source_slide_title": "产品使用次数和业务结果关联分析",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "columns",
+        "rows",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/detail-trend.mjs",
+      "target_export": "renderDetailTable",
+      "target_module_export": "components/data/detail-trend.mjs#renderDetailTable",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-detail-table-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "data-dual-trend-001",
+      "name_zh": "双序列趋势曲线",
+      "category": "data-operations",
+      "keywords": [
+        "趋势曲线",
+        "双序列"
+      ],
+      "source_deck_title": "数据消费驱动业务增长——数智化产品赋能全行业务实践",
+      "source_filename": "数据消费驱动业务增长-数智化产品赋能全行业务实践-v0.3.pptx",
+      "source_file_hash": "f7961dae83445841b29b39d591dc5fc128bbafdae45e131be9ee5e06c59409f6",
+      "import_batch": "2026-07-15",
+      "source_slide_number": 71,
+      "source_slide_title": "产品使用次数和业务结果关联分析",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "categories",
+        "series",
+        "values",
+        "units"
+      ],
+      "target_module": "components/data/detail-trend.mjs",
+      "target_export": "renderDualTrend",
+      "target_module_export": "components/data/detail-trend.mjs#renderDualTrend",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-dual-trend-001.png",
+      "status": "selected",
+      "introduced_in": "0.1.0"
+    },
+    {
+      "component_id": "relation-three-orientation-cards-001",
+      "name_zh": "同业经营导向三卡对比",
+      "category": "architecture",
+      "keywords": [
+        "经营导向",
+        "同业对比",
+        "三卡片"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 11,
+      "source_slide_title": "同业研究：经营导向",
+      "recommended_item_count": 3,
+      "replaceable_fields": [
+        "title",
+        "card-titles",
+        "card-descriptions",
+        "badge-values"
+      ],
+      "target_module": "components/architecture/orientation-cards.mjs",
+      "target_export": "renderThreeOrientationCards",
+      "target_module_export": "components/architecture/orientation-cards.mjs#renderThreeOrientationCards",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-three-orientation-cards-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-wealth-formula-tree-001",
+      "name_zh": "财富管理财务模型公式分解",
+      "category": "architecture",
+      "keywords": [
+        "财务模型",
+        "公式分解",
+        "财富管理"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 13,
+      "source_slide_title": "财富管理业务：财务模型",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "formula-root",
+        "formula-nodes",
+        "factor-labels"
+      ],
+      "target_module": "components/architecture/formula-tree.mjs",
+      "target_export": "renderWealthFormulaTree",
+      "target_module_export": "components/architecture/formula-tree.mjs#renderWealthFormulaTree",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-wealth-formula-tree-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-wealth-factor-cards-001",
+      "name_zh": "财富管理增收创利因子卡片",
+      "category": "architecture",
+      "keywords": [
+        "增收创利",
+        "因子卡片",
+        "财富管理"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 14,
+      "source_slide_title": "财富管理业务：增收创利因子",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "title",
+        "factor-titles",
+        "factor-descriptions",
+        "factor-values"
+      ],
+      "target_module": "components/architecture/factor-cards.mjs",
+      "target_export": "renderWealthFactorCards",
+      "target_module_export": "components/architecture/factor-cards.mjs#renderWealthFactorCards",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-wealth-factor-cards-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-loan-formula-tree-001",
+      "name_zh": "零售贷款财务模型公式分解",
+      "category": "architecture",
+      "keywords": [
+        "财务模型",
+        "公式分解",
+        "零售贷款"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 15,
+      "source_slide_title": "零售贷款业务：财务模型",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "formula-root",
+        "formula-nodes",
+        "factor-labels"
+      ],
+      "target_module": "components/architecture/formula-tree.mjs",
+      "target_export": "renderLoanFormulaTree",
+      "target_module_export": "components/architecture/formula-tree.mjs#renderLoanFormulaTree",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-loan-formula-tree-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-loan-factor-cards-001",
+      "name_zh": "零售贷款增收创利因子卡片",
+      "category": "architecture",
+      "keywords": [
+        "增收创利",
+        "因子卡片",
+        "零售贷款"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 16,
+      "source_slide_title": "零售贷款业务：增收创利因子",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "title",
+        "factor-titles",
+        "factor-descriptions",
+        "factor-values"
+      ],
+      "target_module": "components/architecture/factor-cards.mjs",
+      "target_export": "renderLoanFactorCards",
+      "target_module_export": "components/architecture/factor-cards.mjs#renderLoanFactorCards",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-loan-factor-cards-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-customer-centric-orbit-001",
+      "name_zh": "以客户为中心精细化运营关系图",
+      "category": "architecture",
+      "keywords": [
+        "以客户为中心",
+        "精细化运营",
+        "关系图"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 17,
+      "source_slide_title": "零售业务发展核心要义：以客户为中心的精细化运营",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "title",
+        "center-label",
+        "orbit-labels",
+        "orbit-descriptions"
+      ],
+      "target_module": "components/architecture/customer-orbit.mjs",
+      "target_export": "renderCustomerCentricOrbit",
+      "target_module_export": "components/architecture/customer-orbit.mjs#renderCustomerCentricOrbit",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-customer-centric-orbit-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-org-design-blueprint-001",
+      "name_zh": "组织三定设计架构图",
+      "category": "architecture",
+      "keywords": [
+        "组织设计",
+        "三定",
+        "架构图"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 40,
+      "source_slide_title": "3、组织改革：分行三定设计（不含南分）",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "title",
+        "pillar-titles",
+        "pillar-items",
+        "summary-copy"
+      ],
+      "target_module": "components/architecture/org-design.mjs",
+      "target_export": "renderOrgDesignBlueprint",
+      "target_module_export": "components/architecture/org-design.mjs#renderOrgDesignBlueprint",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-org-design-blueprint-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-triple-triad-framework-001",
+      "name_zh": "3+3+3标准化体系框架",
+      "category": "architecture",
+      "keywords": [
+        "标准化体系",
+        "框架",
+        "三三三"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 42,
+      "source_slide_title": "5、经营导向：推进标准化（1/3）",
+      "recommended_item_count": 9,
+      "replaceable_fields": [
+        "title",
+        "tier-titles",
+        "group-titles",
+        "item-labels"
+      ],
+      "target_module": "components/architecture/triad-framework.mjs",
+      "target_export": "renderTripleTriadFramework",
+      "target_module_export": "components/architecture/triad-framework.mjs#renderTripleTriadFramework",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-triple-triad-framework-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "relation-scenario-matrix-001",
+      "name_zh": "场景金融分类矩阵",
+      "category": "architecture",
+      "keywords": [
+        "场景金融",
+        "分类矩阵",
+        "图片槽"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 46,
+      "source_slide_title": "6、场景金融",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "title",
+        "axis-labels",
+        "cell-titles",
+        "cell-descriptions",
+        "images"
+      ],
+      "target_module": "components/architecture/scenario-matrix.mjs",
+      "target_export": "renderScenarioMatrix",
+      "target_module_export": "components/architecture/scenario-matrix.mjs#renderScenarioMatrix",
+      "editability": "partially-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/relation-scenario-matrix-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "evolution-revenue-to-profit-001",
+      "name_zh": "增收向创利转型演进图",
+      "category": "process-evolution",
+      "keywords": [
+        "增收创利",
+        "转型",
+        "演进图"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 12,
+      "source_slide_title": "行内导向：增收向创利转型",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "stage-titles",
+        "stage-descriptions",
+        "trend-labels"
+      ],
+      "target_module": "components/evolution/revenue-to-profit.mjs",
+      "target_export": "renderRevenueToProfit",
+      "target_module_export": "components/evolution/revenue-to-profit.mjs#renderRevenueToProfit",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/evolution-revenue-to-profit-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "process-strategy-path-001",
+      "name_zh": "发展思路战略路径图",
+      "category": "process-evolution",
+      "keywords": [
+        "发展思路",
+        "战略路径",
+        "路径图"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 37,
+      "source_slide_title": "1、发展思路",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "title",
+        "path-stages",
+        "stage-descriptions",
+        "milestone-labels"
+      ],
+      "target_module": "components/process/strategy-path.mjs",
+      "target_export": "renderStrategyPath",
+      "target_module_export": "components/process/strategy-path.mjs#renderStrategyPath",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-strategy-path-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "process-four-capability-cards-001",
+      "name_zh": "队伍建设四化能力卡片",
+      "category": "process-evolution",
+      "keywords": [
+        "队伍建设",
+        "能力卡片",
+        "四化"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 41,
+      "source_slide_title": "4、队伍建设",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "card-titles",
+        "card-descriptions",
+        "card-tags"
+      ],
+      "target_module": "components/process/capability-cards.mjs",
+      "target_export": "renderFourCapabilityCards",
+      "target_module_export": "components/process/capability-cards.mjs#renderFourCapabilityCards",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-four-capability-cards-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "process-strategy-stack-001",
+      "name_zh": "个人养老金融策略架构",
+      "category": "process-evolution",
+      "keywords": [
+        "养老金融",
+        "策略架构",
+        "分层"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 48,
+      "source_slide_title": "7、个人养老金融（2/2）",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "layer-titles",
+        "layer-items",
+        "summary-copy"
+      ],
+      "target_module": "components/process/strategy-stack.mjs",
+      "target_export": "renderStrategyStack",
+      "target_module_export": "components/process/strategy-stack.mjs#renderStrategyStack",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/process-strategy-stack-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-revenue-trend-panel-001",
+      "name_zh": "零售营收发展趋势数据页",
+      "category": "data-operations",
+      "keywords": [
+        "营收趋势",
+        "数据页",
+        "图表"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 3,
+      "source_slide_title": "营收创利：零售营收发展趋势",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "chart-series",
+        "chart-categories",
+        "summary-copy"
+      ],
+      "target_module": "components/data/trend-panels.mjs",
+      "target_export": "renderRevenueTrendPanel",
+      "target_module_export": "components/data/trend-panels.mjs#renderRevenueTrendPanel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-revenue-trend-panel-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-profit-waterfall-001",
+      "name_zh": "零售利润瀑布分解对比图",
+      "category": "data-operations",
+      "keywords": [
+        "利润瀑布",
+        "分解对比",
+        "图片槽"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 4,
+      "source_slide_title": "营收创利：零售利润发展趋势",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "title",
+        "waterfall-steps",
+        "comparison-values",
+        "images"
+      ],
+      "target_module": "components/data/profit-waterfall.mjs",
+      "target_export": "renderProfitWaterfall",
+      "target_module_export": "components/data/profit-waterfall.mjs#renderProfitWaterfall",
+      "editability": "partially-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-profit-waterfall-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-wealth-trend-benchmark-001",
+      "name_zh": "财富管理趋势与同业对标图",
+      "category": "data-operations",
+      "keywords": [
+        "财富管理",
+        "趋势",
+        "同业对标"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 5,
+      "source_slide_title": "财富管理：发展趋势及同业对标",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "chart-series",
+        "benchmark-values",
+        "summary-copy"
+      ],
+      "target_module": "components/data/trend-benchmark.mjs",
+      "target_export": "renderWealthTrendBenchmark",
+      "target_module_export": "components/data/trend-benchmark.mjs#renderWealthTrendBenchmark",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-wealth-trend-benchmark-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-loan-trend-benchmark-001",
+      "name_zh": "零售贷款趋势与同业对标图",
+      "category": "data-operations",
+      "keywords": [
+        "零售贷款",
+        "趋势",
+        "同业对标"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 6,
+      "source_slide_title": "零售贷款：发展趋势及同业对标",
+      "recommended_item_count": 4,
+      "replaceable_fields": [
+        "title",
+        "chart-series",
+        "benchmark-values",
+        "summary-copy"
+      ],
+      "target_module": "components/data/trend-benchmark.mjs",
+      "target_export": "renderLoanTrendBenchmark",
+      "target_module_export": "components/data/trend-benchmark.mjs#renderLoanTrendBenchmark",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-loan-trend-benchmark-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-customer-kpi-panel-001",
+      "name_zh": "零售客户核心指标KPI面板",
+      "category": "data-operations",
+      "keywords": [
+        "客户指标",
+        "KPI面板",
+        "数据页"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 7,
+      "source_slide_title": "客户基础：零售客户核心经营指标",
+      "recommended_item_count": 6,
+      "replaceable_fields": [
+        "title",
+        "kpi-labels",
+        "kpi-values",
+        "kpi-deltas"
+      ],
+      "target_module": "components/data/customer-kpi.mjs",
+      "target_export": "renderCustomerKpiPanel",
+      "target_module_export": "components/data/customer-kpi.mjs#renderCustomerKpiPanel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-customer-kpi-panel-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-assessment-ranking-table-001",
+      "name_zh": "分行考核完成情况排名表",
+      "category": "data-operations",
+      "keywords": [
+        "考核排名",
+        "完成情况",
+        "排名表"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 8,
+      "source_slide_title": "2025年分行零售条线考核完成情况",
+      "recommended_item_count": 8,
+      "replaceable_fields": [
+        "title",
+        "table-headers",
+        "table-rows",
+        "values",
+        "completion-rates"
+      ],
+      "target_module": "components/data/ranking-tables.mjs",
+      "target_export": "renderAssessmentRankingTable",
+      "target_module_export": "components/data/ranking-tables.mjs#renderAssessmentRankingTable",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-assessment-ranking-table-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-campaign-ranking-table-001",
+      "name_zh": "旺季营销综合完成排名表",
+      "category": "data-operations",
+      "keywords": [
+        "旺季营销",
+        "综合排名",
+        "排名表"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 9,
+      "source_slide_title": "2026年旺季营销综合完成情况",
+      "recommended_item_count": 8,
+      "replaceable_fields": [
+        "title",
+        "table-headers",
+        "table-rows",
+        "values",
+        "completion-rates"
+      ],
+      "target_module": "components/data/ranking-tables.mjs",
+      "target_export": "renderCampaignRankingTable",
+      "target_module_export": "components/data/ranking-tables.mjs#renderCampaignRankingTable",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-campaign-ranking-table-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-branch-analysis-panel-001",
+      "name_zh": "分行经营分析版式（表格+图表+点评）",
+      "category": "data-operations",
+      "keywords": [
+        "经营分析",
+        "表格图表",
+        "点评"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 19,
+      "source_slide_title": "南京分行：经营分析",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "title",
+        "table-headers",
+        "table-rows",
+        "chart-series",
+        "commentary-copy"
+      ],
+      "target_module": "components/data/branch-analysis.mjs",
+      "target_export": "renderBranchAnalysisPanel",
+      "target_module_export": "components/data/branch-analysis.mjs#renderBranchAnalysisPanel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-branch-analysis-panel-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    },
+    {
+      "component_id": "data-pension-metrics-panel-001",
+      "name_zh": "个人养老金融数据页",
+      "category": "data-operations",
+      "keywords": [
+        "养老金融",
+        "数据页",
+        "指标"
+      ],
+      "source_deck_title": "总行零售金融部2026年4月",
+      "source_filename": "2026年旺季零售金融板块经营点评与下阶段工作部署.pptx",
+      "source_file_hash": "3831b318e9ef8dd9ef8189b059eab3de8e6cbfd8e6cb883efaad62a1da909ed0",
+      "import_batch": "2026-07-20",
+      "source_slide_number": 47,
+      "source_slide_title": "7、个人养老金融（1/2）",
+      "recommended_item_count": 5,
+      "replaceable_fields": [
+        "title",
+        "metric-labels",
+        "metric-values",
+        "chart-series"
+      ],
+      "target_module": "components/data/pension-metrics.mjs",
+      "target_export": "renderPensionMetricsPanel",
+      "target_module_export": "components/data/pension-metrics.mjs#renderPensionMetricsPanel",
+      "editability": "native-editable",
+      "compatibility": "pending-validation",
+      "preview_path": "library/previews/components/data-pension-metrics-panel-001.png",
+      "status": "selected",
+      "introduced_in": "0.2.0"
+    }
+  ]
+}

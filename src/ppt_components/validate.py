@@ -18,52 +18,74 @@ REL_NS = "http://schemas.openxmlformats.org/package/2006/relationships"
 P_NS = "http://schemas.openxmlformats.org/presentationml/2006/main"
 R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 
-COMPONENT_IDS = (
-    "frame-titlebar-blue-001",
-    "frame-section-divider-001",
-    "frame-conclusion-strip-001",
-    "info-number-highlight-001",
-    "info-label-pill-001",
-    "relation-multilayer-foundation-001",
-    "relation-capability-flywheel-001",
-    "relation-three-layer-architecture-001",
-    "relation-dual-flywheel-001",
-    "relation-value-chain-001",
-    "relation-business-panorama-001",
-    "relation-four-domain-foundation-001",
-    "evolution-four-stage-cards-001",
-    "evolution-progress-arrow-001",
-    "process-four-stage-loop-001",
-    "process-result-strip-001",
-    "process-dual-loop-001",
-    "process-loop-node-ring-001",
-    "data-kpi-row-001",
-    "data-year-over-year-001",
-    "data-ranking-table-001",
-    "data-person-score-card-001",
-    "data-dual-stacked-bar-001",
-    "data-three-year-target-001",
-    "data-ranking-chart-split-001",
-    "data-grouped-bar-001",
-    "data-detail-table-001",
-    "data-dual-trend-001",
-)
-TEMPLATE_IDS = (
-    "layout-multilayer-architecture-001",
-    "layout-dual-flywheel-system-001",
-    "layout-business-panorama-001",
-    "layout-four-stage-evolution-001",
-    "layout-multistage-operating-loop-001",
-    "layout-dual-loop-mechanism-001",
-    "layout-performance-scorecard-001",
-    "layout-dual-target-charts-001",
-    "layout-ranking-group-comparison-001",
-    "layout-detail-trend-001",
-)
-DECKS = {
-    "editable-components.pptx": 28,
-    "page-templates.pptx": 10,
-}
+COMPONENT_DECK = "editable-components.pptx"
+TEMPLATE_DECK = "page-templates.pptx"
+
+
+@dataclass(frozen=True)
+class ReleaseExpectations:
+    """Authoritative release shape derived from a versioned release config."""
+
+    release_version: str
+    component_ids: frozenset[str]
+    template_ids: frozenset[str]
+    decks: Mapping[str, int]
+
+    @property
+    def total_slides(self) -> int:
+        return sum(self.decks.values())
+
+
+def _config_ids(records: object, key: str, label: str, source: str) -> list[str]:
+    if not isinstance(records, list) or not records:
+        raise ValueError(f"{source} must list at least one {label}")
+    ids: list[str] = []
+    for index, record in enumerate(records):
+        value = record.get(key) if isinstance(record, Mapping) else None
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"{source} {label}[{index}].{key} must be a non-empty string")
+        ids.append(value)
+    duplicates = sorted({value for value in ids if ids.count(value) > 1})
+    if duplicates:
+        raise ValueError(f"{source} contains duplicate {label} IDs: {', '.join(duplicates)}")
+    return ids
+
+
+def expectations_from_config(config: Mapping[str, Any], *, source: str = "release config") -> ReleaseExpectations:
+    """Derive fail-closed release expectations from a release config mapping."""
+
+    if not isinstance(config, Mapping):
+        raise ValueError(f"{source} must contain one object")
+    version = config.get("version")
+    if not isinstance(version, str) or not version.strip():
+        raise ValueError(f"{source} must declare a non-empty version")
+    component_ids = _config_ids(config.get("components"), "component_id", "component", source)
+    template_ids = _config_ids(config.get("templates"), "template_id", "template", source)
+    overlap = sorted(set(component_ids) & set(template_ids))
+    if overlap:
+        raise ValueError(f"{source} reuses IDs across components and templates: {', '.join(overlap)}")
+    return ReleaseExpectations(
+        release_version=version,
+        component_ids=frozenset(component_ids),
+        template_ids=frozenset(template_ids),
+        decks={
+            COMPONENT_DECK: len(component_ids),
+            TEMPLATE_DECK: len(template_ids),
+        },
+    )
+
+
+def load_release_expectations(config_path: Path | str) -> ReleaseExpectations:
+    """Load release expectations from a JSON-subset release config, failing closed."""
+
+    path = Path(config_path)
+    try:
+        config = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError as error:
+        raise ValueError(f"missing release config: {path}") from error
+    except (OSError, json.JSONDecodeError) as error:
+        raise ValueError(f"invalid release config {path}: {error}") from error
+    return expectations_from_config(config, source=f"release config {path}")
 REQUIRED_RELEASE_FILES = (
     "library/editable-components.pptx",
     "library/page-templates.pptx",
@@ -76,6 +98,7 @@ REQUIRED_RELEASE_FILES = (
 )
 FORBIDDEN_VISIBLE_TEXT = (
     "南京银行",
+    "总行零售金融部",
     "南京",
     "徐小锋",
     "鑫星榜",
@@ -341,6 +364,7 @@ def _validate_registry(
     asset_base: Path,
     module_base: Path,
     decks: Mapping[str, tuple[list[str], list[str]]],
+    expected: ReleaseExpectations | None,
     packaged: bool,
     gate: str,
     fail: Callable[[str, str], None],
@@ -356,12 +380,46 @@ def _validate_registry(
 
     component_ids = [item.get("component_id") for item in components if isinstance(item, dict)]
     template_ids = [item.get("template_id") for item in templates if isinstance(item, dict)]
-    if len(component_ids) != 28 or len(set(component_ids)) != len(component_ids) or set(component_ids) != set(COMPONENT_IDS):
-        fail(gate, "registry component IDs must be the exact unique 28 release IDs")
-    if len(template_ids) != 10 or len(set(template_ids)) != len(template_ids) or set(template_ids) != set(TEMPLATE_IDS):
-        fail(gate, "registry template IDs must be the exact unique 10 release IDs")
-    if registry.get("component_count") != 28 or registry.get("template_count") != 10:
-        fail(gate, "registry declared counts must be component_count=28 and template_count=10")
+    if len(set(component_ids)) != len(component_ids) or any(not isinstance(value, str) for value in component_ids):
+        fail(gate, "registry component IDs must be unique non-empty strings")
+    if len(set(template_ids)) != len(template_ids) or any(not isinstance(value, str) for value in template_ids):
+        fail(gate, "registry template IDs must be unique non-empty strings")
+    if expected is not None:
+        missing_components = sorted(expected.component_ids - set(component_ids))
+        extra_components = sorted(set(component_ids) - expected.component_ids)
+        if missing_components or extra_components:
+            fail(
+                gate,
+                "registry component IDs do not match the release config: "
+                f"missing {missing_components or 'none'}, unexpected {extra_components or 'none'}",
+            )
+        missing_templates = sorted(expected.template_ids - set(template_ids))
+        extra_templates = sorted(set(template_ids) - expected.template_ids)
+        if missing_templates or extra_templates:
+            fail(
+                gate,
+                "registry template IDs do not match the release config: "
+                f"missing {missing_templates or 'none'}, unexpected {extra_templates or 'none'}",
+            )
+    if registry.get("component_count") != len(component_ids):
+        fail(gate, "registry declared component_count must equal its component records")
+    if registry.get("template_count") != len(template_ids):
+        fail(gate, "registry declared template_count must equal its template records")
+
+    deck_assignments: dict[str, list[int]] = {COMPONENT_DECK: [], TEMPLATE_DECK: []}
+    for record in [*components, *templates]:
+        if isinstance(record, dict) and isinstance(record.get("deck_slide_number"), int):
+            deck_path = record.get("deck_path")
+            if deck_path in deck_assignments:
+                deck_assignments[deck_path].append(record["deck_slide_number"])
+    for deck_name, slide_numbers in deck_assignments.items():
+        expected_count = expected.decks.get(deck_name, len(slide_numbers)) if expected else len(slide_numbers)
+        if sorted(slide_numbers) != list(range(1, expected_count + 1)):
+            fail(
+                gate,
+                f"registry records must cover each deck slide exactly once in {deck_name}: "
+                f"expected slides 1..{expected_count}",
+            )
 
     for index, record in enumerate([*components, *templates]):
         if not isinstance(record, dict):
@@ -432,8 +490,10 @@ def _validate_registry(
 def _validate_evidence(
     root: Path,
     evidence: Mapping[str, Any],
+    decks: Mapping[str, int],
     fail: Callable[[str, str], None],
 ) -> list[dict[str, Any]]:
+    total_slides = sum(decks.values())
     for gate in EXTERNAL_GATES:
         item = evidence.get(gate)
         if not isinstance(item, Mapping):
@@ -446,15 +506,19 @@ def _validate_evidence(
 
     artifact = evidence.get("artifact_tool", {})
     if isinstance(artifact, Mapping):
-        if artifact.get("imports") != DECKS or artifact.get("export_import_cycle") != "pass":
+        if artifact.get("imports") != dict(decks) or artifact.get("export_import_cycle") != "pass":
             fail("artifact_tool", "artifact import/export evidence is inconsistent")
     libreoffice = evidence.get("libreoffice", {})
-    if isinstance(libreoffice, Mapping) and libreoffice.get("rendered_slides") != 38:
-        fail("libreoffice", "LibreOffice rendered slide count must be 38")
+    if isinstance(libreoffice, Mapping) and libreoffice.get("rendered_slides") != total_slides:
+        fail("libreoffice", f"LibreOffice rendered slide count must be {total_slides}")
     overflow = evidence.get("overflow", {})
     if isinstance(overflow, Mapping):
-        decks = overflow.get("decks")
-        if not isinstance(decks, Mapping) or set(decks) != set(DECKS) or any(value != "pass" for value in decks.values()):
+        overflow_decks = overflow.get("decks")
+        if (
+            not isinstance(overflow_decks, Mapping)
+            or set(overflow_decks) != set(decks)
+            or any(value != "pass" for value in overflow_decks.values())
+        ):
             fail("overflow", "overflow evidence must pass for both released decks")
     release_tag = evidence.get("release_tag", {})
     if isinstance(release_tag, Mapping) and release_tag.get("exists") is not False:
@@ -464,7 +528,7 @@ def _validate_evidence(
     if not isinstance(visual_qa, list):
         fail("visual_qa", "missing validation evidence: visual_qa")
         return []
-    expected = {(deck, slide) for deck, count in DECKS.items() for slide in range(1, count + 1)}
+    expected = {(deck, slide) for deck, count in decks.items() for slide in range(1, count + 1)}
     actual: set[tuple[str, int]] = set()
     for record in visual_qa:
         if not isinstance(record, Mapping):
@@ -483,8 +547,8 @@ def _validate_evidence(
             fail("visual_qa", f"unsafe rendered_path: {deck} slide {slide}")
         elif not (root / rendered).is_file():
             fail("visual_qa", f"rendered slide evidence missing: {rendered}")
-    if len(visual_qa) != 38 or actual != expected:
-        fail("visual_qa", "release requires exactly 38 visual QA records, one per slide")
+    if len(visual_qa) != total_slides or actual != expected:
+        fail("visual_qa", f"release requires exactly {total_slides} visual QA records, one per slide")
     return [dict(record) for record in visual_qa if isinstance(record, Mapping)]
 
 
@@ -494,7 +558,8 @@ def validate_release(
     evidence: Mapping[str, Any] | None = None,
     powerpoint_available: bool | None = None,
     git_commit: str | None = None,
-    release_version: str = "0.1.0",
+    expectations: ReleaseExpectations | None = None,
+    release_version: str | None = None,
     validated_at: str | None = None,
 ) -> ReleaseValidationReport:
     """Validate actual release assets plus independently captured gate evidence."""
@@ -505,8 +570,40 @@ def validate_release(
     def fail(gate: str, message: str) -> None:
         gate_errors.setdefault(gate, []).append(message)
 
+    registry_path = root / "library" / "component-registry.yaml"
+    registry: Mapping[str, Any] | None = None
+    if registry_path.is_file():
+        try:
+            loaded = json.loads(registry_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, Mapping):
+                registry = loaded
+            else:
+                fail("library_registry", "component registry must contain one object")
+        except (OSError, json.JSONDecodeError) as exc:
+            fail("library_registry", f"invalid component registry: {exc}")
+
+    registry_decks: dict[str, int] | None = None
+    if registry is not None and isinstance(registry.get("components"), list) and isinstance(registry.get("templates"), list):
+        registry_decks = {
+            COMPONENT_DECK: len(registry["components"]),
+            TEMPLATE_DECK: len(registry["templates"]),
+        }
+    decks = dict(expectations.decks) if expectations is not None else registry_decks
+    if decks is None:
+        decks = {}
+        fail(
+            "library_registry",
+            "cannot derive release expectations: provide a release config or a valid component registry",
+        )
+
+    resolved_version = (
+        release_version
+        or (expectations.release_version if expectations is not None else None)
+        or (str(registry.get("version")) if isinstance(registry, Mapping) and registry.get("version") else None)
+        or "unknown"
+    )
     report = ReleaseValidationReport(
-        release_version=release_version,
+        release_version=resolved_version,
         validated_at=validated_at or datetime.now(timezone.utc).isoformat(),
         git_commit_under_validation=git_commit or _git_commit(root),
     )
@@ -516,7 +613,7 @@ def validate_release(
             fail("required_assets", f"missing required release asset: {relative}")
 
     library_decks: dict[str, tuple[list[str], list[str]]] = {}
-    for deck_name, expected_count in DECKS.items():
+    for deck_name, expected_count in decks.items():
         audit, slide_texts, notes_texts = _audit_deck(
             root / "library" / deck_name,
             expected_count,
@@ -526,22 +623,18 @@ def validate_release(
         report.decks[deck_name] = audit
         library_decks[deck_name] = (slide_texts, notes_texts)
 
-    registry_path = root / "library" / "component-registry.yaml"
     component_count = template_count = 0
-    if registry_path.is_file():
-        try:
-            registry = json.loads(registry_path.read_text(encoding="utf-8"))
-            component_count, template_count = _validate_registry(
-                registry,
-                asset_base=root / "library",
-                module_base=root,
-                decks=library_decks,
-                packaged=False,
-                gate="library_registry",
-                fail=fail,
-            )
-        except (OSError, json.JSONDecodeError) as exc:
-            fail("library_registry", f"invalid component registry: {exc}")
+    if registry is not None:
+        component_count, template_count = _validate_registry(
+            registry,
+            asset_base=root / "library",
+            module_base=root,
+            decks=library_decks,
+            expected=expectations,
+            packaged=False,
+            gate="library_registry",
+            fail=fail,
+        )
 
     skill_root = root / "skill" / "digital-business-ppt-components"
     if skill_root.is_dir():
@@ -556,7 +649,7 @@ def validate_release(
                     fail("skill_package", f"source material leaked into skill: {relative.as_posix()}")
 
         packaged_decks: dict[str, tuple[list[str], list[str]]] = {}
-        for deck_name, expected_count in DECKS.items():
+        for deck_name, expected_count in decks.items():
             audit, slide_texts, notes_texts = _audit_deck(
                 skill_root / "assets" / deck_name,
                 expected_count,
@@ -577,6 +670,7 @@ def validate_release(
                     asset_base=skill_root / "assets",
                     module_base=skill_root / "assets",
                     decks=packaged_decks,
+                    expected=expectations,
                     packaged=True,
                     gate="skill_registry",
                     fail=fail,
@@ -584,24 +678,22 @@ def validate_release(
             except (OSError, json.JSONDecodeError) as exc:
                 fail("skill_registry", f"invalid packaged component registry: {exc}")
 
-    report.visual_qa = _validate_evidence(root, evidence or {}, fail)
+    report.visual_qa = _validate_evidence(root, evidence or {}, decks, fail)
     report.counts = {
         "components": component_count,
         "templates": template_count,
-        "component_slides": int(report.decks.get("editable-components.pptx", {}).get("slide_count", 0)),
-        "template_slides": int(report.decks.get("page-templates.pptx", {}).get("slide_count", 0)),
+        "component_slides": int(report.decks.get(COMPONENT_DECK, {}).get("slide_count", 0)),
+        "template_slides": int(report.decks.get(TEMPLATE_DECK, {}).get("slide_count", 0)),
         "visual_qa_slides": len(report.visual_qa),
     }
     report.errors = list(dict.fromkeys(error for errors in gate_errors.values() for error in errors))
 
     gate_names = [
         "required_assets",
-        "library_editable-components.pptx",
-        "library_page-templates.pptx",
+        *[f"library_{deck_name}" for deck_name in decks],
         "library_registry",
         "skill_package",
-        "skill_editable-components.pptx",
-        "skill_page-templates.pptx",
+        *[f"skill_{deck_name}" for deck_name in decks],
         "skill_registry",
         *EXTERNAL_GATES,
         "visual_qa",
@@ -632,8 +724,12 @@ def validate_release(
     else:
         report.powerpoint_open_check_reason = "Microsoft PowerPoint and WPS Office are unavailable in this environment"
         report.manual_actions_required = [
-            "Open library/editable-components.pptx in Microsoft PowerPoint; confirm no repair prompt, all 28 slides render correctly, and representative text/shapes/charts remain editable.",
-            "Open library/page-templates.pptx in Microsoft PowerPoint; confirm no repair prompt, all 10 slides render correctly, and representative template elements remain editable.",
+            f"Open library/{COMPONENT_DECK} in Microsoft PowerPoint; confirm no repair prompt, "
+            f"all {decks.get(COMPONENT_DECK, 0)} slides render correctly, and representative "
+            "text/shapes/charts remain editable.",
+            f"Open library/{TEMPLATE_DECK} in Microsoft PowerPoint; confirm no repair prompt, "
+            f"all {decks.get(TEMPLATE_DECK, 0)} slides render correctly, and representative "
+            "template elements remain editable.",
         ]
 
     if report.errors:

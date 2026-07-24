@@ -19,6 +19,30 @@ def _validate_release(*args, **kwargs):
     return validate_release(*args, **kwargs)
 
 
+def _expectations_from_config(*args, **kwargs):
+    from ppt_components.validate import expectations_from_config
+
+    return expectations_from_config(*args, **kwargs)
+
+
+def _first_release_config() -> dict:
+    return json.loads((PROJECT_ROOT / "config" / "first-release.yaml").read_text(encoding="utf-8"))
+
+
+def _live_registry() -> dict:
+    return json.loads((PROJECT_ROOT / "library" / "component-registry.yaml").read_text(encoding="utf-8"))
+
+
+def _current_release_config() -> dict:
+    """Config matching the live library version; first-release.yaml for 0.1.x."""
+
+    version = _live_registry()["version"]
+    versioned = PROJECT_ROOT / "config" / f"release-{version}.yaml"
+    if versioned.is_file():
+        return json.loads(versioned.read_text(encoding="utf-8"))
+    return _first_release_config()
+
+
 @pytest.fixture
 def valid_release(tmp_path: Path) -> Path:
     root = tmp_path / "release"
@@ -31,10 +55,20 @@ def valid_release(tmp_path: Path) -> Path:
     return root
 
 
-def _passing_evidence(root: Path) -> dict:
+def _passing_evidence(
+    root: Path,
+    component_slides: int | None = None,
+    template_slides: int | None = None,
+) -> dict:
+    if component_slides is None or template_slides is None:
+        registry = _live_registry()
+        if component_slides is None:
+            component_slides = len(registry["components"])
+        if template_slides is None:
+            template_slides = len(registry["templates"])
     visual_qa = []
     render_root = root / "qa" / "libreoffice"
-    for deck, count in (("editable-components.pptx", 28), ("page-templates.pptx", 10)):
+    for deck, count in (("editable-components.pptx", component_slides), ("page-templates.pptx", template_slides)):
         for slide_number in range(1, count + 1):
             rendered = render_root / deck.removesuffix(".pptx") / f"slide-{slide_number}.png"
             rendered.parent.mkdir(parents=True, exist_ok=True)
@@ -60,13 +94,13 @@ def _passing_evidence(root: Path) -> dict:
         "artifact_tool": {
             "status": "pass",
             "command": "artifact import/export smoke",
-            "imports": {"editable-components.pptx": 28, "page-templates.pptx": 10},
+            "imports": {"editable-components.pptx": component_slides, "page-templates.pptx": template_slides},
             "export_import_cycle": "pass",
         },
         "libreoffice": {
             "status": "pass",
             "command": "soffice render",
-            "rendered_slides": 38,
+            "rendered_slides": component_slides + template_slides,
         },
         "visual_qa": visual_qa,
         "overflow": {
@@ -109,6 +143,37 @@ def _rewrite_pptx(path: Path, transform) -> None:
     replacement.replace(path)
 
 
+def _drop_last_component(root: Path) -> str:
+    """Remove the final component slide/record from every release copy; return its ID."""
+
+    path, registry = _read_registry(root)
+    components = registry["components"]
+    removed = max(components, key=lambda record: record["deck_slide_number"])
+    registry["components"] = [record for record in components if record is not removed]
+    registry["component_count"] = len(registry["components"])
+    _write_registry(path, registry)
+    packaged_path, packaged_registry = _read_registry(root, packaged=True)
+    packaged_registry["components"] = [
+        record for record in packaged_registry["components"] if record["component_id"] != removed["component_id"]
+    ]
+    packaged_registry["component_count"] = len(packaged_registry["components"])
+    _write_registry(packaged_path, packaged_registry)
+
+    def remove_last_slide(name: str, payload: bytes) -> bytes:
+        if name == "ppt/presentation.xml":
+            marker = payload.rfind(b"<p:sldId ")
+            end = payload.find(b"/>", marker) + 2
+            return payload[:marker] + payload[end:]
+        return payload
+
+    _rewrite_pptx(root / "library" / "editable-components.pptx", remove_last_slide)
+    _rewrite_pptx(
+        root / "skill" / "digital-business-ppt-components" / "assets" / "editable-components.pptx",
+        remove_last_slide,
+    )
+    return removed["component_id"]
+
+
 def test_release_requires_component_and_template_decks(tmp_path: Path) -> None:
     report = _validate_release(tmp_path, evidence={}, powerpoint_available=False)
 
@@ -128,6 +193,102 @@ def test_unavailable_powerpoint_yields_manual_check_status(valid_release: Path) 
     assert report.status != "pass"
     assert report.powerpoint_open_check == "not-run"
     assert report.manual_actions_required
+
+
+def test_expectations_from_config_derives_version_ids_and_decks() -> None:
+    config = _first_release_config()
+
+    expectations = _expectations_from_config(config)
+
+    assert expectations.release_version == config["version"]
+    assert expectations.component_ids == {record["component_id"] for record in config["components"]}
+    assert expectations.template_ids == {record["template_id"] for record in config["templates"]}
+    assert expectations.decks == {
+        "editable-components.pptx": len(config["components"]),
+        "page-templates.pptx": len(config["templates"]),
+    }
+    assert expectations.total_slides == len(config["components"]) + len(config["templates"])
+
+
+def test_expectations_from_config_rejects_invalid_configs() -> None:
+    config = _first_release_config()
+
+    with pytest.raises(ValueError, match="version"):
+        _expectations_from_config({key: value for key, value in config.items() if key != "version"})
+    with pytest.raises(ValueError, match="at least one component"):
+        _expectations_from_config({**config, "components": []})
+    with pytest.raises(ValueError, match="at least one template"):
+        _expectations_from_config({**config, "templates": []})
+    duplicated = {**config, "components": [*config["components"], config["components"][0]]}
+    with pytest.raises(ValueError, match="duplicate"):
+        _expectations_from_config(duplicated)
+
+
+def test_validate_release_accepts_config_expectations_for_shrunk_release(valid_release: Path) -> None:
+    removed_id = _drop_last_component(valid_release)
+    config = _current_release_config()
+    config["components"] = [
+        record for record in config["components"] if record["component_id"] != removed_id
+    ]
+    expectations = _expectations_from_config(config)
+    evidence = _passing_evidence(
+        valid_release,
+        component_slides=len(config["components"]),
+        template_slides=len(config["templates"]),
+    )
+
+    report = _validate_release(
+        valid_release,
+        evidence=evidence,
+        powerpoint_available=False,
+        expectations=expectations,
+    )
+
+    assert report.status == "pass-with-manual-powerpoint-check"
+    assert report.release_version == config["version"]
+    assert report.counts["components"] == len(config["components"])
+
+    stale_evidence = _passing_evidence(valid_release)
+    stale_report = _validate_release(
+        valid_release,
+        evidence=stale_evidence,
+        powerpoint_available=False,
+        expectations=expectations,
+    )
+    assert stale_report.status == "fail"
+    assert any(f"{expectations.total_slides} visual QA records" in error for error in stale_report.errors)
+
+
+def test_validate_release_rejects_registry_that_disagrees_with_config(valid_release: Path) -> None:
+    removed_id = _drop_last_component(valid_release)
+    expectations = _expectations_from_config(_current_release_config())
+    evidence = _passing_evidence(valid_release)
+
+    report = _validate_release(
+        valid_release,
+        evidence=evidence,
+        powerpoint_available=False,
+        expectations=expectations,
+    )
+
+    assert report.status == "fail"
+    assert any("not match the release config" in error for error in report.errors)
+    assert any(removed_id in error for error in report.errors)
+
+
+def test_validate_release_requires_records_to_cover_each_deck_slide_exactly_once(valid_release: Path) -> None:
+    path, registry = _read_registry(valid_release)
+    registry["components"][1]["deck_slide_number"] = registry["components"][0]["deck_slide_number"]
+    _write_registry(path, registry)
+
+    report = _validate_release(
+        valid_release,
+        evidence=_passing_evidence(valid_release),
+        powerpoint_available=False,
+    )
+
+    assert report.status == "fail"
+    assert any("cover each deck slide exactly once" in error for error in report.errors)
 
 
 def test_release_cli_entrypoint_exists() -> None:
@@ -215,6 +376,7 @@ def test_registry_requires_exact_unique_component_and_template_ids(valid_release
         valid_release,
         evidence=_passing_evidence(valid_release),
         powerpoint_available=False,
+        expectations=_expectations_from_config(_current_release_config()),
     )
 
     assert report.status == "fail"
@@ -409,10 +571,12 @@ def test_packaged_skill_rejects_stale_template_runtime_targets(valid_release: Pa
 
 
 def test_release_fails_when_validation_evidence_is_missing_or_inconsistent(valid_release: Path) -> None:
+    registry = _live_registry()
+    total_slides = len(registry["components"]) + len(registry["templates"])
     evidence = _passing_evidence(valid_release)
     evidence.pop("artifact_tool")
     evidence["visual_qa"].pop()
-    evidence["libreoffice"]["rendered_slides"] = 37
+    evidence["libreoffice"]["rendered_slides"] = total_slides - 1
 
     report = _validate_release(
         valid_release,
@@ -423,7 +587,7 @@ def test_release_fails_when_validation_evidence_is_missing_or_inconsistent(valid
     assert report.status == "fail"
     joined = "\n".join(report.errors)
     assert "missing validation evidence" in joined
-    assert "38 visual QA records" in joined
+    assert f"{total_slides} visual QA records" in joined
     assert "rendered slide count" in joined
 
 
@@ -441,7 +605,72 @@ def test_failed_non_powerpoint_gate_forces_fail_status(valid_release: Path) -> N
     assert report.powerpoint_open_check == "not-run"
 
 
-def test_overflow_gate_uses_bundled_presentation_python_dependencies(
+def test_validate_library_source_has_no_hardcoded_personal_paths() -> None:
+    source = (PROJECT_ROOT / "scripts" / "validate_library.py").read_text(encoding="utf-8")
+
+    assert "/Users/" not in source
+    assert "codex-primary-runtime" not in source
+
+
+def test_release_context_derives_versioned_tag_output_and_decks() -> None:
+    from scripts.validate_library import _release_context
+
+    config = _first_release_config()
+    context = _release_context(PROJECT_ROOT / "config" / "first-release.yaml")
+
+    assert context["version"] == config["version"]
+    assert context["tag"] == f"ppt-components-v{config['version']}"
+    assert context["default_output"].as_posix() == (
+        f"reports/release-{config['version']}/validation-report.json"
+    )
+    assert context["expectations"].decks == {
+        "editable-components.pptx": len(config["components"]),
+        "page-templates.pptx": len(config["templates"]),
+    }
+
+
+def test_git_evidence_checks_the_config_driven_release_tag(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from scripts import validate_library as cli
+
+    commands = []
+
+    def fake_run(command, **kwargs):
+        commands.append([str(part) for part in command])
+        return {"command": "git", "exit_code": 0, "stdout": "", "stderr": ""}
+
+    monkeypatch.setattr(cli, "_run", fake_run)
+
+    cli._git_evidence(tmp_path, "ppt-components-v9.9.9")
+
+    assert any("ppt-components-v9.9.9" in command for command in commands)
+    assert all("ppt-components-v0.1.0" not in command for command in commands)
+
+
+def test_quick_validate_resolution_prefers_env_override_and_fails_closed(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from scripts.validate_library import _find_quick_validate
+
+    override = tmp_path / "quick_validate.py"
+    override.write_text("# official skill validator\n", encoding="utf-8")
+    monkeypatch.setenv("PPT_CREATOR_QUICK_VALIDATE_PY", str(override))
+    assert _find_quick_validate() == override
+
+    monkeypatch.setenv("PPT_CREATOR_QUICK_VALIDATE_PY", str(tmp_path / "missing.py"))
+    with pytest.raises(FileNotFoundError):
+        _find_quick_validate()
+
+    monkeypatch.delenv("PPT_CREATOR_QUICK_VALIDATE_PY")
+    empty_home = tmp_path / "empty-home"
+    empty_home.mkdir()
+    monkeypatch.setattr(Path, "home", classmethod(lambda cls: empty_home))
+    with pytest.raises(FileNotFoundError, match="quick_validate"):
+        _find_quick_validate()
+
+
+def test_overflow_gate_prepends_resolved_bundled_python_sites(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     from scripts import validate_library as cli
@@ -459,12 +688,15 @@ def test_overflow_gate_uses_bundled_presentation_python_dependencies(
 
     monkeypatch.setattr(cli, "_run", fake_run)
     monkeypatch.setattr(cli, "_find_overflow_script", lambda: tmp_path / "slides_test.py")
+    sites = cli._bundled_python_sites()
+    decks = {"editable-components.pptx": 1, "page-templates.pptx": 1}
 
-    cli._overflow_evidence(tmp_path, tmp_path / "library")
+    cli._overflow_evidence(tmp_path, tmp_path / "library", decks)
 
     assert calls
     assert "PYTHONPATH" in calls[0][1]["env"]
-    assert "codex-primary-runtime/dependencies/python" in calls[0][1]["env"]["PYTHONPATH"]
+    for site in sites:
+        assert str(site) in calls[0][1]["env"]["PYTHONPATH"]
 
 
 def test_skill_quick_validation_uses_ephemeral_pyyaml_runtime(

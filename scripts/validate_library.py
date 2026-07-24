@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run every non-PowerPoint release gate and write the 0.1.0 report."""
+"""Run every non-PowerPoint release gate and write the release validation report."""
 
 from __future__ import annotations
 
@@ -15,23 +15,24 @@ from typing import Any, Mapping, Sequence
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
-from ppt_components.validate import DECKS, validate_release  # noqa: E402
+from ppt_components.validate import (  # noqa: E402
+    ReleaseExpectations,
+    load_release_expectations,
+    validate_release,
+)
 
 
-DEFAULT_NODE = Path(
-    "/Users/alexwang/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node"
-)
-PRIMARY_PYTHON_SITE = (
-    Path.home()
-    / ".cache"
-    / "codex-runtimes"
-    / "codex-primary-runtime"
-    / "dependencies"
-    / "python"
-    / "lib"
-    / "python3.12"
-    / "site-packages"
-)
+def _release_context(config_path: Path) -> dict[str, Any]:
+    """Resolve the versioned release identity from an explicit release config."""
+
+    expectations = load_release_expectations(config_path)
+    version = expectations.release_version
+    return {
+        "expectations": expectations,
+        "version": version,
+        "tag": f"ppt-components-v{version}",
+        "default_output": Path("reports") / f"release-{version}" / "validation-report.json",
+    }
 
 
 def _command_text(command: Sequence[str]) -> str:
@@ -69,12 +70,29 @@ def _status_from_runs(runs: list[dict[str, Any]]) -> str:
 def _node_binary(explicit: Path | None) -> Path:
     if explicit:
         return explicit
-    if DEFAULT_NODE.is_file():
-        return DEFAULT_NODE
+    override = os.environ.get("PPT_CREATOR_NODE")
+    if override:
+        path = Path(override)
+        if path.is_file():
+            return path
+        raise FileNotFoundError(f"PPT_CREATOR_NODE does not exist: {override}")
     found = shutil.which("node")
     if not found:
         raise FileNotFoundError("Node.js is unavailable")
     return Path(found)
+
+
+def _bundled_python_sites() -> list[Path]:
+    """Discover bundled presentation-runtime site-packages without hardcoded paths."""
+
+    candidates = sorted(
+        path
+        for path in Path.home().glob(
+            ".cache/codex-runtimes/*/dependencies/python/lib/python3*/site-packages"
+        )
+        if path.is_dir()
+    )
+    return candidates
 
 
 def _resolve_artifact_module(node: Path, root: Path) -> tuple[str | None, dict[str, Any]]:
@@ -87,13 +105,19 @@ def _resolve_artifact_module(node: Path, root: Path) -> tuple[str | None, dict[s
     return module_url, run
 
 
-def _artifact_evidence(root: Path, library: Path, node: Path, qa_dir: Path) -> dict[str, Any]:
+def _artifact_evidence(
+    root: Path,
+    library: Path,
+    node: Path,
+    qa_dir: Path,
+    decks: Mapping[str, int],
+) -> dict[str, Any]:
     module_url, resolve_run = _resolve_artifact_module(node, root)
     runs = [resolve_run]
     imports: dict[str, int] = {}
     if module_url:
         env = {**os.environ, "ARTIFACT_TOOL_MODULE": module_url}
-        for deck_name, expected in DECKS.items():
+        for deck_name, expected in decks.items():
             run = _run(
                 [
                     node,
@@ -132,7 +156,7 @@ if (imported.slides.items.length !== expected || reopened.slides.items.length !=
                 code,
                 library / "page-templates.pptx",
                 cycle_output,
-                "10",
+                str(decks.get("page-templates.pptx", 0)),
             ],
             cwd=root,
             env=env,
@@ -143,7 +167,7 @@ if (imported.slides.items.length !== expected || reopened.slides.items.length !=
         "status": status,
         "command": " && ".join(run["command"] for run in runs),
         "imports": imports,
-        "export_import_cycle": "pass" if status == "pass" and len(runs) == 4 else "fail",
+        "export_import_cycle": "pass" if status == "pass" and len(runs) == len(decks) + 2 else "fail",
         "runs": runs,
     }
 
@@ -153,6 +177,7 @@ def _render_with_libreoffice(
     library: Path,
     qa_dir: Path,
     soffice: Path,
+    decks: Mapping[str, int],
 ) -> tuple[dict[str, Any], dict[tuple[str, int], str]]:
     render_root = qa_dir / "libreoffice"
     profile = qa_dir / "libreoffice-profile"
@@ -161,7 +186,7 @@ def _render_with_libreoffice(
     profile.mkdir(parents=True, exist_ok=True)
     runs: list[dict[str, Any]] = []
     rendered_paths: dict[tuple[str, int], str] = {}
-    for deck_name, expected in DECKS.items():
+    for deck_name, expected in decks.items():
         deck_dir = render_root / deck_name.removesuffix(".pptx")
         deck_dir.mkdir(parents=True, exist_ok=True)
         convert = _run(
@@ -234,8 +259,10 @@ def _visual_qa_evidence(
 
 def _find_overflow_script() -> Path:
     candidates = sorted(
-        Path.home().glob(
-            ".codex/plugins/cache/openai-primary-runtime/presentations/*/skills/presentations/container_tools/slides_test.py"
+        path
+        for home_marker in (".codex", ".claude")
+        for path in Path.home().glob(
+            f"{home_marker}/plugins/cache/*/presentations/*/skills/presentations/container_tools/slides_test.py"
         )
     )
     if not candidates:
@@ -243,15 +270,15 @@ def _find_overflow_script() -> Path:
     return candidates[-1]
 
 
-def _overflow_evidence(root: Path, library: Path) -> dict[str, Any]:
+def _overflow_evidence(root: Path, library: Path, decks: Mapping[str, int]) -> dict[str, Any]:
     script = _find_overflow_script()
-    python_path = str(PRIMARY_PYTHON_SITE)
+    python_path = os.pathsep.join(str(site) for site in _bundled_python_sites())
     if os.environ.get("PYTHONPATH"):
-        python_path = f"{python_path}{os.pathsep}{os.environ['PYTHONPATH']}"
+        python_path = f"{python_path}{os.pathsep}{os.environ['PYTHONPATH']}" if python_path else os.environ["PYTHONPATH"]
     runtime_env = {**os.environ, "PYTHONPATH": python_path}
     runs: list[dict[str, Any]] = []
-    decks: dict[str, str] = {}
-    for deck_name in DECKS:
+    deck_results: dict[str, str] = {}
+    for deck_name in decks:
         run = _run(
             [sys.executable, script, library / deck_name],
             cwd=root,
@@ -262,17 +289,42 @@ def _overflow_evidence(root: Path, library: Path) -> dict[str, Any]:
         if not passed and run["exit_code"] == 0:
             run["exit_code"] = 2
         runs.append(run)
-        decks[deck_name] = "pass" if passed else "fail"
+        deck_results[deck_name] = "pass" if passed else "fail"
     return {
         "status": _status_from_runs(runs),
         "command": " && ".join(run["command"] for run in runs),
-        "decks": decks,
+        "decks": deck_results,
         "runs": runs,
     }
 
 
+def _find_quick_validate() -> Path:
+    """Resolve the official skill-creator quick validator, failing closed."""
+
+    override = os.environ.get("PPT_CREATOR_QUICK_VALIDATE_PY")
+    if override:
+        path = Path(override)
+        if path.is_file():
+            return path
+        raise FileNotFoundError(f"PPT_CREATOR_QUICK_VALIDATE_PY does not exist: {override}")
+    candidates = sorted(
+        path
+        for pattern in (
+            ".claude/skills/.system/skill-creator/scripts/quick_validate.py",
+            ".codex/skills/.system/skill-creator/scripts/quick_validate.py",
+            ".claude/plugins/cache/*/skill-creator/*/scripts/quick_validate.py",
+            ".codex/plugins/cache/*/skill-creator/*/scripts/quick_validate.py",
+        )
+        for path in Path.home().glob(pattern)
+        if path.is_file()
+    )
+    if not candidates:
+        raise FileNotFoundError("skill-creator quick_validate.py is unavailable")
+    return candidates[-1]
+
+
 def _skill_evidence(root: Path, skill: Path) -> tuple[dict[str, Any], dict[str, Any]]:
-    quick_validate = Path.home() / ".codex" / "skills" / ".system" / "skill-creator" / "scripts" / "quick_validate.py"
+    quick_validate = _find_quick_validate()
     uv = Path.home() / ".local" / "bin" / "uv"
     if not uv.is_file():
         found = shutil.which("uv")
@@ -328,10 +380,10 @@ def _suite_evidence(root: Path, node: Path) -> tuple[dict[str, Any], dict[str, A
     )
 
 
-def _git_evidence(root: Path) -> tuple[dict[str, Any], dict[str, Any]]:
+def _git_evidence(root: Path, tag: str) -> tuple[dict[str, Any], dict[str, Any]]:
     diff = _run(["git", "diff", "--check"], cwd=root)
-    tag = _run(["git", "tag", "--list", "ppt-components-v0.1.0"], cwd=root)
-    tag_exists = bool(tag["stdout"].strip())
+    tag_run = _run(["git", "tag", "--list", tag], cwd=root)
+    tag_exists = bool(tag_run["stdout"].strip())
     return (
         {
             "status": "pass" if diff["exit_code"] == 0 else "fail",
@@ -339,16 +391,22 @@ def _git_evidence(root: Path) -> tuple[dict[str, Any], dict[str, Any]]:
             "run": diff,
         },
         {
-            "status": "pass" if tag["exit_code"] == 0 and not tag_exists else "fail",
-            "command": tag["command"],
+            "status": "pass" if tag_run["exit_code"] == 0 and not tag_exists else "fail",
+            "command": tag_run["command"],
             "exists": tag_exists,
-            "run": tag,
+            "run": tag_run,
         },
     )
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--config",
+        type=Path,
+        required=True,
+        help="versioned release config (JSON-subset YAML) declaring this release",
+    )
     parser.add_argument("--library", type=Path, default=Path("library"))
     parser.add_argument(
         "--skill",
@@ -358,7 +416,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("reports/release-0.1.0/validation-report.json"),
+        default=None,
+        help="validation report path (defaults to reports/release-<version>/validation-report.json)",
     )
     parser.add_argument("--visual-qa-input", type=Path)
     parser.add_argument("--qa-dir", type=Path, default=Path(".superpowers/sdd/task-12-qa"))
@@ -367,9 +426,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     root = PROJECT_ROOT
+    config = (root / args.config).resolve() if not args.config.is_absolute() else args.config.resolve()
+    context = _release_context(config)
+    expectations: ReleaseExpectations = context["expectations"]
+    decks = expectations.decks
+    requested_output = args.output if args.output is not None else context["default_output"]
     library = (root / args.library).resolve() if not args.library.is_absolute() else args.library.resolve()
     skill = (root / args.skill).resolve() if not args.skill.is_absolute() else args.skill.resolve()
-    output = (root / args.output).resolve() if not args.output.is_absolute() else args.output.resolve()
+    output = (root / requested_output).resolve() if not requested_output.is_absolute() else requested_output.resolve()
     qa_dir = (root / args.qa_dir).resolve() if not args.qa_dir.is_absolute() else args.qa_dir.resolve()
     visual_input = None
     if args.visual_qa_input:
@@ -382,22 +446,23 @@ def main(argv: list[str] | None = None) -> int:
     node = _node_binary(args.node)
 
     evidence: dict[str, Any] = {}
-    evidence["artifact_tool"] = _artifact_evidence(root, library, node, qa_dir)
+    evidence["artifact_tool"] = _artifact_evidence(root, library, node, qa_dir, decks)
     evidence["libreoffice"], rendered_paths = _render_with_libreoffice(
-        root, library, qa_dir, args.soffice
+        root, library, qa_dir, args.soffice, decks
     )
     evidence["visual_qa"] = _visual_qa_evidence(visual_input, rendered_paths)
-    evidence["overflow"] = _overflow_evidence(root, library)
+    evidence["overflow"] = _overflow_evidence(root, library, decks)
     evidence["skill_quick_validate"], evidence["skill_packaged_validator"] = _skill_evidence(
         root, skill
     )
     evidence["python_tests"], evidence["node_tests"] = _suite_evidence(root, node)
-    evidence["git_diff_check"], evidence["release_tag"] = _git_evidence(root)
+    evidence["git_diff_check"], evidence["release_tag"] = _git_evidence(root, context["tag"])
 
     report = validate_release(
         root,
         evidence=evidence,
         powerpoint_available=Path("/Applications/Microsoft PowerPoint.app").exists(),
+        expectations=expectations,
     )
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(
